@@ -28,10 +28,10 @@ The Lynel Axe is an effective weapon against Lynels, dealing 4x damage. Stal Lyn
 The Lynel Crusher is an effective weapon against Hinox and Stalnox, dealing 1.5x damage.
 There is now also [Magical Weapons](https://gamebanana.com/mods/289740) with elemental effects. You can find these weapons killing Stalnox. These weapons can be found in chests hidden around Hyrule, except for guarded respawning chests.
 
-**## Leveling System**
+## **Leveling System**
 The leveling system in Breath of the Wild has been overhauled. As you complete Divine Beasts, enemies will enter higher tiers, gain more HP, and deal more damage. Along with that, they will also be equipped with even stronger weapons.
 
-Start of the Game:
+### Start of the Game:
 Random Junior and Middle Stals; Junior Enemies; Mini Baby Guardians; Junior Lynels.
 
 ### 1 Divine Beast Completed:
@@ -46,19 +46,19 @@ Random Cursed and Gold Stals; Junior, Middle, Senior and Cursed Enemies; Junior 
 ### 4 Divine Beasts Completed:
 Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies; Junior, Middle, and Senior Mini Guardians; Gold Lynels.
 
-**## Saving and Death System**
+## **Saving and Death System**
 This mod also adds in the option to disable manual saving and autosaves. What this means is you can ONLY save at Campfires, Inns, and Sleeping in beds. Autosave will be made in Dungeons and Divine Beasts. This also creates Checkpoints, which leads into the Death System.
 
 When you die, your death is Punitive. On death, all enemies respawn. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees. You respawn at the nearest checkpoint. This is the Ultimate Souls mechanic.
 
-## **Chest System**
+## **Chests System**
 This mod adds 2 new systems to Chests, to make chest rewards more challenging and dynamic.
 
 Chests contents can now be randomly generated. As you complete more Divine Beasts, your rewards get better.
 There's a new Locked Chest mechanic. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. Chest Keys can be found inside barrels, boxes, and by killing some enemies. You can carry a maximum of 10 keys. Chests that contain required content, like keys, have not been changed. Along with that, the Second Wind Compatibility option adds in support for those chests added in the mod. Champion Weapon chests have also been protected, along with the chests in the Shrine of Resurrection.
 As you progress through the game, the contents of the Randomized Chests get better.
 
-**### Start of the Game**
+### **Start of the Game**
 Weapons - Bone's Weapons, Spike bone's weapons, Traveler's weapons, Soldier's weapons, Regular Ancient Weapons, Territorial Weapons, Whip Sword, Lynel Axe.
 
 Items - Regular Arrows Bundles (x5, x10), Purple Rupee, Elemental Arrows Bundles (x5), Opal, Amber, Luminous Stone.
