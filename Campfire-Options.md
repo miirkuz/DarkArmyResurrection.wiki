@@ -133,6 +133,8 @@ Here you can choose which enemies will randomly spawn
 > > * **Guardian Skywatchers** Enable (DEFAULT)
 > * **Mini Bosses**
 > > * **Lynels** Enable (DEFAULT)
+> >   
+> >   When enabling Lynels you can choose between 2 spawning options: **Multi Lynels**, which will spawn multiple Lynels of different unlocked Levels, or **Single Lynel**, which will spawn just one Lynel per time of your current level. 
 > > * **Stone Talus** Enable (DEFAULT)
 > > * **Hinox** Enable (DEFAULT)
 > * **Others**
