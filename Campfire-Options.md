@@ -23,24 +23,15 @@ Disable (DEFAULT)
 
 Selected Prohibitions will be disabled while Fighting, Diving, or Falling.
 > * Eating
-Disable Eating means you cannot Eat while you are Fighting, Swimming, Diving, or Falling.
-Disable (DEFAULT)
-
+Disable Eating means you cannot Eat while you are Fighting, Swimming, Diving, or Falling. Disable (DEFAULT)
 > * Warping
-Disable Warping means you cannot Fast Travel while you are Fighting, Swimming, Diving, or Falling. Batteries will still spawn though.
-Disable (DEFAULT)
-
+Disable Warping means you cannot Fast Travel while you are Fighting, Swimming, Diving, or Falling. Batteries will still spawn though. Disable (DEFAULT)
 > * Enter Shrines
-Disable Enter Shrines means you cannot enter shrines or activate panels while you are Fighting, Swimming, Diving, or Falling. Realistically, it's just to prevent you from running away from a battle outside of a shrine.
-Disable (DEFAULT)
-
+Disable Enter Shrines means you cannot enter shrines or activate panels while you are Fighting, Swimming, Diving, or Falling. Realistically, it's just to prevent you from running away from a battle outside of a shrine. Disable (DEFAULT)
 > * Change Equip
-Disable Change Equip means you cannot change armor while you are Fighting, Swimming, Diving, or Falling. This prevents you from changing bows and weapons while in the inventory screen, but you can still switch weapons using the D-Pad.
-Disable (DEFAULT)
-
+Disable Change Equip means you cannot change armor while you are Fighting, Swimming, Diving, or Falling. This prevents you from changing bows and weapons while in the inventory screen, but you can still switch weapons using the D-Pad. Disable (DEFAULT)
 > * Hero's Souls (Champion Abilities)
-This prohibition is different from the rest. Disable Hero's Souls means you cannot use Champions Abilities while in Divine Beasts or Hyrule Castle. You can still use your abilities during the rest of the game.
-Disable (DEFAULT)
+This prohibition is different from the rest. Disable Hero's Souls means you cannot use Champions Abilities while in Divine Beasts or Hyrule Castle. You can still use your abilities during the rest of the game. Disable (DEFAULT)
 
 * **Punitive Death**
 
@@ -55,6 +46,35 @@ Enable (DEFAULT)
 
 Disabling means you won't recover health after completing shrines or sleeping in beds.
 Disable (DEFAULT)
+
+### Miscellaneous
+This is the category with other options and mechanics in the mod, that don't quite fall under "souls-bourne" mechanics.
+
+* **Chests System**
+
+Chests contents can now be randomly generated. As you complete more Divine Beasts, your rewards get better.
+There's a new Locked Chest mechanic. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. Chest Keys can be found inside barrels, boxes, and by killing some enemies. You can carry a maximum of 10 keys. Chests that contain required content, like keys, have not been changed. Along with that, the Second Wind Compatibility option adds in support for those chests added in the mod. Champion Weapon chests have also been protected, along with the chests in the Shrine of Resurrection.
+> * Random Locked Chests (DEFAULT)
+> * Locked Chests
+> * Random Chests
+> * Default Chests
+
+* **Warping System**
+
+Fast Travel is a very powerful tool within the world of Breath of the Wild. However, the system is antithetical to a Souls Like experience, so restrictions have been put on Fast Travel. Sheikah Batteries are now required to Fast Travel. You can find batteries from destroying Guardians. You can carry a maximum of 5 batteries.
+Enable (DEFAULT)
+
+* **Spirit Orbs**
+
+You can choose how many Spirit Orbs will be required to upgrade your Hearts and Stamina.
+> * 2 Spirit Orbs (DEFAULT)
+> * 3 Spirit Orbs
+> * 4 Spirit Orbs
+
+
+
+
+
 
 
 ***
