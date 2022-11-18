@@ -136,14 +136,17 @@ With Punitive Blood Moons and Punitive Death, you lose all temporary souls you h
 * Level 1: Unlocks advanced combos and will increase the attack speed by 15%
 * Level 2: Increases the attack speed by 30% and will unlock the multi-hit charge attack
 * Level 3: Unlocks the ultimate multi-hit charge attack and you'll have a 20% chance to finish your combo with a multi-hit finisher
+
 **Flurry Rush**
 * Level 1: One extra hit for each weapons
 * Level 2: Two extra hit for each weapons
 * Level 3: Two extra hit plus multi-hit finisher for each weapons
+
 **Run**
 * Level 1: Running speed increased by 3 times.
-**Bows**
-* Level 0: Speed Decreased
-* Level 1: Default Speed
-* Level 2: Speed Increased by 2.5 times
-* Level 3: Speed Increased by 5 times
+
+**Bow**
+* Level 0: Speed Decreased by 60%
+* Level 1: Speed Decreased by 30%
+* Level 2: Default Speed
+* Level 3: Speed Increased by 2 times
