@@ -1,5 +1,4 @@
-![](https://drive.google.com/file/d/1u0P58S3wpVyQiweQsliyGw0jmEAb9WsD/view?usp=share_link)
-# **Dark Army Resurrection**
+![DAR](https://drive.google.com/file/d/1u0P58S3wpVyQiweQsliyGw0jmEAb9WsD/view?usp=share_link)# **Dark Army Resurrection**
 Something went wrong with the ritual that awakened Link, maybe Zelda said the wrong words, who knows, the fact is that the Dark Army has been awakened.
 
 This mod has many design changes and pillars. Most of the changes are explained at length in the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/Install-Options) page or on the [Campfire Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/Campfire-Options) page.
