@@ -97,102 +97,64 @@ Changes the color of Stals to be black.
 ## Darker Nights
 Makes Nights much darker. [Mod](https://gamebanana.com/mods/49535) developed by [Silentverge](https://gamebanana.com/members/1680793).
 
+# Single Choice Options
 
-
-Single Choice Options
-Soul System Based on 3 Skill Levels
+## Soul System Based on 3 Skill Levels
 This adds in the Skill Souls system. [Click here](https://github.com/Baxmann/DarkArmyResurrection/wiki#skill-souls-system) to find out more about the Skill Souls system.
 
-Do NOT select anything to not use Skills System
+* Don't use Skill System
 
-• Low Souls Drops
-There's a 10% chance of a skill soul dropping.
+* Low Souls Drops - There's a 10% chance of a skill soul dropping.
 
-• Normal Souls Drops (SUGGESTED)
-There's a 20% chance of a skill soul dropping.
+* Normal Souls Drops (SUGGESTED) - There's a 20% chance of a skill soul dropping.
 
-• High Souls Drops
-There's a 30% chance of a skill soul dropping.
+* High Souls Drops - There's a 30% chance of a skill soul dropping.
 
-Camera Selection
+## Camera Selection
 Changes how the camera looks and operates. This mod is different than the FOV Mod.
+* Use Default Camera
+* Medium Camera (SUGGESTED)
+* Far Camera
 
-Do NOT select anything to use the default camera
-
-• Medium Camera (SUGGESTED)
-• Far Camera
-Master Sword Recharge Time (Original 10 Minutes)
+## Master Sword Recharge Time
 This allows for you to change the time for the Master Sword to recharge. Do not select an option if using "The Sword that Sealed the Darkness", as that mod removes the recharge timer.
+* 10 Minutes (Original)
+* 20 Minutes
+* 15 Minutes
+* 5 Minutes (SUGGESTED)
+* 2 and a half Minutes
 
-Do NOT select anything to use the default 10 minute timer.
+## Select probability of Enemies Resurrection
+This Option allows for enemies, like Bokoblins, Lizalfos, Moblins, and Hinox to resurrect and come back as a Stal. The stronger they are, the more likely they're resurrect. Whatever color they were when alive is what they become as a Stal.
+* No Resurrections
+* Very Low Probability - 10% Junior, 20% Middle, 30% Senior, 40% Cursed, 50% Gold
+* Low Probability - 20% Junior, 30% Middle, 40% Senior, 50% Cursed, 60% Gold
+* Default Probability (SUGGESTED) - 30% Junior, 40% Middle, 50% Senior, 60% Cursed, 70% Gold
+* High Probability - 40% Junior, 50% Middle, 60% Senior, 70% Cursed, 80% Gold
+* Very High Probability - 50% Junior, 60% Middle, 70% Senior, 80% Cursed, 90% Gold
+* 100% Resurrection - Enemies will ALWAYS resurrect.
 
-• 20 Minutes
-• 15 Minutes
-• 5 Minutes (SUGGESTED)
-• 2 and a half Minutes
-Select probability of Regular Enemies Resurrection
-This Option allows for regular enemies, like Bokoblins, Lizalfos, and Moblins, to resurrect and come back as a Stal. The stronger they are, the more likely they're resurrect. Whatever color they were when alive is what they become as a Stal.
-
-Do NOT select anything to prevent regular enemies from resurrecting.
-
-• Very Low Probability
-10% Junior, 20% Middle, 30% Senior, 40% Cursed, 50% Gold
-
-• Low Probability
-20% Junior, 30% Middle, 40% Senior, 50% Cursed, 60% Gold
-
-• Default Probability (SUGGESTED)
-30% Junior, 40% Middle, 50% Senior, 60% Cursed, 70% Gold
-
-• High Probability
-40% Junior, 50% Middle, 60% Senior, 70% Cursed, 80% Gold
-
-• Very High Probability
-50% Junior, 60% Middle, 70% Senior, 80% Cursed, 90% Gold
-
-• 100% Resurrection
-Enemies will ALWAYS resurrect.
-
-Select probability of generating Cursed Heads after killing Stal Enemies
+## Select probability of generating Cursed Heads after killing Stal Enemies
 Cursed Heads are often found in Divine Beasts in the base game. In Second Wind, they can spawn in when killing Stal Enemies. However, this lets you change the probability of them spawning in. This also adds in Elemental Cursed Heads.
 
-Do NOT select anything to disable cursed heads. This overrides Second Wind heads spawning.
+No Cursed Heads
+Default Probability (SUGGESTED) - 10% Yellow, 20% Orange, 30% Red, 40% Blue, 50% Green, 60% Purple and Elemental
+High Probability - 20% Yellow, 30% Orange, 40% Red, 50% Blue, 60% Green, 70% Purple and Elemental
+Very High Probability - 30% Yellow, 40% Orange, 50% Red, 60% Blue, 70% Green, 80% Purple and Elemental
+Extremely High Probability - 40% Yellow, 50% Orange, 60% Red, 70% Blue, 80% Green, 90% Purple and Elemental
 
-• Default Probability (SUGGESTED)
-10% Yellow, 20% Orange, 30% Red, 40% Blue, 50% Green, 60% Purple and Elemental
-
-• High Probability
-20% Yellow, 30% Orange, 40% Red, 50% Blue, 60% Green, 70% Purple and Elemental
-
-• Very High Probability
-30% Yellow, 40% Orange, 50% Red, 60% Blue, 70% Green, 80% Purple and Elemental
-
-• Extremely High Probability
-40% Yellow, 50% Orange, 60% Red, 70% Blue, 80% Green, 90% Purple and Elemental
-
-Hinox Resurrection Probability
-Just like how there's the option for Regular enemies to resurrect, there's an option for the Hinox.
-
-Do NOT select anything to prevent Hinox from resurrecting.
-
-• Low Probability
-0% Junior, 25% Middle, 50% Senior
-
-• Default Probability (SUGGESTED)
-25% Junior, 50% Middle, 75% Senior
-
-• High Probability
-50% Junior, 75% Middle, 100% Senior
-
-Enemies Drops Keese and Chuchus Probability
+## Enemies Drops Keese and Chuchus Probability
 This adds a new mechanic: when you kill enemies like Yigas, Talus, Wizzrobes, and Guardians, they have a probability to drop Keese and Chuchus on death. For example, Guardians have probability to drop Electric Chuchus.
+* Disable Keese and Chuchus drops
+* 15%
+* 25%
+* 35%
+* 50% (SUGGESTED)
+* 65%
+* 75%
+* 85%
 
-Do NOT select anything to prevent Keese and Chuchus from spawning on enemy death.
-
-• 15%
-• 25%
-• 35%
-• 50% (SUGGESTED)
-• 65%
-• 75%
-• 85%
+## Dark Army Overhaul
+You can choose to play with the regular gameplay or try the Dark Army Overhaul. DAR Overhaul is basically a light version of Hyrule Rebalanced with the same values for the economy, weapons damage, enemies life and power. It is still a WIP option.
+* Defualt Gameplay
+* DAR Overhaul (WIP)
