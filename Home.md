@@ -1,7 +1,7 @@
 # **Dark Army Resurrection**
 Something went wrong with the ritual that awakened Link, maybe Zelda said the wrong words, who knows, the fact is that the Dark Army has been awakened.
 
-This mod has many design changes and pillars. Most of the changes are explained at length in the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/Install-Options) page or on the [Campfire Options](https://github.com/Baxmann/DarkArmyResurrection/wiki/Campfire-Options) page.
+This mod has many design changes and pillars. Most of the changes are explained at length in the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/Install-Options) page or on the [Campfire Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/Campfire-Options) page.
 
 ## **Enemies**
 The enemies of Hyrule have risen in numbers. This mod adds in an enemy spawning mechanic, allowing for more random encounters with Guardians, Hinox, Talus, and Lynels. Along with that, Stal enemies have been completely reworked. There's now a resurrection mechanic, in which there's a random chance that they will come back as a Stal instead of staying dead. This can happen to Bokoblins, Moblins, Lizalfos, and Hinox. Along with that, Stal Lynels spawn at night, and drop legendary elemental weapons.
