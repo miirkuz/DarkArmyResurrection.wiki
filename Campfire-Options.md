@@ -113,6 +113,31 @@ Here you can choose which enemies will randomly spawn and a couple of presets.
 > 
 >     Stals and Yigas will be randomly spawned with Low Rate
 
+* **Enemies Spawning**
+
+Here you can choose which enemies will randomly spawn
+> * **Regular Enemies** Enable (DEFAULT)
+> * **Stal Enemies**
+> > * **Regular Stals** Enable (DEFAULT)
+> > * **Stal Lynels** Enable (DEFAULT)
+> > * **Stalnox** Enable (DEFAULT)
+> * **Yigas**
+> > * **Yiga Archers** Enable (DEFAULT)
+> > * **Yiga Foot Soldiers** Enable (DEFAULT)
+> > * **Yiga Sword Masters** Enable (DEFAULT)
+> * **Guardians**
+> > * **Mini Guardians** Enable (DEFAULT)
+> > * **Guardian Stalkers** Enable (DEFAULT)
+> > * **Guardian Skywatchers** Enable (DEFAULT)
+> * **Mini Bosses**
+> > * **Lynels** Enable (DEFAULT)
+> > * **Stone Talus** Enable (DEFAULT)
+> > * **Hinox** Enable (DEFAULT)
+> * **Others**
+> > * **Wizzrobes** Enable (DEFAULT)
+> > * **Molduga** Disable (DEFAULT) 
+
+
 
 ***
 
