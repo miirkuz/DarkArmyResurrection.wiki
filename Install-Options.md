@@ -136,12 +136,11 @@ This Option allows for enemies, like Bokoblins, Lizalfos, Moblins, and Hinox to 
 
 ## Select probability of generating Cursed Heads after killing Stal Enemies
 Cursed Heads are often found in Divine Beasts in the base game. In Second Wind, they can spawn in when killing Stal Enemies. However, this lets you change the probability of them spawning in. This also adds in Elemental Cursed Heads.
-
-No Cursed Heads
-Default Probability (SUGGESTED) - 10% Yellow, 20% Orange, 30% Red, 40% Blue, 50% Green, 60% Purple and Elemental
-High Probability - 20% Yellow, 30% Orange, 40% Red, 50% Blue, 60% Green, 70% Purple and Elemental
-Very High Probability - 30% Yellow, 40% Orange, 50% Red, 60% Blue, 70% Green, 80% Purple and Elemental
-Extremely High Probability - 40% Yellow, 50% Orange, 60% Red, 70% Blue, 80% Green, 90% Purple and Elemental
+* No Cursed Heads
+* Default Probability (SUGGESTED) - 10% Yellow, 20% Orange, 30% Red, 40% Blue, 50% Green, 60% Purple and Elemental
+* High Probability - 20% Yellow, 30% Orange, 40% Red, 50% Blue, 60% Green, 70% Purple and Elemental
+* Very High Probability - 30% Yellow, 40% Orange, 50% Red, 60% Blue, 70% Green, 80% Purple and Elemental
+* Extremely High Probability - 40% Yellow, 50% Orange, 60% Red, 70% Blue, 80% Green, 90% Purple and Elemental
 
 ## Enemies Drops Keese and Chuchus Probability
 This adds a new mechanic: when you kill enemies like Yigas, Talus, Wizzrobes, and Guardians, they have a probability to drop Keese and Chuchus on death. For example, Guardians have probability to drop Electric Chuchus.
