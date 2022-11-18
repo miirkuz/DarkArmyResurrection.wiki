@@ -71,10 +71,47 @@ You can choose how many Spirit Orbs will be required to upgrade your Hearts and 
 > * 3 Spirit Orbs
 > * 4 Spirit Orbs
 
+* **Cheap Slots**
 
+You won't need to collect all the 900 Korok seeds to max your weapons slots, just 148! Now your first slot will cost 1 seed, the second 2 seeds, the third 3 seeds, then all other slots will costs just 5 seeds. (planned to be added to the Bonfire options). Enable (DEFAULT)
 
+* **Fast Cooking**
 
+Skips the animation of cooking, allowing you to cook way faster. Enable (DEFAULT)
 
+* **Item Notifications**
+
+Removes the notifications on when you pick up new items in the game. Disable Notifications (DEFAULT)
+
+### Show Active Options
+Here you can see a list of all your active options.
+
+***
+
+## Enemies Spawning
+Spawning rules for enemies, including adjusting spawn rates, what types of enemies, and so on.
+
+### Spawn Rate
+Here you can select the Rate of the spawning enemies.
+* Low Rate
+* Normal Rate
+* High Rate
+* Extreme Rate
+
+### Choose Enemies
+Here you can choose which enemies will randomly spawn and a couple of presets.
+
+* **Preset**
+
+> * **DAR Default**
+> 
+>     All enemies except Moldugas will be randomly spawned with a Normal Rate
+> * **Hell Mode**
+> 
+>      All enemies will be randomly spawned with an Extreme Rate
+> * **Vanilla Default**
+> 
+>     Stals and Yigas will be randomly spawned with Low Rate
 
 
 ***
