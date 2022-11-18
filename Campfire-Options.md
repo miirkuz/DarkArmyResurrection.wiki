@@ -1,3 +1,5 @@
+Here is a list of all the options you'll find sitting at any campfire.
+
 # Set Checkpoint and Save
 Creates a quicksave and sets your spawn as the campfire if you play with Punitive Death.
 
