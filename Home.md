@@ -23,27 +23,26 @@ This mod also changes some of the mechanics around weapons in the game. 3X weapo
 Along with that, the mod adds 18 new standalone weapons with special powers.
 
 There are now 3 elemental bows, one each for Fire, Ice, and Electric. They shoot 9 elemental arrows, instead of 3, and can be found on Stal Lynels at night.
-The Whip Sword has been added to the game. This weapon is the "Sword of the Creator" from the Fire Emblem Series. The [Original Mod](https://gamebanana.com/mods/49697) was created by [Moonling](https://gamebanana.com/members/1698465). This weapon is extremely effective against Stal Enemies and Cursed Heads. This weapon has a chance of dropping from Stal enemies.
-The Lynel Axe is an effective weapon against Lynels, dealing 4x damage. Stal Lynels are immune to this effect.
-The Lynel Crusher is an effective weapon against Hinox and Stalnox, dealing 1.5x damage.
+The Whip Sword has been added to the game. This weapon is the "Sword of the Creator" from the Fire Emblem Series. The [Original Mod](https://gamebanana.com/mods/49697) was created by [Moonling](https://gamebanana.com/members/1698465). This weapon is extremely effective against Stal Enemies. This weapon has a chance of dropping from Stal enemies.
+The Lynel Axe is an effective weapon against Lynels, dealing 4x damage.
 There is now also [Magical Weapons](https://gamebanana.com/mods/289740) with elemental effects. You can find these weapons killing Stalnox. These weapons can be found in chests hidden around Hyrule, except for guarded respawning chests.
 
-## **Leveling System**
-The leveling system in Breath of the Wild has been overhauled. As you complete Divine Beasts, enemies will enter higher tiers, gain more HP, and deal more damage. Along with that, they will also be equipped with even stronger weapons.
+## **Enemies Leveling System**
+The enemies leveling system in Breath of the Wild has been overhauled. As you complete Dungeons or Divine Beasts, enemies will enter higher tiers, gain more HP, and deal more damage. Along with that, they will also be equipped with even stronger weapons.
 
 ### Start of the Game:
 Random Junior and Middle Stals; Junior Enemies; Mini Baby Guardians; Junior Lynels.
 
-### 1 Divine Beast Completed:
+### 20 Dungeon or 1 Divine Beast Completed:
 Random Middle and Senior Stals; Junior and Middle Enemies; Baby and Junior Mini Guardians; Middle Lynels.
 
-### 2 Divine Beasts Completed:
+### 35 Dungeon or 2 Divine Beasts Completed:
 Random Senior and Cursed Stals; Junior, Middle and Senior Enemies; Junior and Middle Guardians; Senior Lynels.
 
-### 3 Divine Beasts Completed:
+### 50 Dungeons or 3 Divine Beasts Completed:
 Random Cursed and Gold Stals; Junior, Middle, Senior and Cursed Enemies; Junior and Senior Mini Guardians; Cursed Lynels.
 
-### 4 Divine Beasts Completed:
+### 60 Dungeons or 4 Divine Beasts Completed:
 Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies; Junior, Middle, and Senior Mini Guardians; Gold Lynels.
 
 ## **Saving and Death System**
