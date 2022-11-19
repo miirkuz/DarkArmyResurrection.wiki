@@ -17,16 +17,6 @@ As you complete divine beasts, like in the base game, the enemies level up and g
 
 The Bosses and Divine Beasts are also much stronger. Bosses HP has been doubled, they have more resistance, and take less damage from their weak points. Along with that, there's now more enemies inside Divine Beasts.
 
-## **Weapons**
-This mod also changes some of the mechanics around weapons in the game. 3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. Along with that, Weapons no longer break on being thrown. Wooden Weapons don't burn, but stay on fire to keep the elemental damage. Stals and regular enemies will also be equipped with territorial weapons, for example if you are in the Gerudo Desert you gonna find Stals and regular enemies equipped with Gerudo weapons.
-
-Along with that, the mod adds 18 new standalone weapons with special powers.
-
-There are now 3 elemental bows, one each for Fire, Ice, and Electric. They shoot 9 elemental arrows, instead of 3, and can be found on Stal Lynels at night.
-The Whip Sword has been added to the game. This weapon is the "Sword of the Creator" from the Fire Emblem Series. The [Original Mod](https://gamebanana.com/mods/49697) was created by [Moonling](https://gamebanana.com/members/1698465). This weapon is extremely effective against Stal Enemies. This weapon has a chance of dropping from Stal enemies.
-The Lynel Axe is an effective weapon against Lynels, dealing 4x damage.
-There is now also [Magical Weapons](https://gamebanana.com/mods/289740) with elemental effects. You can find these weapons killing Stalnox. These weapons can be found in chests hidden around Hyrule, except for guarded respawning chests.
-
 ## **Enemies Scaling System**
 The enemies scaling system in Breath of the Wild has been overhauled. As you complete Dungeons or Divine Beasts, enemies will enter higher tiers, gain more HP, and deal more damage. Along with that, they will also be equipped with even stronger weapons.
 
@@ -44,6 +34,16 @@ Random Cursed and Gold Stals; Junior, Middle, Senior and Cursed Enemies; Junior 
 
 ### 60 Dungeons or 4 Divine Beasts Completed:
 Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies; Junior, Middle, and Senior Mini Guardians; Gold Lynels.
+
+## **Weapons**
+This mod also changes some of the mechanics around weapons in the game. 3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. Along with that, Weapons no longer break on being thrown. Wooden Weapons don't burn, but stay on fire to keep the elemental damage. Stals and regular enemies will also be equipped with territorial weapons, for example if you are in the Gerudo Desert you gonna find Stals and regular enemies equipped with Gerudo weapons.
+
+Along with that, the mod adds 18 new standalone weapons with special powers.
+
+There are now 3 elemental bows, one each for Fire, Ice, and Electric. They shoot 9 elemental arrows, instead of 3, and can be found on Stal Lynels at night.
+The Whip Sword has been added to the game. This weapon is the "Sword of the Creator" from the Fire Emblem Series. The [Original Mod](https://gamebanana.com/mods/49697) was created by [Moonling](https://gamebanana.com/members/1698465). This weapon is extremely effective against Stal Enemies. This weapon has a chance of dropping from Stal enemies.
+The Lynel Axe is an effective weapon against Lynels, dealing 4x damage.
+There is now also [Magical Weapons](https://gamebanana.com/mods/289740) with elemental effects. You can find these weapons killing Stalnox. These weapons can be found in chests hidden around Hyrule, except for guarded respawning chests.
 
 ## **Saving and Death System**
 This mod also adds in the option to disable manual saving and autosaves. What this means is you can ONLY save at Campfires, Inns, and Sleeping in beds. Autosave will be made in Dungeons and Divine Beasts. This also creates Checkpoints, which leads into the Death System.
