@@ -27,8 +27,8 @@ The Whip Sword has been added to the game. This weapon is the "Sword of the Crea
 The Lynel Axe is an effective weapon against Lynels, dealing 4x damage.
 There is now also [Magical Weapons](https://gamebanana.com/mods/289740) with elemental effects. You can find these weapons killing Stalnox. These weapons can be found in chests hidden around Hyrule, except for guarded respawning chests.
 
-## **Enemies Leveling System**
-The enemies leveling system in Breath of the Wild has been overhauled. As you complete Dungeons or Divine Beasts, enemies will enter higher tiers, gain more HP, and deal more damage. Along with that, they will also be equipped with even stronger weapons.
+## **Enemies Scaling System**
+The enemies scaling system in Breath of the Wild has been overhauled. As you complete Dungeons or Divine Beasts, enemies will enter higher tiers, gain more HP, and deal more damage. Along with that, they will also be equipped with even stronger weapons.
 
 ### Start of the Game:
 Random Junior and Middle Stals; Junior Enemies; Mini Baby Guardians; Junior Lynels.
