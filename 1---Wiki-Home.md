@@ -1,3 +1,4 @@
+![DAR](https://imgur.com/a/EyQLZ6v)
 # **Dark Army Resurrection**
 Something went wrong with the ritual that awakened Link, maybe Zelda said the wrong words, who knows, the fact is that the Dark Army has been awakened.
 
