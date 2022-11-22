@@ -41,7 +41,7 @@ All Normal Arrows Bundle contains double quantity.
 ## Long Throw and Kick Bombs and Cuccos
 Enhance the power and distance of throwing objects and kick round bombs and Cuccos. Square bombs will be throwed.
 
-##Respawnable Chests
+## Respawnable Chests
 Guarded chests respawn after a blood moon.
 
 ## Rebalanced Flurry Rush
