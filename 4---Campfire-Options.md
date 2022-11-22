@@ -35,9 +35,13 @@ Disable Change Equip means you cannot change armor while you are Fighting, Swimm
 > * Hero's Souls (Champion Abilities)
 This prohibition is different from the rest. Disable Hero's Souls means you cannot use Champions Abilities while in Divine Beasts or Hyrule Castle. You can still use your abilities during the rest of the game. Disable (DEFAULT)
 
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6311ee686423c.jpg)
+
 * **Punitive Death**
 
 Punitive Death means that all monsters respawn on death. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees. You respawn at the nearest checkpoint. This is the ultimate Souls mechanic.
+
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6311ee6871fd6.jpg)
 
 * **Punitive Blood Moon**
 
@@ -61,10 +65,14 @@ There's a new Locked Chest mechanic. Chests now require a key to unlock them. Wi
 > * Random Chests
 > * Default Chests
 
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6311ee686bcad.jpg)
+
 * **Warping System**
 
 Fast Travel is a very powerful tool within the world of Breath of the Wild. However, the system is antithetical to a Souls Like experience, so restrictions have been put on Fast Travel. Sheikah Batteries are now required to Fast Travel. You can find batteries from destroying Guardians. You can carry a maximum of 5 batteries.
 Enable (DEFAULT)
+
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6311ee69775e8.jpg)
 
 * **Spirit Orbs**
 
@@ -87,6 +95,8 @@ Removes the notifications on when you pick up new items in the game. Disable Not
 
 ### Show Active Options
 Here you can see a list of all your active options.
+
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/633d48ac475fd.jpg)
 
 ***
 
@@ -143,6 +153,8 @@ Here you can choose which enemies will randomly spawn
 
 ### Show Active Enemies
 Here you can see a list of all your active options.
+
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/633d48ac3cc5b.jpg)
 
 ***
 
