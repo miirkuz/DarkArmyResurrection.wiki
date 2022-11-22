@@ -32,6 +32,8 @@ Ancient Shields will auto-reflect Guardian Beams. This is up to you, if you are 
 ## Enable Blood
 Enemies will bleed, may cause bug with enemies animations.
 
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6379ee491ce6d.jpg)
+
 ## Disable Safe Areas
 Enemies will spawn everywhere, even inside villages and stables.
 
@@ -110,6 +112,8 @@ This adds in the Skill Souls system. [Click here](https://github.com/Baxmann/Dar
 
 * High Souls Drops - There's a 30% chance of a skill soul dropping.
 
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/630f17213edd5.jpg)
+
 ## Camera Selection
 Changes how the camera looks and operates. This mod is different than the FOV Mod.
 * Use Default Camera
@@ -141,6 +145,8 @@ Cursed Heads are often found in Divine Beasts in the base game. In Second Wind, 
 * High Probability - 20% Yellow, 30% Orange, 40% Red, 50% Blue, 60% Green, 70% Purple and Elemental
 * Very High Probability - 30% Yellow, 40% Orange, 50% Red, 60% Blue, 70% Green, 80% Purple and Elemental
 * Extremely High Probability - 40% Yellow, 50% Orange, 60% Red, 70% Blue, 80% Green, 90% Purple and Elemental
+
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6379ee4ad3d18.jpg)
 
 ## Enemies Drops Keese and Chuchus Probability
 This adds a new mechanic: when you kill enemies like Yigas, Talus, Wizzrobes, and Guardians, they have a probability to drop Keese and Chuchus on death. For example, Guardians have probability to drop Electric Chuchus.
