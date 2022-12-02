@@ -26,4 +26,4 @@ If you look to an extra challenge to finish your game, that's your option. You g
 
 ## Default
 
-This is the regular Vanilla fight.
+This is the regular Vanilla final fight.
