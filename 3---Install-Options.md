@@ -102,7 +102,7 @@ Makes Nights much darker. [Mod](https://gamebanana.com/mods/49535) developed by 
 # Single Choice Options
 
 ## Soul System Based on 3 Skill Levels
-This adds in the Skill Souls system. [Click here](https://github.com/Baxmann/DarkArmyResurrection/wiki#skill-souls-system) to find out more about the Skill Souls system.
+This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/DarkArmyResurrection/wiki/1---Wiki-Home#skill-souls-system) to find out more about the Skill Souls system.
 
 * Don't use Skill System
 
