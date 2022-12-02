@@ -1,4 +1,7 @@
 # Multiple Choice Options
+## (((Boss Rush Mode)))
+Require BCML 3.9.27 or higher, for a full description of this option, click [here](https://github.com/miirkuz/DarkArmyResurrection/wiki/5-Endgame-Options#boss-rush-mode)
+
 ## Second Wind Compatibility
 This adds compatibility for Second Wind for DAR. Always keep Second Wind at the bottom of the load order.
 
@@ -73,7 +76,7 @@ Enemies will be faster and more agressive.
 More enemies inside Divine Beasts.
 
 ## Harder Bosses
-Bosses will have double life, more resistance and will take less damage on weakpoints.
+Bosses will have double life, more resistance and will take less damage on weakpoints, (((and they gonna be stronger, faster and more aggressive)))
 
 ## Custom Player Stats
 Custom Attack, Defense, Skills, Speed and Stamina. You run and climb faster. However, jumping costs stamina, and stamina drains faster. This is based off the [Class Maker Mod](https://gamebanana.com/mods/49768), so you can customize it even further.
@@ -83,6 +86,9 @@ The reach of the Magnesis Rune is doubled, allowing for grabbing metal objects f
 
 ## Max Fairy Number Reduced to 3
 Moves fairies to key items, and limits the player to having only 3 fairies. NOTE: This prevents cooking with fairies, and thus prevents making any recipes that require fairies. Like for the Fairy Ice-cream in Second Wind.
+
+## (((Scaling Max Fairy Number)))
+You gonna start the game with just one fairy to carry. Every Great Fairy Fountain unlocked give you one more fairy to carry for a maximum of five. NOTE: This prevents cooking with fairies, and thus prevents making any recipes that require fairies. Like for the Fairy Ice-cream in Second Wind.
 
 ## No Fog in Lost Woods
 Removes the teleportation fog in the lost woods. This lets you go wherever you want in the woods.
