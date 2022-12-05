@@ -84,10 +84,7 @@ Custom Attack, Defense, Skills, Speed and Stamina. You run and climb faster. How
 ## Powerful Magnesis Rune
 The reach of the Magnesis Rune is doubled, allowing for grabbing metal objects from father away.
 
-## Max Fairy Number Reduced to 3
-Moves fairies to key items, and limits the player to having only 3 fairies. NOTE: This prevents cooking with fairies, and thus prevents making any recipes that require fairies. Like for the Fairy Ice-cream in Second Wind.
-
-## (((Scaling Max Fairy Number)))
+## Scaling Max Fairy Number
 You gonna start the game with just one fairy to carry. Every Great Fairy Fountain unlocked give you one more fairy to carry for a maximum of five. NOTE: This prevents cooking with fairies, and thus prevents making any recipes that require fairies. Like for the Fairy Ice-cream in Second Wind.
 
 ## No Fog in Lost Woods
