@@ -1,5 +1,5 @@
 # Multiple Choice Options
-## (((Boss Rush Mode)))
+## Boss Rush Mode
 Require BCML 3.9.27 or higher, for a full description of this option, click [here](https://github.com/miirkuz/DarkArmyResurrection/wiki/5-Endgame-Options#boss-rush-mode)
 
 ## Second Wind Compatibility
@@ -76,7 +76,7 @@ Enemies will be faster and more agressive.
 More enemies inside Divine Beasts.
 
 ## Harder Bosses
-Bosses will have double life, more resistance and will take less damage on weakpoints, (((and they gonna be stronger, faster and more aggressive)))
+Bosses will have double life, more resistance and will take less damage on weakpoints, also, they gonna be stronger, faster and more aggressive
 
 ## Custom Player Stats
 Custom Attack, Defense, Skills, Speed and Stamina. You run and climb faster. However, jumping costs stamina, and stamina drains faster. This is based off the [Class Maker Mod](https://gamebanana.com/mods/49768), so you can customize it even further.
