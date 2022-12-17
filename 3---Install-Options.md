@@ -33,7 +33,7 @@ All armors will be upgradeble and dyeble, upgrading armors will also increase th
 Ancient Shields will auto-reflect Guardian Beams. This is up to you, if you are good enough with timing, don't select this; otherwise if you want an extra help against Guardians you should definitely select this. (This option is included in the Overhaul, so if you want to play with the Overhaul you don't need to select this).
 
 ## Enable Blood
-Enemies will bleed, may cause bug with enemies animations.
+Enemies will bleed, cause bug with some enemies effects animations.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6379ee491ce6d.jpg)
 
@@ -59,12 +59,12 @@ One charge for each abilities with fast recharge.
 This let you get the Master Sword with 10 heart instead of 13. This is a personal choice, it's up to you if you want to use this or not.
 
 ## Fixed Level Scaling
-Changes the values of when enemies and weapons should scale. This is not related to Divine Beasts. Best to keep this on, only disable if you know what you're doing.
+Changes the values of when enemies and weapons should scale. This is not related to Divine Beasts. Best to keep this on, only disable if you know what you're doing. **DO NOT SELECT when using ROTP.**
 
 Technical: The scaling score in the base game wasn't designed for the random enemy spawning in the mod. This increases the triggering score, otherwise you'd start seeing gold enemies before the first Divine Beast.
 
 ## Weapons Variety
-Enemies will be equipped with different weapons.
+Enemies will be equipped with different weapons. **DO NOT SELECT when using ROTP.**
 
 ## Hyrule Rebalanced Enemies Poise
 Enemies react to attacks like in Hyrule Rebalanced.
@@ -73,7 +73,7 @@ Enemies react to attacks like in Hyrule Rebalanced.
 Enemies will be faster and more agressive.
 
 ## Harder Divine Beasts
-More enemies inside Divine Beasts.
+More enemies inside Divine Beasts. **DO NOT SELECT when using ROTP.**
 
 ## Harder Bosses
 Bosses will have double life, more resistance and will take less damage on weakpoints, also, they gonna be stronger, faster and more aggressive
@@ -82,7 +82,7 @@ Bosses will have double life, more resistance and will take less damage on weakp
 Custom Attack, Defense, Skills, Speed and Stamina. You run and climb faster. However, jumping costs stamina, and stamina drains faster. This is based off the [Class Maker Mod](https://gamebanana.com/mods/49768), so you can customize it even further.
 
 ## Powerful Magnesis Rune
-The reach of the Magnesis Rune is doubled, allowing for grabbing metal objects from father away.
+The reach of the Magnesis Rune is doubled, allowing for grabbing metal objects from farther away.
 
 ## Scaling Max Fairy Number
 You gonna start the game with just one fairy to carry. Every Great Fairy Fountain unlocked give you one more fairy to carry for a maximum of five. NOTE: This prevents cooking with fairies, and thus prevents making any recipes that require fairies. Like for the Fairy Ice-cream in Second Wind.
