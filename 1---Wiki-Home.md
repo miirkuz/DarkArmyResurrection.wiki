@@ -50,10 +50,10 @@ There is now also [Magical Weapons](https://gamebanana.com/mods/289740) with ele
 ## **Saving and Death System**
 This mod also adds in the option to disable manual saving and autosaves. What this means is you can ONLY save at Campfires, Inns, and Sleeping in beds. Autosave will be made in Dungeons and Divine Beasts. This also creates Checkpoints, which leads into the Death System.
 
-When you die, your death is Punitive. On death, all enemies respawn. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees. You respawn at the nearest checkpoint. This is the Ultimate Souls mechanic.
+When you die, your death is Punitive. On death, all enemies respawn. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees. You respawn at the latest checkpoint. This is the Ultimate Souls mechanic.
 
 ## **Chests System**
-This mod adds 2 new systems to Chests, to make chest rewards more challenging and dynamic.
+This mod adds 3 new systems to Chests, to make chest rewards more challenging and dynamic.
 
 Chests contents can now be randomly generated. As you complete more Divine Beasts, your rewards get better.
 There's a new Locked Chest mechanic. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. Chest Keys can be found inside barrels, boxes, and by killing some enemies. You can carry a maximum of 10 keys. Chests that contain required content, like keys, have not been changed. Along with that, the Second Wind Compatibility option adds in support for those chests added in the mod. Champion Weapon chests have also been protected, along with the chests in the Shrine of Resurrection.
