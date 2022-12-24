@@ -11,12 +11,16 @@ ROTP PATCH - this is the ROTP compatibility patch for DAR. (optional)
 Download Link: https://drive.google.com/file/d/17oq7wqo1APVZD4RK2dCMT-UZdfNFjplL/view?usp=share_link
 
 The install order from lower priority to higher priority is:
+
 *CORE (lowest)
+
 *OPTIONS 
+
 *SW PATCH
+
 *ROTP PATCH (highest)
 
-
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(229).png?raw=true)
 
 Once you have all of the above programs installed and set up correctly, you just download [Dark Army Resurrection](https://gamebanana.com/mods/343366) and just double click on the bnp files and an options menu will show, for a depth description of those options read the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/Install-Options) page. Once DAR is installed, make sure that DAR has higher priority than big mods like Second Wind. This mod require the 'extended memory' graphic pack option in Cemu so make sure to enable it. It is also highly reccomended to install [Ganon Sleeps](https://gamebanana.com/mods/92037) mod, alternate version (filename: [breathofthewild_ganonsleepsalt.zip](https://gamebanana.com/mods/download/92037#FileInfo_676106)) in order to prevent Panic Blood Moons.
 # Troubleshooting
