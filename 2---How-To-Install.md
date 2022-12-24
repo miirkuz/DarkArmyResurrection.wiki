@@ -5,10 +5,10 @@ To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, 
 **OPTIONS** - this contains all the install options for DAR. (essential)
 
 **SW PATCH** - this is the SW compatibility patch for DAR. (optional)
-Download Link: https://drive.google.com/file/d/1Uk7L57tUFA8wOsJkoJYaPweet9zKRD-B/view?usp=share_link
+[Link](https://github.com/miirkuz/DarkArmyResurrection/wiki/6-Compatibility-Patches#second-wind-compatibility-patch-for-dar)
 
 **ROTP PATCH** - this is the ROTP compatibility patch for DAR. (optional)
-Download Link: https://drive.google.com/file/d/17oq7wqo1APVZD4RK2dCMT-UZdfNFjplL/view?usp=share_link
+[Link](https://github.com/miirkuz/DarkArmyResurrection/wiki/6-Compatibility-Patches#relics-of-the-past-compatibility-patch-for-dar-and-second-wind)
 
 The install order from lower priority to higher priority is:
 
