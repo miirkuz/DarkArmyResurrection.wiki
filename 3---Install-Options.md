@@ -125,7 +125,7 @@ Enable Boss Rush Mode entering in Calamity Ganon's Room, when using ROTP, Boss R
 * ROTP - Boss RUsh
 
 ## Starting Health
-Select how many hearts you wanna start with.
+Select with how many hearts you'll begin a new game.
 * 1 Heart
 * 2 Hearts
 *3 Hearts (Original)
