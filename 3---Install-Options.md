@@ -1,12 +1,4 @@
 # Multiple Choice Options
-## Boss Rush Mode
-Require BCML 3.9.27 or higher, for a full description of this option, click [here](https://github.com/miirkuz/DarkArmyResurrection/wiki/5-Endgame-Options#boss-rush-mode)
-
-## Second Wind Compatibility
-This adds compatibility for Second Wind for DAR. Always keep Second Wind at the bottom of the load order.
-
-Specific: Adds in Randomized Chest support, so that Second Wind specific items aren't lost. It also fixes Sleeping Gifts and Evil Crystal drops and convert all Second Wind Stals in Dark Army Stals.
-
 ## Custom Weapon Durability
 3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. (This option is included in the Overhaul, so if you want to play with the Overhaul you don't need to select this).
 
@@ -57,6 +49,9 @@ One charge for each abilities with fast recharge.
 
 ## Master Sword with 10 Hearts
 This let you get the Master Sword with 10 heart instead of 13. This is a personal choice, it's up to you if you want to use this or not.
+
+## Chuchus Split in Two
+When you kill a Senior Chuchu it will split in 2 Middle Chuchus, when you kill a Middle Chuchu it will split in 2 Junior Chuchus. **DO NOT SELECT when using SW**
 
 ## Fixed Level Scaling
 Changes the values of when enemies and weapons should scale. This is not related to Divine Beasts. Best to keep this on, only disable if you know what you're doing. **DO NOT SELECT when using ROTP.**
@@ -115,7 +110,18 @@ This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/Dar
 
 * High Souls Drops - There's a 30% chance of a skill soul dropping.
 
+* ROTP - Low Souls Drops - There's a 10% chance of a skill soul dropping.
+
+* ROTP - Normal Souls Drops - There's a 20% chance of a skill soul dropping.
+
+* ROTP - High Souls Drops (SUGGESTED WITH ROTP) - There's a 30% chance of a skill soul dropping.
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/630f17213edd5.jpg)
+
+## Boss Rush
+Enable Boss Rush Mode entering in Calamity Ganon's Room, when using ROTP, Boss Rush Mode will be unlocked after you complete the game.
+* Don't use Boss Rush
+* Boss Rush
+* ROTP - Boss RUsh
 
 ## Camera Selection
 Changes how the camera looks and operates. This mod is different than the FOV Mod.
@@ -140,6 +146,12 @@ This Option allows for enemies, like Bokoblins, Lizalfos, Moblins, and Hinox to 
 * High Probability - 40% Junior, 50% Middle, 60% Senior, 70% Cursed, 80% Gold
 * Very High Probability - 50% Junior, 60% Middle, 70% Senior, 80% Cursed, 90% Gold
 * 100% Resurrection - Enemies will ALWAYS resurrect.
+* ROTP - Very Low Probability - 10% Junior, 20% Middle, 30% Senior, 40% Cursed, 50% Gold
+* ROTP - Low Probability - 20% Junior, 30% Middle, 40% Senior, 50% Cursed, 60% Gold
+* ROTP - Default Probability (SUGGESTED) - 30% Junior, 40% Middle, 50% Senior, 60% Cursed, 70% Gold
+* ROTP - High Probability - 40% Junior, 50% Middle, 60% Senior, 70% Cursed, 80% Gold
+* ROTP - Very High Probability - 50% Junior, 60% Middle, 70% Senior, 80% Cursed, 90% Gold
+* ROTP - 100% Resurrection - Enemies will ALWAYS resurrect.
 
 ## Select probability of generating Cursed Heads after killing Stal Enemies
 Cursed Heads are often found in Divine Beasts in the base game. In Second Wind, they can spawn in when killing Stal Enemies. However, this lets you change the probability of them spawning in. This also adds in Elemental Cursed Heads.
