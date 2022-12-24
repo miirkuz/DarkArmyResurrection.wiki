@@ -1,29 +1,29 @@
 To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, [Python 3.8.10](https://www.python.org/downloads/release/python-3810/) and [BCML](https://gamebanana.com/tools/6624) version 3.9.24 (highly reccomended) or higher. To improve general compatibility with other mods I've decided to split the mods in 4 part: 
 
-CORE - this contain the core files for DAR. (essential)
+**CORE** - this contain the core files for DAR. (essential)
 
-OPTIONS - this contains all the install options for DAR. (essential)
+**OPTIONS** - this contains all the install options for DAR. (essential)
 
-SW PATCH - this is the SW compatibility patch for DAR. (optional)
+**SW PATCH** - this is the SW compatibility patch for DAR. (optional)
 Download Link: https://drive.google.com/file/d/1Uk7L57tUFA8wOsJkoJYaPweet9zKRD-B/view?usp=share_link
 
-ROTP PATCH - this is the ROTP compatibility patch for DAR. (optional)
+**ROTP PATCH** - this is the ROTP compatibility patch for DAR. (optional)
 Download Link: https://drive.google.com/file/d/17oq7wqo1APVZD4RK2dCMT-UZdfNFjplL/view?usp=share_link
 
 The install order from lower priority to higher priority is:
 
-*CORE (lowest)
+**CORE** (lowest)
 
-*OPTIONS 
+**OPTIONS** 
 
-*SW PATCH
+**SW PATCH**
 
-*ROTP PATCH (highest)
+**ROTP PATCH** (highest)
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(229).png?raw=true)
 
 After installing all the DAR parts and set the right priority, close BCML, go in your bcml folder and delete the content of the 'merged' folder (C:\Users\XXX\AppData\Local\bcml\merged), open bcml and click on remerge, then finally launch the game.
-When installing the OPTION module, once you double click on the bnp file, an options menu will be shown. For a depth description of those options read the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/3---Install-Options) page. Once DAR is installed, make sure that DAR has higher priority than big mods like Second Wind. This mod require the 'extended memory' graphic pack option in Cemu so make sure to enable it. It is also highly reccomended to install [Ganon Sleeps](https://gamebanana.com/mods/92037) mod, alternate version (filename: [breathofthewild_ganonsleepsalt.zip](https://gamebanana.com/mods/download/92037#FileInfo_676106)) in order to prevent Panic Blood Moons.
+When installing the OPTION module, once you double click on the bnp file, an options menu will be shown. For a depth description of those options read the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/3---Install-Options) page. This mod require the 'extended memory' graphic pack option in Cemu so make sure to enable it. It is also highly reccomended to install [Ganon Sleeps](https://gamebanana.com/mods/92037) mod, alternate version (filename: [breathofthewild_ganonsleepsalt.zip](https://gamebanana.com/mods/download/92037#FileInfo_676106)) in order to prevent Panic Blood Moons.
 # Troubleshooting
 After installing, if the game randomly crash after a couple of minutes of playing, you may try one of those methods which works great with me.
 
@@ -40,6 +40,6 @@ After installing, if the game randomly crash after a couple of minutes of playin
 
 **3rd method**
 
-If you still get problems try to repeat 2nd method but when you are installing BCML, type: `pip install bcml==3.9.27`
+If you still get problems try to repeat 2nd method but when you are installing BCML, type: `pip install bcml==3.9.24`
 
 This version of BCML is the one I used for testing the mods, it runs perfectly.
