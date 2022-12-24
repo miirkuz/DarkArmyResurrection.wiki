@@ -24,4 +24,5 @@ Dowload Link:
 This patch works also to improve compatibility with Relics of the Past and Second Wind (without DAR), so if you are not using DAR but you still want to play with ROTP and SW, this patch will work for you.
 
 The installation priority must follow the image below
+
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(229).png?raw=true)
