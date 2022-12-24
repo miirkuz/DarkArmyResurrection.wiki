@@ -115,6 +115,7 @@ This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/Dar
 * ROTP - Normal Souls Drops - There's a 20% chance of a skill soul dropping.
 
 * ROTP - High Souls Drops (SUGGESTED WITH ROTP) - There's a 30% chance of a skill soul dropping.
+
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/630f17213edd5.jpg)
 
 ## Boss Rush
