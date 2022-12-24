@@ -16,7 +16,7 @@ Download Link:
 * ROTP custom Events support
 * ROTP custom scaling support
 * Boss Rush support
-* Fast cooking support (optional)
+* Fast cooking support (optional, DO NOT SELECT WITH DAR)
 * Shild Surf Boost (optional)
 
 Dowload Link:
