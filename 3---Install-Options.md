@@ -124,6 +124,14 @@ Enable Boss Rush Mode entering in Calamity Ganon's Room, when using ROTP, Boss R
 * Boss Rush
 * ROTP - Boss RUsh
 
+## Starting Health
+Select how many hearts you wanna start with.
+* 1 Heart
+* 2 Hearts
+*3 Hearts (Original)
+* 4 Hearts
+* 5 Hearts
+
 ## Camera Selection
 Changes how the camera looks and operates. This mod is different than the FOV Mod.
 * Use Default Camera
