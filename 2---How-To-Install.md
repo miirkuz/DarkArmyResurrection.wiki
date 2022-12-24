@@ -1,4 +1,24 @@
-To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, [Python 3.8.10](https://www.python.org/downloads/release/python-3810/) and [BCML](https://gamebanana.com/tools/6624) version 3.9.27 or higher. Once you have all of the above programs installed and set up correctly, you just download [Dark Army Resurrection](https://gamebanana.com/mods/343366) and just double click on the bnp files and an options menu will show, for a depth description of those options read the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/Install-Options) page. Once DAR is installed, make sure that DAR has higher priority than big mods like Second Wind. This mod require the 'extended memory' graphic pack option in Cemu so make sure to enable it. It is also highly reccomended to install [Ganon Sleeps](https://gamebanana.com/mods/92037) mod, alternate version (filename: [breathofthewild_ganonsleepsalt.zip](https://gamebanana.com/mods/download/92037#FileInfo_676106)) in order to prevent Panic Blood Moons.
+To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, [Python 3.8.10](https://www.python.org/downloads/release/python-3810/) and [BCML](https://gamebanana.com/tools/6624) version 3.9.24 (highly reccomended) or higher. To improve general compatibility with other mods I've decided to split the mods in 4 part: 
+
+CORE - this contain the core files for DAR. (essential)
+
+OPTIONS - this contains all the install options for DAR. (essential)
+
+SW PATCH - this is the SW compatibility patch for DAR. (optional)
+Download Link: https://drive.google.com/file/d/1Uk7L57tUFA8wOsJkoJYaPweet9zKRD-B/view?usp=share_link
+
+ROTP PATCH - this is the ROTP compatibility patch for DAR. (optional)
+Download Link: https://drive.google.com/file/d/17oq7wqo1APVZD4RK2dCMT-UZdfNFjplL/view?usp=share_link
+
+The install order from lower priority to higher priority is:
+*CORE (lowest)
+*OPTIONS 
+*SW PATCH
+*ROTP PATCH (highest)
+
+
+
+Once you have all of the above programs installed and set up correctly, you just download [Dark Army Resurrection](https://gamebanana.com/mods/343366) and just double click on the bnp files and an options menu will show, for a depth description of those options read the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/Install-Options) page. Once DAR is installed, make sure that DAR has higher priority than big mods like Second Wind. This mod require the 'extended memory' graphic pack option in Cemu so make sure to enable it. It is also highly reccomended to install [Ganon Sleeps](https://gamebanana.com/mods/92037) mod, alternate version (filename: [breathofthewild_ganonsleepsalt.zip](https://gamebanana.com/mods/download/92037#FileInfo_676106)) in order to prevent Panic Blood Moons.
 # Troubleshooting
 After installing, if the game randomly crash after a couple of minutes of playing, you may try one of those methods which works great with me.
 
