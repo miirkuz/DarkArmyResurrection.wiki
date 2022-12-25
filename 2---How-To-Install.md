@@ -22,14 +22,14 @@ The install order from lower priority to higher priority is:
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(229).png?raw=true)
 
-After installing all the DAR parts and set the right priority, close BCML, go in your bcml folder and delete the content of the 'merged' folder (C:\Users\XXX\AppData\Local\bcml\merged), open bcml and click on remerge, then finally launch the game.
+After installing all the DAR parts and set the right priority, close BCML, go in your bcml folder (C:\Users\XXX\AppData\Local\bcml) and delete the folder called 'cef_cache', then delete the content of the 'merged' folder (C:\Users\XXX\AppData\Local\bcml\merged), open bcml and click on remerge, then finally launch the game.
 When installing the OPTION module, once you double click on the bnp file, an options menu will be shown. For a depth description of those options read the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/3---Install-Options) page. This mod require the 'extended memory' graphic pack option in Cemu so make sure to enable it. It is also highly reccomended to install [Ganon Sleeps](https://gamebanana.com/mods/92037) mod, alternate version (filename: [breathofthewild_ganonsleepsalt.zip](https://gamebanana.com/mods/download/92037#FileInfo_676106)) in order to prevent Panic Blood Moons.
 # Troubleshooting
 After installing, if the game randomly crash after a couple of minutes of playing, you may try one of those methods which works great with me.
 
 **1st method**
-* Go to your BCML folder, then open the 'merged' folder and delete its content.
-* Open BCML and click on the 'Remerge' button
+* Close BCML, go to your BCML folder (C:\Users\XXX\AppData\Local\bcml), here delete the folder called 'cef_cache', then open the 'merged' folder and delete its content
+* Open BCML and click on the 'Remerge' button, once merging is done, launch the game
 
 **2nd method**
 * Uninstall BCML, open a teminal and type: pip uninstall bcml
@@ -37,6 +37,7 @@ After installing, if the game randomly crash after a couple of minutes of playin
 * Download and install Python 3.8.10 from [here](https://www.python.org/downloads/release/python-3810/)
 * Make sure to select 'Add Python to Path' during Python installation
 * Install BCML, open a terminal and type: `pip install bcml`
+* Follow 1st method instruction
 
 **3rd method**
 
