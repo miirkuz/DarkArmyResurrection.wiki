@@ -1,7 +1,5 @@
 To improve compatibility with bigger mods like Second Wind and Relics of the Past, you'll need to install a specific compatibility patch.
 
-[Download Link](https://gamebanana.com/mods/418508)
-
 # Relics of the Past compatibility patch for DAR and Second Wind
 * ROTP custom weapons, items and drops support
 * ROTP custom Events support
@@ -22,6 +20,8 @@ The above patch works also to improve compatibility with Relics of the Past and 
 * Evil Crystal drops support
 * Converted all Second Wind Stals in Dark Army Stals.
 * Ordon Goddess Statue
+
+[Download Link](https://gamebanana.com/mods/418508)
 
 The installation priority must follow the image below
 
