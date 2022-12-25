@@ -24,7 +24,7 @@ All armors will be upgradeble and dyeble, upgrading armors will also increase th
 ## Ancient Shield Auto-Reflect Guardian Beams
 Ancient Shields will auto-reflect Guardian Beams. This is up to you, if you are good enough with timing, don't select this; otherwise if you want an extra help against Guardians you should definitely select this. (This option is included in the Overhaul, so if you want to play with the Overhaul you don't need to select this).
 
-## Enable Blood
+## Enable Blood (EXPERIMENTAL)
 Enemies will bleed, cause bug with some enemies effects animations.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6379ee491ce6d.jpg)
@@ -119,10 +119,10 @@ This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/Dar
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/630f17213edd5.jpg)
 
 ## Boss Rush
-Enable Boss Rush Mode entering in Calamity Ganon's Room, when using ROTP, Boss Rush Mode will be unlocked after you complete the game.
+Still in an EXPERIMENTAL version, Boss Rush Mode is a new challenge that consist in defeating all bosses in a row. It's highly reccomanded to SELECT THIS OPTION AFTER YOU DEFAT YIGA BOSS, otherwise you gonna be locked in a loop when you gonna face Yiga Boss. To enter in the Boss Rush Mode just go inside the Calamity Ganon Boss room (when using ROTP, Boss Rush Mode will be unlocked after you complete the game). 
 * Don't use Boss Rush
-* Boss Rush
-* ROTP - Boss RUsh
+* Boss Rush (EXPERIMENTAL)
+* ROTP - Boss Rush (EXPERIMENTAL)
 
 ## Starting Health
 Select with how many hearts you'll begin a new game.
