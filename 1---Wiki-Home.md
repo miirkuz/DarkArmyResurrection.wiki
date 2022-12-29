@@ -1,6 +1,8 @@
 # **Dark Army Resurrection**
 Something went wrong with the ritual that awakened Link, maybe Zelda said the wrong words, who knows, the fact is that the Dark Army has been awakened.
 
+Join [Dark Army Resurrection Discord Server](https://discord.gg/Xcrf7cSwP9) to get full support, updates, beta versions, troubleshoting and more.
+This mod require a specific procedure to be installed correctly, so make sure to take a look on [How To Install](https://github.com/miirkuz/DarkArmyResurrection/wiki/2---How-To-Install)
 This mod has many design changes and pillars. Most of the changes are explained at length in the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/3---Install-Options) page or on the [Campfire Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/4---Campfire-Options) page.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/logo_DAR_YT.jpg)
