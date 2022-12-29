@@ -151,3 +151,11 @@ With Punitive Blood Moons and Punitive Death, you lose all temporary souls you h
 * Level 1: Speed Decreased by 30%
 * Level 2: Default Speed
 * Level 3: Speed Increased by 2 times
+
+## **Random Crash Areas**
+
+The most of the Random Crashes has been fixed in this release, however there are some areas on the map that are still kind of affected by random crashes. 
+
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot_215.png?raw=true)
+
+Red areas showed on the map are the one that can be affected by random crashes, so in those areas autoplaced enemies will be auto limited. Before approaching this area, save the game and reload your save. This will prevent the most of the crashes in those areas.
