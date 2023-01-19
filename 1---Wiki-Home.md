@@ -114,27 +114,30 @@ Weapons - Wind Based Magical Weapons, Great Eagle Bow.
 Items - Bomb Arrows Bundle (x10), Diamond.
 
 ## **Skill Souls System**
-This system is to make the player grow stronger as they progress through the game. This system comes in 2 parts: The Soul and the Skill. When acquiring a Soul, it will randomly upgrade one of the player Skills. This can range from different weapon types, like Large Swords, Spears, Bows, and Regular Swords, to other things like Flurry Rush and Run Speed.
+This system is to make the player grow stronger as they progress through the game. This system comes in 4 parts: Ancient Souls, Ancient Giant Souls, Temporary Skills and Permanent Skills. You need to collect 3 Souls of the same kind in order to get a Skill Level upgrade. 
 
-At the beginning of the game, you start with no Souls, but as you kill enemies you gain Temporary Souls. There are also 2 different types of Souls: Weak Souls and Strong Souls. Weak Souls are dropped by Bokoblin, Lizalfos, Moblins, Yigas and Wizzrobes, while Strong Souls (Soul+) are dropped by Lynels, Talus, Hinox and Moldugas. Weak Souls give Level 1 Skills, while Strong Souls give Level 2 Skills.
+To reach Level 1 (or Level 2 if you have completed the Divine Beast obtaining a permanent Skill), you'll need to collect 3 Ancient Souls of the same skill instead of just 1. For example to reach Sword Skill Level 1 you'll need to collect 3 Sword Ancient Souls. Ancient Souls are dropped by Bokoblin, Lizalfos, Moblins, Yigas and Wizzrobes.
+
+To reach Level 2 (or Level 3 if you have completed the Divine Beast obtaining a permanent Skill), you'll need to collect 3 Ancient Giant Souls of the same skill instead of just 1, and you need to unlock the previous skill level. For example to reach Sword Skill Level 2 you'll need to collect 3 Sword Ancient Giant Souls, and you need to unlock Sword Skill Level 1 collecting 3 Sword Ancient Giant Souls. Ancient Giant Souls are dropped by Lynels, Hinox, Talus and Moldugas.
 
 However, after completing Divine Beasts you gain Permanent Soul Upgrades, depending on the Divine Beast. Completing Divine Beasts will unlock a permanent Level 1 Skill for the respective weapon:
 
 * Divine Beast Vah Ruta will unlock a permanent Level 1 Skill with Spears
-A Weak Soul will increase it to a Level 2 Spear Skill, and a Strong Soul will increase it to a Level 3 Spear Skill
+An Ancient Soul will increase it to a Level 2 Spear Skill, and an Ancient Giant Soul will increase it to a Level 3 Spear Skill
 
 * Divine Beast Vah Naboris will unlock a permanent Level 1 skill with Small Swords
-A Weak Soul will increase it to a Level 2 Small Swords Skill, and a Strong Soul will increase it to a Level 3 Small Swords Skill
+An Ancient Soul will increase it to a Level 2 Small Swords Skill, and An Ancient Giant Soul will increase it to a Level 3 Small Swords Skill
 
 * Divine Beast Vah Rudania will unlock a permanent Level 1 skill with Large Swords
-A Weak Soul will increase it to a Level 2 Large Swords Skill, and a Strong Soul will increase it to a Level 3 Large Swords Skill
+An Ancient Soul will increase it to a Level 2 Large Swords Skill, and An Ancient Giant Soul will increase it to a Level 3 Large Swords Skill
 
 * Divine Beast Vah Medoh will unlock a permanent Level 1 skill with Flurry Rush and Bows
-A Weak Soul will increase it to a Level 2 Bow Skill, and a Strong Soul will increase it to a Level 3 Bow Skill
+An Ancient Soul will increase it to a Level 2 Bow Skill, and An Ancient Giant Soul will increase it to a Level 3 Bow Skill
 
-A Weak Soul will increase it to a Level 2 Flurry Rush Skill, and a Strong Soul will increase it to a Level 3 Flurry Rush Skill
+An Ancient Soul will increase it to a Level 2 Flurry Rush Skill, and An Ancient Giant Soul will increase it to a Level 3 Flurry Rush Skill
 
-With Punitive Blood Moons and Punitive Death, you lose all temporary souls you have accumulated. To preserve your skills you need a Red Star, a magical artifact that is destroyed in place of your souls. You can hold a maximum of 3 Red Stars, and they can be bought, like Skills, from Kilton.
+Punitive Death and Punitive Blood Moon will destroy all your temporary souls collected and you'll lose 1 level for each skill, unless you have a Red Star, in this case your souls and your skills will be saved. Red Stars are magical artifact that will be destroyed in place of your Souls and Skills, protecting them. You can hold a maximum of 3 Red Stars, and they are dropped by Bokoblin, Lizalfos, Moblins, Yigas, Wizzrobes Lynels, Hinox, Talus and Moldugas.
+This will enhance the experience with the Soul System which will be based on farming souls, promoting fights. 
 
 ### **Skill Levels**
 **Weapons (Small and Large Swords, Spears)**
@@ -154,7 +157,9 @@ With Punitive Blood Moons and Punitive Death, you lose all temporary souls you h
 * Level 0: Speed Decreased by 60%
 * Level 1: Speed Decreased by 30%
 * Level 2: Default Speed
-* Level 3: Speed Increased by 2 times
+* Level 3: Speed Increased by 2 times and Archery Stamina
+
+Archery Stamina will make the Stamina Wheel works like when you are entering Divine Beast Vah Medoh, opening the paraglider will fully recover your Stamina.
 
 ## **Random Crash Areas**
 
