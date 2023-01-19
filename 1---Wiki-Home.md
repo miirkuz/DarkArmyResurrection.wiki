@@ -165,6 +165,6 @@ Archery Stamina will make the Stamina Wheel works like when you are entering Div
 
 The most of the Random Crashes has been fixed in this release, however there are some areas on the map that are still kind of affected by random crashes. 
 
-![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot_215.png?raw=true)
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(259).png)
 
 Red areas showed on the map are the one that can be affected by random crashes, so in those areas autoplaced enemies will be auto limited. Before approaching this area, save the game and reload your save. This will prevent the most of the crashes in those areas.
