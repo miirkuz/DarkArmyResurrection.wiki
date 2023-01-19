@@ -1,4 +1,33 @@
 # Multiple Choice Options
+## Harder Enemies
+Enemies will be faster and more agressive.
+
+## Hyrule Rebalanced Enemies Poise
+Enemies react to attacks like in Hyrule Rebalanced.
+
+## Harder Bosses
+Bosses will have double life, more resistance and will take less damage on weakpoints, also, they gonna be stronger, faster and more aggressive
+
+## Black Stals
+Changes the color of Stals to be black.
+
+## Darker Nights
+Makes Nights much darker. [Mod](https://gamebanana.com/mods/49535) developed by [Silentverge](https://gamebanana.com/members/1680793).
+
+## Weapons Variety
+Enemies will be equipped with different weapons. **DO NOT SELECT when using ROTP.**
+
+## Custom Barrels, Boxes and Pots Drops
+Barrels will contain random food, Iron Boxes contain random Roasted Food, Wood Boxes contain random Items, Pots contain Rupees. **DO NOT SELECT when using ROTP.**
+
+## Harder Divine Beasts
+More enemies inside Divine Beasts. **DO NOT SELECT when using ROTP.**
+
+## Fixed Level Scaling
+Changes the values of when enemies and weapons should scale. This is not related to Divine Beasts. Best to keep this on, only disable if you know what you're doing. **DO NOT SELECT when using ROTP.**
+
+Technical: The scaling score in the base game wasn't designed for the random enemy spawning in the mod. This increases the triggering score, otherwise you'd start seeing gold enemies before the first Divine Beast.
+
 ## Custom Weapon Durability
 3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. (This option is included in the Overhaul, so if you want to play with the Overhaul you don't need to select this).
 
@@ -50,29 +79,6 @@ One charge for each abilities with fast recharge.
 ## Master Sword with 10 Hearts
 This let you get the Master Sword with 10 heart instead of 13. This is a personal choice, it's up to you if you want to use this or not.
 
-## Chuchus Split in Two
-When you kill a Senior Chuchu it will split in 2 Middle Chuchus, when you kill a Middle Chuchu it will split in 2 Junior Chuchus. **DO NOT SELECT when using SW**
-
-## Fixed Level Scaling
-Changes the values of when enemies and weapons should scale. This is not related to Divine Beasts. Best to keep this on, only disable if you know what you're doing. **DO NOT SELECT when using ROTP.**
-
-Technical: The scaling score in the base game wasn't designed for the random enemy spawning in the mod. This increases the triggering score, otherwise you'd start seeing gold enemies before the first Divine Beast.
-
-## Weapons Variety
-Enemies will be equipped with different weapons. **DO NOT SELECT when using ROTP.**
-
-## Hyrule Rebalanced Enemies Poise
-Enemies react to attacks like in Hyrule Rebalanced.
-
-## Harder Enemies
-Enemies will be faster and more agressive.
-
-## Harder Divine Beasts
-More enemies inside Divine Beasts. **DO NOT SELECT when using ROTP.**
-
-## Harder Bosses
-Bosses will have double life, more resistance and will take less damage on weakpoints, also, they gonna be stronger, faster and more aggressive
-
 ## Custom Player Stats
 Custom Attack, Defense, Skills, Speed and Stamina. You run and climb faster. However, jumping costs stamina, and stamina drains faster. This is based off the [Class Maker Mod](https://gamebanana.com/mods/49768), so you can customize it even further.
 
@@ -90,12 +96,6 @@ This will make the moon three times bigger, to ehnance the dark atmosphere of th
 
 ## Light Enemies Recolor
 This will lightly recolor Moblins, Lizalfos, and Bokoblins to match their skill level.
-
-## Dark Stals
-Changes the color of Stals to be black.
-
-## Darker Nights
-Makes Nights much darker. [Mod](https://gamebanana.com/mods/49535) developed by [Silentverge](https://gamebanana.com/members/1680793).
 
 # Single Choice Options
 
@@ -120,7 +120,7 @@ This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/Dar
 
 ## Boss Rush
 Still in an EXPERIMENTAL version, Boss Rush Mode is a new challenge that consist in defeating all bosses in a row. It's highly reccomanded to SELECT THIS OPTION AFTER YOU DEFAT YIGA BOSS, otherwise you gonna be locked in a loop when you gonna face Yiga Boss. To enter in the Boss Rush Mode just go inside the Calamity Ganon Boss room (when using ROTP, Boss Rush Mode will be unlocked after you complete the game). 
-* Don't use Boss Rush
+* Don't use Boss Rush (SUGGESTED)
 * Boss Rush (EXPERIMENTAL)
 * ROTP - Boss Rush (EXPERIMENTAL)
 
