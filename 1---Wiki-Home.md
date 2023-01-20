@@ -122,19 +122,23 @@ To reach Level 2 (or Level 3 if you have completed the Divine Beast obtaining a 
 
 However, after completing Divine Beasts you gain Permanent Soul Upgrades, depending on the Divine Beast. Completing Divine Beasts will unlock a permanent Level 1 Skill for the respective weapon:
 
-* Divine Beast Vah Ruta will unlock a permanent Level 1 Skill with Spears
-An Ancient Soul will increase it to a Level 2 Spear Skill, and an Ancient Giant Soul will increase it to a Level 3 Spear Skill
+* Divine Beast Vah Ruta will unlock a permanent Level 1 Skill with Spears.
 
-* Divine Beast Vah Naboris will unlock a permanent Level 1 skill with Small Swords
-An Ancient Soul will increase it to a Level 2 Small Swords Skill, and An Ancient Giant Soul will increase it to a Level 3 Small Swords Skill
+Getting 3 Ancient Souls will increase it to a Level 2 Spear Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Spear Skill.
 
-* Divine Beast Vah Rudania will unlock a permanent Level 1 skill with Large Swords
-An Ancient Soul will increase it to a Level 2 Large Swords Skill, and An Ancient Giant Soul will increase it to a Level 3 Large Swords Skill
+* Divine Beast Vah Naboris will unlock a permanent Level 1 skill with Small Swords.
 
-* Divine Beast Vah Medoh will unlock a permanent Level 1 skill with Flurry Rush and Bows
-An Ancient Soul will increase it to a Level 2 Bow Skill, and An Ancient Giant Soul will increase it to a Level 3 Bow Skill
+Getting 3 Ancient Souls will increase it to a Level 2 Small Swords Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Small Swords Skill.
 
-An Ancient Soul will increase it to a Level 2 Flurry Rush Skill, and An Ancient Giant Soul will increase it to a Level 3 Flurry Rush Skill
+* Divine Beast Vah Rudania will unlock a permanent Level 1 skill with Large Swords.
+
+Getting 3 Ancient Souls will increase it to a Level 2 Large Swords Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Large Swords Skill.
+
+* Divine Beast Vah Medoh will unlock a permanent Level 1 skill with Flurry Rush and Bows.
+
+Getting 3 Ancient Souls will increase it to a Level 2 Bow Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Bow Skill.
+
+Getting 3 Ancient Souls will increase it to a Level 2 Flurry Rush Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Flurry Rush Skill.
 
 Punitive Death and Punitive Blood Moon will destroy all your temporary souls collected and you'll lose 1 level for each skill, unless you have a Red Star, in this case your souls and your skills will be saved. Red Stars are magical artifact that will be destroyed in place of your Souls and Skills, protecting them. You can hold a maximum of 3 Red Stars, and they are dropped by Bokoblin, Lizalfos, Moblins, Yigas, Wizzrobes Lynels, Hinox, Talus and Moldugas.
 This will enhance the experience with the Soul System which will be based on farming souls, promoting fights. 
