@@ -120,7 +120,7 @@ To reach Level 1 (or Level 2 if you have completed the Divine Beast obtaining a 
 
 To reach Level 2 (or Level 3 if you have completed the Divine Beast obtaining a permanent Skill), you'll need to collect 3 Ancient Giant Souls of the same skill instead of just 1, and you need to unlock the previous skill level. For example to reach Sword Skill Level 2 you'll need to collect 3 Sword Ancient Giant Souls, and you need to unlock Sword Skill Level 1 collecting 3 Sword Ancient Giant Souls. Ancient Giant Souls are dropped by Lynels, Hinox, Talus and Moldugas.
 
-However, after completing Divine Beasts you gain Permanent Soul Upgrades, depending on the Divine Beast. Completing Divine Beasts will unlock a permanent Level 1 Skill for the respective weapon:
+However, after completing Divine Beasts you gain Permanent Skill Upgrades, depending on the Divine Beast. Completing Divine Beasts will unlock a permanent Level 1 Skill for the respective weapon:
 
 * Divine Beast Vah Ruta will unlock a permanent Level 1 Skill with Spears.
 Getting 3 Ancient Souls will increase it to a Level 2 Spear Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Spear Skill.
@@ -138,25 +138,77 @@ Getting 3 Ancient Souls will increase it to a Level 2 Flurry Rush Skill, while 3
 Punitive Death and Punitive Blood Moon will destroy all your temporary souls collected and you'll lose 1 level for each skill, unless you have a Red Star, in this case your souls and your skills will be saved. Red Stars are magical artifact that will be destroyed in place of your Souls and Skills, protecting them. You can hold a maximum of 3 Red Stars, and they are dropped by Bokoblin, Lizalfos, Moblins, Yigas, Wizzrobes Lynels, Hinox, Talus and Moldugas.
 This will enhance the experience with the Soul System which will be based on farming souls, promoting fights. 
 
-### **Skill Levels**
-**Weapons (Small and Large Swords, Spears)**
-* Level 1: Unlocks advanced combos and will increase the attack speed by 15%
-* Level 2: Increases the attack speed by 30% and will unlock the multi-hit charge attack
-* Level 3: Unlocks the ultimate multi-hit charge attack and you'll have a 20% chance to finish your combo with a multi-hit finisher
+### **Combat System**
+The DAR Combat System adds new attack animations and a couple of new combat mechanics. It's based on a levelling system included in Dark Army Resurrection, so the higher is your Skill level, the better will be your moveset. Here is a detailed list of the special bonus unlocked by levelling up:
 
-**Flurry Rush**
-* Level 1: One extra hit for each weapons
-* Level 2: Two extra hit for each weapons
-* Level 3: Two extra hit plus multi-hit finisher for each weapons
+**Basic Level**
 
-**Run**
-* Level 1: Running speed increased by 3 times.
+* Bows
+Attack Speed -60%
 
-**Bow**
-* Level 0: Speed Decreased by 60%
-* Level 1: Speed Decreased by 30%
-* Level 2: Default Speed
-* Level 3: Speed Increased by 2 times and Archery Stamina
+* Flurry Rush
+Original Combo Hits
+
+* Weapons
+Original Game moveset
+
+**Level 1**
+
+* Bows
+Attack Speed -30%
+
+* Flurry Rush
+Combo +1/2 Hits
+
+* Weapons 
+Attack Speed +15/20%
+Random Combos
+Random Dash Attack
+
+**Level 2**
+
+* Bows
+Attack Speed Original
+
+* Flurry Rush
+Combo +2/3 Hits
+
+* Weapons
+Attack Speed + 25/35%
+Random Combos
+Random Dash Attack
+Multihit Charge Attack
+Multihit Jump Attack
+Multihit Dash Attack
+
+**Level 3**
+
+* Bows
+Attack Speed X2
+Archiery Stamina
+
+* Flurry Rush
+Combo +3/4 Hits
+Multihit Finisher
+
+* Weapons
+Attack Speed + 40/50%
+Random Combos
+Random Dash Attack
+Ultimate Multihit Charge Attack
+Ultimate Multihit Jump Attack
+Ultimate Multihit Dash Attack
+Multihit Combo Finisher
+
+DAR Combat System also adds Easy Slow Bow, Double Jump Skill available from the beginning of the game, a new method to perform Jump Attack, a new Side Jump Attack, and Archery Stamina.
+
+Easy Slow Bow let you cast Slow Bow Motion from any height, so you just need to press X (Jump) then once in air press ZR. You can cast Slow Motion Bow after a Regular Jump, but you can't cast Slow Motion Bow after a Double Jump, to overide this and cast it after a Double Jump, you need to press X (Jump), press Y (Double Jump), press X (open Parasail), then press ZR (cast Slow Motion Bow).
+
+To perform a double jump just press the Jump button X and once in air, press the Attack Button Y. 
+
+You cannot execute a Jump Attack after a Regular Jump or a Double Jump, to perform a Jump Attack you need to open your Parasail first, then press Y to perform a Jump Attack. So you can perform Jump Attack in 2 ways: the first one is the Low Jump Attack, press X (Jump), quickly press X (open Parasail), then quickly press Y; the second one is the High Jump Attack, press X (Jump), press Y (Double Jump), press X (open Parasail), then  press Y. Those Jump Attacks deal double damage.
+
+To perform a Side Jump Attack you need to press ZL (lock on enemy), press X + left analog vertical direction (Side Jump) and before touching the ground, press Y, this will perform a Short Jump Attack dealing -50% damage when equipped with Spears or Large Swords. Using this technique when equipped with Normal Swords, Link will perform a High Jump so you can press X (open Parasail) and press Y to perform a Jump Attack dealing double damage.
 
 Archery Stamina will make the Stamina Wheel works like when you are entering Divine Beast Vah Medoh, opening the paraglider will fully recover your Stamina.
 
