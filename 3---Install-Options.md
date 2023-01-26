@@ -1,3 +1,27 @@
+# CORE MODULE - Options
+## Rebalanced Drops
+Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
+
+# DAR SW PATCH MODULE - Options
+## Rebalanced Drops
+Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
+
+## Alternative Weapons and Items Revival
+Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
+
+# DAR ROTP PATCH MODULE - Options
+## Rebalanced Drops
+Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
+
+## Alternative Weapons and Items Revival
+Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
+
+## Fast Cooking
+Skip cooking animation. You need to select this just if you'are not using DAR and you want to use this patch to play with Relics + Second Wind
+
+## Shield Surf Boost
+Shield Surf Boost from Relics. You need to select this just if you'are not using DAR and you want to use this patch to play with Relics + Second Wind
+
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-OPTIONS.png?raw=true)
 
 # OPTIONS MODULE - Multiple Choice Options
@@ -55,6 +79,9 @@ All armors will be upgradeble and dyeble, upgrading armors will also increase th
 ## Ancient Shield Auto-Reflect Guardian Beams
 Ancient Shields will auto-reflect Guardian Beams. This is up to you, if you are good enough with timing, don't select this; otherwise if you want an extra help against Guardians you should definitely select this. (This option is included in the Overhaul, so if you want to play with the Overhaul you don't need to select this).
 
+## Alternative Weapons and Items Revival
+Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
+
 ## Enable Blood (EXPERIMENTAL)
 Enemies will bleed, cause bug with some enemies effects animations.
 
@@ -99,7 +126,7 @@ This will make the moon three times bigger, to ehnance the dark atmosphere of th
 ## Light Enemies Recolor
 This will lightly recolor Moblins, Lizalfos, and Bokoblins to match their skill level.
 
-# Single Choice Options
+# **OPTIONS MODULE - Single Choice Options**
 
 ## Soul System Based on 3 Skill Levels
 This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/DarkArmyResurrection/wiki/1---Wiki-Home#skill-souls-system) to find out more about the Skill Souls system.
