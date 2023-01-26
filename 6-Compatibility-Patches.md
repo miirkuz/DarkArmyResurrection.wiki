@@ -35,18 +35,26 @@ The installation priority must follow the image below
 When playing with ROTP+SW+DAR, you won't be able to play some areas due to an incompatibility between ROTP and SW. 
 Here is a list of manual fixes that solve the most of the problems:
 
-* Toto Lake Area (North Zora Domain) has been fixed by the patch.
+* **Toto Lake Area** (North Zora Domain) has been fixed by the patch.
 
-* Roc's Tower
+* **Roc's Tower**
+
 Go in:
+
 C:\Users\xxx\AppData\Local\bcml\mods\0100_RelicsVersion3\aoc\0010\Map\MainField
+
 and delete the folder 'C-2'. 
+
 Open BCML, select Relics and click on Reprocess, then launch the game.
 
-* Woodland Stable and Tower
+* **Woodland Stable and Tower**
+
 Go in:
+
 C:\Users\miirk\AppData\Local\bcml\mods\0101_SecondWindv1.9.13a\aoc\0010\Map\MainField
+
 and delete the folder 'F-3' and 'G-3'. 
+
 Open BCML, select Second Wind and click on Reprocess, then launch the game.
 
-* During Bloody Day, if you try to go in the Great Plateau to kill the Malice Moblin, you'll get a crash. To solve this just go sit at any campfire (outside the Great Plateau area) and turn Autoplacement OFF, then warp to Greap Plateau and complete the Bloody Quest. 
+* **During Bloody Day**, if you try to go in the Great Plateau to kill the Malice Moblin, you'll get a crash. To solve this just go sit at any campfire (outside the Great Plateau area) and turn Autoplacement OFF, then warp to Greap Plateau and complete the Bloody Quest. 
