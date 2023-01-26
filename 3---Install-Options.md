@@ -1,4 +1,4 @@
-# Multiple Choice Options
+# OPTIONS MODULE - Multiple Choice Options
 ## Harder Enemies
 Enemies will be faster and more agressive.
 
