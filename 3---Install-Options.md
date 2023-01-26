@@ -1,3 +1,5 @@
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-OPTIONS.png?raw=true)
+
 # OPTIONS MODULE - Multiple Choice Options
 ## Harder Enemies
 Enemies will be faster and more agressive.
