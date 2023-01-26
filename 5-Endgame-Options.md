@@ -1,3 +1,4 @@
+To enable those options you need to select 'Boss Rush' options during intallation of OPTIONS MODULE. Boss Rush is still experimental and will cause some incompatibility with Divine Beasts terminals, so select 'Boss Rush' option after you have completed Divine Beasts.
 Those options are selectable entering in the Calamity Ganon room inside Hyrule Castle.
 
 ## Boss Rush Mode
