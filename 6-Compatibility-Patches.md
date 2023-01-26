@@ -1,5 +1,7 @@
 To improve compatibility with bigger mods like Second Wind and Relics of the Past, you'll need to install a specific compatibility patch.
 
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-ROTP.png?raw=true)
+
 # Relics of the Past compatibility patch for DAR and Second Wind
 * ROTP custom weapons, items and drops support
 * ROTP custom Events support
@@ -10,7 +12,9 @@ To improve compatibility with bigger mods like Second Wind and Relics of the Pas
 
 [Download Link](https://gamebanana.com/mods/418508)
 
-The above patch works also to improve compatibility with Relics of the Past and Second Wind (without DAR), so if you are not using DAR but you still want to play with ROTP and SW, this patch will work for you.
+The above patch works also to improve compatibility with Relics of the Past and Second Wind (without DAR), so if you are not using DAR but you still want to play with ROTP and SW, this patch will work for you. 
+
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-SW.jpg)
 
 # Second Wind compatibility patch for DAR
 * Second Wind custom weapons, items and drops support
@@ -26,3 +30,23 @@ The above patch works also to improve compatibility with Relics of the Past and 
 The installation priority must follow the image below
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(229).png?raw=true)
+
+# MANUAL FIXES
+When playing with ROTP+SW+DAR, you won't be able to play some areas due to an incompatibility between ROTP and SW. 
+Here is a list of manual fixes that solve the most of the problems:
+
+* Toto Lake Area (North Zora Domain) has been fixed by the patch.
+
+* Roc's Tower
+Go in:
+C:\Users\xxx\AppData\Local\bcml\mods\0100_RelicsVersion3\aoc\0010\Map\MainField
+and delete the folder 'C-2'. 
+Open BCML, select Relics and click on Reprocess, then launch the game.
+
+* Woodland Stable and Tower
+Go in:
+C:\Users\miirk\AppData\Local\bcml\mods\0101_SecondWindv1.9.13a\aoc\0010\Map\MainField
+and delete the folder 'F-3' and 'G-3'. 
+Open BCML, select Second Wind and click on Reprocess, then launch the game.
+
+* During Bloody Day, if you try to go in the Great Plateau to kill the Malice Moblin, you'll get a crash. To solve this just go sit at any campfire (outside the Great Plateau area) and turn Autoplacement OFF, then warp to Greap Plateau and complete the Bloody Quest. 
