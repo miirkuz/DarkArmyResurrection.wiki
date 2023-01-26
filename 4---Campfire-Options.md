@@ -7,6 +7,9 @@ Creates a quicksave and sets your spawn as the campfire if you play with Punitiv
 
 # Customize
 Lets you change your settings
+## AUTOPLACEMENT
+You can see and control the status of the Autoplacement System. When playing with Second Wind or Relics or with both, in some areas the Autoplacement will be auto turned off to prevent crashes. You can manually control the Autoplacement status.
+
 ## Gameplay Options
 Main options like Souls Like Gameplay, Manual Save, Prohibitions, and so on.
 ### Souls Like Gameplay
