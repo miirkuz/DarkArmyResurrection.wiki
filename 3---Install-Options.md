@@ -2,26 +2,6 @@
 ## Rebalanced Drops
 Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
 
-# DAR SW PATCH MODULE - Options
-## Rebalanced Drops
-Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
-
-## Alternative Weapons and Items Revival
-Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
-
-# DAR ROTP PATCH MODULE - Options
-## Rebalanced Drops
-Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
-
-## Alternative Weapons and Items Revival
-Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
-
-## Fast Cooking
-Skip cooking animation. You need to select this just if you'are not using DAR and you want to use this patch to play with Relics + Second Wind
-
-## Shield Surf Boost
-Shield Surf Boost from Relics. You need to select this just if you'are not using DAR and you want to use this patch to play with Relics + Second Wind
-
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-OPTIONS.png?raw=true)
 
 # OPTIONS MODULE - Multiple Choice Options
@@ -216,3 +196,23 @@ This adds a new mechanic: when you kill enemies like Yigas, Talus, Wizzrobes, an
 You can choose to play with the regular gameplay or try the Dark Army Overhaul. DAR Overhaul is basically a light version of [Hyrule Rebalanced](https://gamebanana.com/mods/49532) with the same values for the economy, weapons damage, enemies life and power. Armors have same values of [Armor Revamp](https://gamebanana.com/mods/323889) but they will increase their effect level as well when you upgrade them. DAR Overhaul includes also 'Custom Weapon Durability', 'Custom Champions Weapons', 'Magical Weapons, 'Free Shieldsurfing' and 'Ancient Shield Auto-Reflect Guardian Beams'. It is still a WIP option.
 * Defualt Gameplay
 * DAR Overhaul (WIP)
+
+# DAR SW PATCH MODULE - Options
+## Rebalanced Drops
+Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
+
+## Alternative Weapons and Items Revival
+Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
+
+# DAR ROTP PATCH MODULE - Options
+## Rebalanced Drops
+Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
+
+## Alternative Weapons and Items Revival
+Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
+
+## Fast Cooking
+Skip cooking animation. You need to select this just if you'are not using DAR and you want to use this patch to play with Relics + Second Wind
+
+## Shield Surf Boost
+Shield Surf Boost from Relics. You need to select this just if you'are not using DAR and you want to use this patch to play with Relics + Second Wind
