@@ -42,7 +42,7 @@ This prohibition is different from the rest. Disable Hero's Souls means you cann
 
 * **Punitive Death**
 
-Punitive Death means that all monsters respawn on death. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees. You respawn at the nearest checkpoint. This is the ultimate Souls mechanic.
+Punitive Death means that all monsters respawn on death. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees (optional). You respawn at the nearest checkpoint. This is the ultimate Souls mechanic. You have an option to don't lose rupees on death.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6311ee6871fd6.jpg)
 
@@ -62,7 +62,7 @@ This is the category with other options and mechanics in the mod, that don't qui
 * **Chests System**
 
 Chests contents can now be randomly generated. As you complete more Divine Beasts, your rewards get better.
-There's a new Locked Chest mechanic. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. Chest Keys can be found inside barrels, boxes, and by killing some enemies. You can carry a maximum of 10 keys. Chests that contain required content, like keys, have not been changed. Along with that, the Second Wind Compatibility option adds in support for those chests added in the mod. Champion Weapon chests have also been protected, along with the chests in the Shrine of Resurrection.
+There's a new Locked Chest mechanic. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. Chest Keys can be found inside barrels, boxes, and by killing some enemies. You can carry a maximum of 10 keys. Chests that contain required content, like keys, have not been changed. Along with that, the Second Wind Compatibility option adds in support for those chests added in the mod. Champion Weapon chests have also been protected, along with the chests in the Shrine of Resurrection. When playing with Relics, 'Random Locked Chests' and 'Random Chests' won't be selectable.
 > * Random Locked Chests (DEFAULT)
 > * Locked Chests
 > * Random Chests
