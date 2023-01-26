@@ -7,7 +7,7 @@ This mod require a specific procedure to be installed correctly, so make sure to
 
 This mod has many design changes and pillars. Most of the changes are explained at length in the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/3---Install-Options) page or on the [Campfire Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/4---Campfire-Options) page.
 
-![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/logo_DAR_YT.jpg)
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CORE.png?raw=true)
 
 ## **Enemies**
 The enemies of Hyrule have risen in numbers. This mod adds in an enemy spawning mechanic, allowing for more random encounters with Guardians, Hinox, Talus, and Lynels. Along with that, Stal enemies have been completely reworked. There's now a resurrection mechanic, in which there's a random chance that they will come back as a Stal instead of staying dead. This can happen to Bokoblins, Moblins, Lizalfos, and Hinox. Along with that, Stal Lynels spawn at night, and drop legendary elemental weapons.
@@ -137,6 +137,8 @@ Getting 3 Ancient Souls will increase it to a Level 2 Flurry Rush Skill, while 3
 
 Punitive Death and Punitive Blood Moon will destroy all your temporary souls collected and you'll lose 1 level for each skill, unless you have a Red Star, in this case your souls and your skills will be saved. Red Stars are magical artifact that will be destroyed in place of your Souls and Skills, protecting them. You can hold a maximum of 3 Red Stars, and they are dropped by Bokoblin, Lizalfos, Moblins, Yigas, Wizzrobes Lynels, Hinox, Talus and Moldugas.
 This will enhance the experience with the Soul System which will be based on farming souls, promoting fights. 
+
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CS.png)
 
 ## **Combat System**
 The DAR Combat System adds new attack animations and a couple of new combat mechanics. It's based on a levelling system included in Dark Army Resurrection, so the higher is your Skill level, the better will be your moveset. Here is a detailed list of the special bonus unlocked by levelling up:
