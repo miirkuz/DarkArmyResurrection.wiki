@@ -1,0 +1,150 @@
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CS.png)
+
+The DAR Combat System adds new attack animations and a couple of new combat mechanics. It's based on a levelling system included in Dark Army Resurrection, so the higher is your Skill level, the better will be your moveset. Here is a detailed list of the special bonus unlocked by levelling up:
+
+### **Basic Level**
+
+* **Bows**
+
+Attack Speed -60%
+
+* **Flurry Rush**
+
+Original Combo Hits
+
+* **Weapons**
+
+Original Game moveset
+
+### **Level 1**
+
+* **Bows**
+
+Attack Speed -30%
+
+* **Flurry Rush**
+
+Combo +1/2 Hits
+
+* **Weapons**
+ 
+Attack Speed +15/20%
+
+Random Combos
+
+Random Dash Attack
+
+### **Level 2**
+
+* **Bows**
+
+Attack Speed Original
+
+* **Flurry Rush**
+
+Combo +2/3 Hits
+
+* **Weapons**
+
+Attack Speed + 25/35%
+
+Random Combos
+
+Random Dash Attack
+
+Multihit Charge Attack
+
+Multihit Jump Attack
+
+Multihit Dash Attack
+
+### **Level 3**
+
+* **Bows**
+
+Attack Speed X2
+
+Archiery Stamina
+
+* **Flurry Rush**
+
+Combo +3/4 Hits
+
+Multihit Finisher
+
+* **Weapons**
+
+Attack Speed + 40/50%
+
+Random Combos
+
+Random Dash Attack
+
+Ultimate Multihit Charge Attack
+
+Ultimate Multihit Jump Attack
+
+Ultimate Multihit Dash Attack
+
+Multihit Combo Finisher
+
+
+DAR Combat System also adds Easy Slow Bow, Double Jump Skill available from the beginning of the game, a new method to perform Jump Attack, a new Side Jump Attack, and Archery Stamina.
+
+
+Easy Slow Bow let you cast Slow Bow Motion from any height, so you just need to press X (Jump) then once in air press ZR. You can cast Slow Motion Bow after a Regular Jump, but you can't cast Slow Motion Bow after a Double Jump, to overide this and cast it after a Double Jump, you need to press X (Jump), press Y (Double Jump), press X (open Parasail), then press ZR (cast Slow Motion Bow).
+
+
+To perform a double jump just press the Jump button X and once in air, press the Attack Button Y. 
+
+
+You cannot execute a Jump Attack after a Regular Jump or a Double Jump, to perform a Jump Attack you need to open your Parasail first, then press Y to perform a Jump Attack. So you can perform Jump Attack in 2 ways: the first one is the Low Jump Attack, press X (Jump), quickly press X (open Parasail), then quickly press Y; the second one is the High Jump Attack, press X (Jump), press Y (Double Jump), press X (open Parasail), then  press Y. Those Jump Attacks deal double damage.
+
+
+To perform a Side Jump Attack you need to press ZL (lock on enemy), press X + left analog vertical direction (Side Jump) and before touching the ground, press Y, this will perform a Side Attack when equipped with Spears or Large Swords. Using this technique when equipped with Normal Swords, Link will perform a High Jump so you can press X (open Parasail) and press Y to perform a Jump Attack dealing double damage. You have 3 options to use as Side Attacks: Vanilla, Dash Attack or Short Jump Attack (deal -50% damage).
+
+
+Archery Stamina will make the Stamina Wheel works like when you are entering Divine Beast Vah Medoh, opening the paraglider will fully recover your Stamina.
+
+You can customize your Combat System by selecting the following options:
+
+### **Bow Speed**
+### **Easy Slow Bow**
+### **Multihit Charged Attack**
+### **Multihit Random Dash Attack**
+### **Fast Flurry Rush with Multihit Finisher**
+### **Double Jump and New Multihit Jump Attack**
+### **Long Shield Surf Jump**
+### **Extra Run Speed**
+### **Random Combos with Multihit Finishers**
+### **Archery Stamina**
+
+You have 3 options:
+
+* **Don't Use Archery Stamina**
+
+* **Unlock Archery Stamina reaching Bow Skill Level 3** (DAR Default) 
+
+* **Use Archery Stamina from the beginning**
+
+### **Side Attack**
+
+You have 3 options:
+
+* **Vanilla Side Attack**
+
+* **Side Jump Attack**
+
+* **Side Dash Attack**
+
+### **Skill Level Selection**
+
+You have 4 options:
+
+* **Scaling Level** (DAR Default)
+
+* **Use Permanent Level 1 Skills**
+
+* **Use Permanent Level 2 Skills**
+
+* **Use Permanent Level 3 Skills**
