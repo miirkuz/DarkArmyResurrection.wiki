@@ -51,10 +51,21 @@ Punitive Death means that all monsters respawn on death. You lose all Souls, Che
 This works similarly to how Punitive Death works, but it's not as harsh. Every time a Blood Moon occurs, you'll lose all Souls, Chest Keys, and Sheikah Batteries. However, you do not lose your rupees. Enemies still respawn as normal.
 Enable (DEFAULT)
 
+* **Others**
+Contains the 3 following options
+
 * **Heart Recovery**
 
 Disabling means you won't recover health after completing shrines or sleeping in beds.
 Disable (DEFAULT)
+
+* **Wallets**
+
+Activate Scaling Wallets System
+
+* **Quivers**
+
+Activate Scaling Quivers System
 
 ### Miscellaneous
 This is the category with other options and mechanics in the mod, that don't quite fall under "souls-bourne" mechanics.
