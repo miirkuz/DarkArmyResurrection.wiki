@@ -160,8 +160,8 @@ There's gonna be 5 Quievers unlockable by completing Divine Beasts quests. You'l
 * 0 Divine Beast Defeated - Small Quiever (max 100 norm - 50 sp)
 * 1 Divine Beast Defeated - Medium Quiever (max 200 norm - 100 sp)
 * 2 Divine Beasts Defeated - Large Quiever (max 300 norm - 150 sp)
-* 3 Divine Beasts Defeated - Giant Quiever (max 400 norm - 200 sp)
-* 4 Divine Beasts Defeated - Ancient Quiever (max 500 norm - 250 sp)
+* 3 Divine Beasts Defeated - Ancient Quiever (max 400 norm - 200 sp)
+* 4 Divine Beasts Defeated - Giant Quiever (max 500 norm - 250 sp)
 * 4 Divine Beasts Defeated + Ganon Defeated - Malice Quiever (max 700 norm - 500 sp)
 
 **NOTE**: activating this option will give you a Quiever with a level based on how many divine beasts you've defeated so be aware that your extra arrows will be lost.
