@@ -61,11 +61,11 @@ Disable (DEFAULT)
 
 * **Wallets**
 
-Activate Scaling Wallets System
+Activate Scaling Wallets System (Disabled by default to prevent losing Rupees).
 
 * **Quivers**
 
-Activate Scaling Quivers System
+Activate Scaling Quivers System (Disabled by default to prevent losing Arrows).
 
 ### Miscellaneous
 This is the category with other options and mechanics in the mod, that don't quite fall under "souls-bourne" mechanics.
