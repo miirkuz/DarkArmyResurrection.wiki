@@ -138,6 +138,8 @@ Getting 3 Ancient Souls will increase it to a Level 2 Flurry Rush Skill, while 3
 Punitive Death and Punitive Blood Moon will destroy all your temporary souls collected and you'll lose 1 level for each skill, unless you have a Red Star, in this case your souls and your skills will be saved. Red Stars are magical artifact that will be destroyed in place of your Souls and Skills, protecting them. You can hold a maximum of 3 Red Stars, and they are dropped by Bokoblin, Lizalfos, Moblins, Yigas, Wizzrobes Lynels, Hinox, Talus and Moldugas.
 This will enhance the experience with the Soul System which will be based on farming souls, promoting fights.
 
+Check also [Combat System](https://github.com/miirkuz/DarkArmyResurrection/wiki/4---Combat-System) for a detailed list on available skills.
+
 ## **Scaling Wallet System**
 You need to enable this option through campfire options under 'Soulslike Gameplay' - 'Others'
 
