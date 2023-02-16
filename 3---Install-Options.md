@@ -127,11 +127,11 @@ This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/Dar
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/630f17213edd5.jpg)
 
-## Boss Rush
-Still in an EXPERIMENTAL version, Boss Rush Mode is a new challenge that consist in defeating all bosses in a row. It's highly reccomanded to SELECT THIS OPTION AFTER YOU DEFAT YIGA BOSS, otherwise you gonna be locked in a loop when you gonna face Yiga Boss. To enter in the Boss Rush Mode just go inside the Calamity Ganon Boss room (when using ROTP, Boss Rush Mode will be unlocked after you complete the game). 
-* Don't use Boss Rush (SUGGESTED)
-* Boss Rush (EXPERIMENTAL)
-* ROTP - Boss Rush (EXPERIMENTAL)
+_## Boss Rush_
+_Still in an EXPERIMENTAL version, Boss Rush Mode is a new challenge that consist in defeating all bosses in a row. It's highly reccomanded to SELECT THIS OPTION AFTER YOU DEFAT YIGA BOSS, otherwise you gonna be locked in a loop when you gonna face Yiga Boss. To enter in the Boss Rush Mode just go inside the Calamity Ganon Boss room (when using ROTP, Boss Rush Mode will be unlocked after you complete the game). _
+_* Don't use Boss Rush (SUGGESTED)_
+_* Boss Rush (EXPERIMENTAL)_
+_* ROTP - Boss Rush (EXPERIMENTAL)_
 
 ## Starting Health
 Select with how many hearts you'll begin a new game.
