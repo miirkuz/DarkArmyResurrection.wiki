@@ -1,4 +1,4 @@
-To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, [Python 3.8.10](https://www.python.org/downloads/release/python-3810/) and [BCML](https://gamebanana.com/tools/6624) version 3.10.2 (highly reccomended) or higher. To improve general compatibility with other mods I've decided to split the mods in 5 parts: 
+To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, [Python 3.8.10](https://www.python.org/downloads/release/python-3810/) and [BCML](https://gamebanana.com/tools/6624) version 3.10.4 (highly reccomended) or higher. To improve general compatibility with other mods I've decided to split the mods in 5 parts: 
 
 **CORE** - this contain the core files for DAR. (essential)
 
@@ -50,6 +50,6 @@ After installing, if the game randomly crash after a couple of minutes of playin
 
 **3rd method**
 
-If you still get problems try to repeat 2nd method but when you are installing BCML, type: `pip install bcml==3.10.2`
+If you still get problems try to repeat 2nd method but when you are installing BCML, type: `pip install bcml==3.10.4`
 
 This version of BCML is the one I used for testing the mods, it runs perfectly.
