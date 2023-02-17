@@ -131,9 +131,9 @@ Getting 3 Ancient Souls will increase it to a Level 2 Small Swords Skill, while 
 * Divine Beast Vah Rudania will unlock a permanent Level 1 skill with Large Swords.
 Getting 3 Ancient Souls will increase it to a Level 2 Large Swords Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Large Swords Skill.
 
-* Divine Beast Vah Medoh will unlock a permanent Level 1 skill with Flurry Rush and Bows.
+* Divine Beast Vah Medoh will unlock a permanent Level 1 skill with Shields and Bows.
 Getting 3 Ancient Souls will increase it to a Level 2 Bow Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Bow Skill.
-Getting 3 Ancient Souls will increase it to a Level 2 Flurry Rush Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Flurry Rush Skill.
+Getting 3 Ancient Souls will increase it to a Level 2 Shield Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Shield Skill.
 
 Punitive Death and Punitive Blood Moon will destroy all your temporary souls collected and you'll lose 1 level for each skill, unless you have a Red Star, in this case your souls and your skills will be saved. Red Stars are magical artifact that will be destroyed in place of your Souls and Skills, protecting them. You can hold a maximum of 3 Red Stars, and they are dropped by Bokoblin, Lizalfos, Moblins, Yigas, Wizzrobes Lynels, Hinox, Talus and Moldugas.
 This will enhance the experience with the Soul System which will be based on farming souls, promoting fights.
