@@ -8,9 +8,9 @@ The DAR Combat System adds new attack animations and a couple of new combat mech
 
 Attack Speed -60%
 
-* **Flurry Rush**
+* **Shields**
 
-Original Combo Hits
+Perfect Parries nerfed to 2 frames (Vanilla value is 4)
 
 * **Weapons**
 
@@ -22,9 +22,9 @@ Original Game moveset
 
 Attack Speed -30%
 
-* **Flurry Rush**
+* **Shields**
 
-Combo +1/2 Hits
+Vanilla Perfect Parries (4 frames)
 
 * **Weapons**
  
@@ -40,9 +40,9 @@ Random Dash Attack
 
 Attack Speed Original
 
-* **Flurry Rush**
+* **Shields**
 
-Combo +2/3 Hits
+Perfect Parries upgraded to 8 frames
 
 * **Weapons**
 
@@ -66,9 +66,9 @@ Attack Speed X2
 
 Archiery Stamina
 
-* **Flurry Rush**
+* **Shields**
 
-Combo +3/4 Hits
+Perfect Parries upgraded to 12 frames
 
 Multihit Finisher
 
@@ -88,6 +88,7 @@ Ultimate Multihit Dash Attack
 
 Multihit Combo Finisher
 
+Shield Skills include Counter Attack Skills and brand new Shield Skills. Perfect Parries time window is gonna scale depending on your Shield Skill Level so the higher is your Skill Level, the easier is to trigger Perfect Parries. All Vanilla shields can now attack, having a damage range from 5 to 40 depending on the shield.
 
 DAR Combat System also adds Easy Slow Bow, Double Jump Skill available from the beginning of the game, a new method to perform Jump Attack, a new Side Jump Attack, and Archery Stamina.
 
@@ -101,7 +102,7 @@ To perform a double jump just press the Jump button X and once in air, press the
 You cannot execute a Jump Attack after a Regular Jump or a Double Jump, to perform a Jump Attack you need to open your Parasail first, then press Y to perform a Jump Attack. So you can perform Jump Attack in 2 ways: the first one is the Low Jump Attack, press X (Jump), quickly press X (open Parasail), then quickly press Y; the second one is the High Jump Attack, press X (Jump), press Y (Double Jump), press X (open Parasail), then  press Y. Those Jump Attacks deal double damage.
 
 
-To perform a Side Jump Attack you need to press ZL (lock on enemy), press X + left analog vertical direction (Side Jump) and before touching the ground, press Y, this will perform a Side Attack when equipped with Spears or Large Swords. Using this technique when equipped with Normal Swords, Link will perform a High Jump so you can press X (open Parasail) and press Y to perform a Jump Attack dealing double damage. You have 3 options to use as Side Attacks: Vanilla, Dash Attack or Short Jump Attack (deal -50% damage).
+To perform a Side Jump Attack you need to press ZL (lock on enemy), press X + left analog vertical direction (Side Jump) and before touching the ground, press Y, this will perform a Side Attack when equipped with Spears or Large Swords. Using this technique when equipped with Normal Swords, Link will perform a High Jump so you can press X (open Parasail) and press Y to perform a Jump Attack dealing double damage. You have 3 options to use as Side Attacks: Vanilla (DAR Default), Dash Attack or Short Jump Attack (deal -50% damage).
 
 
 Archery Stamina will make the Stamina Wheel works like when you are entering Divine Beast Vah Medoh, opening the paraglider will fully recover your Stamina.
