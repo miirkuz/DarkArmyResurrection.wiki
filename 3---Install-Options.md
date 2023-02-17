@@ -127,12 +127,6 @@ This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/Dar
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/630f17213edd5.jpg)
 
-## Boss Rush
-Still in an EXPERIMENTAL version, Boss Rush Mode is a new challenge that consist in defeating all bosses in a row. It's highly reccomanded to SELECT THIS OPTION AFTER YOU DEFAT YIGA BOSS, otherwise you gonna be locked in a loop when you gonna face Yiga Boss. To enter in the Boss Rush Mode just go inside the Calamity Ganon Boss room (when using ROTP, Boss Rush Mode will be unlocked after you complete the game).
-* Don't use Boss Rush (SUGGESTED)
-* Boss Rush (EXPERIMENTAL)
-* ROTP - Boss Rush (EXPERIMENTAL)
-
 ## Starting Health
 Select with how many hearts you'll begin a new game.
 * 1 Heart
@@ -154,6 +148,12 @@ This allows for you to change the time for the Master Sword to recharge. Do not 
 * 15 Minutes
 * 5 Minutes (SUGGESTED)
 * 2 and a half Minutes
+
+## Custom Bomb Rune
+Once upgraded your Bomb Runes will be explosive like TNT barrels burning enemies around, and have an increased damage of 60. Since they are explosive, you cannot use bombs in volcano area, so there is an option to make explosive just Square Bombs. However you can select both explosive bombs, then before going in the volcano area, reinstall the OPTIONS module selcting regular bomb. Once you clearead volcano area you can reinstall selecting explosive bombs again. Unfortunately I didn't figure out how to implement this option in campfire options.
+* Use Default Bombs Rune
+* Explosive Fire Upgraded Square Bomb Rune
+* Explosive Fire Upgraded Bombs Rune (Round and Square)
 
 ## Select probability of Enemies Resurrection
 This Option allows for enemies, like Bokoblins, Lizalfos, Moblins, and Hinox to resurrect and come back as a Stal. The stronger they are, the more likely they're resurrect. Whatever color they were when alive is what they become as a Stal.
