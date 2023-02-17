@@ -109,15 +109,23 @@ Archery Stamina will make the Stamina Wheel works like when you are entering Div
 
 You can customize your Combat System by selecting the following options:
 
-### **Bow Speed**
-### **Easy Slow Bow**
-### **Multihit Charged Attack**
-### **Multihit Random Dash Attack**
-### **Fast Flurry Rush with Multihit Finisher**
-### **Double Jump and New Multihit Jump Attack**
-### **Long Shield Surf Jump**
-### **Extra Run Speed**
-### **Random Combos with Multihit Finishers**
+### **Bow Speed** (DAR Default)
+### **Easy Slow Bow** (DAR Default)
+### **Multihit Charged Attack** (DAR Default)
+### **Multihit Random Dash Attack** (DAR Default)
+### **Fast Flurry Rush with Multihit Finisher** (DAR Default)
+### **Long Shield Surf Jump** (DAR Default)
+### **Extra Run Speed** (DAR Default)
+### **Random Combos with Multihit Finishers** (DAR Default)
+### **Double Jump and New Multihit Jump Attack** (DAR Default)
+
+You have 3 options:
+
+* **Don't Use Double Jump**
+
+* **Double Jump with Stamina Drain on the second jump** (DAR Default) 
+
+* **Double Jump with no Stamina Drain**
 ### **Archery Stamina**
 
 You have 3 options:
@@ -132,7 +140,7 @@ You have 3 options:
 
 You have 3 options:
 
-* **Vanilla Side Attack**
+* **Vanilla Side Attack** (DAR Default)
 
 * **Side Jump Attack**
 
