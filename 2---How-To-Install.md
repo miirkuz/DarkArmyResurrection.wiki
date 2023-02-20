@@ -28,7 +28,10 @@ Install each MODULE individually following this priority order (lowest to highes
 
 **COMBAT SYSTEM (essential)** (highest)
 
-![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(229).png?raw=true)
+Take the image below as a reference of Priorities order when using other mods.
+
+
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(451).png)
 
 After installing all the DAR parts and set the right priorities, follow all these steps:
 * Close BCML
