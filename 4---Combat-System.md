@@ -135,6 +135,17 @@ You have 3 options:
 * **Unlock Archery Stamina reaching Bow Skill Level 3** (DAR Default) 
 
 * **Use Archery Stamina from the beginning**
+### **Shield Skills**
+
+You have 4 options:
+
+* **Don't Use Shield Skills**
+
+* **Multihit Shield Attacks with scaling Perfect Parries - Easy** - Basic Level - 2 frames --- Level 1 - 5 frames --- Level 2 - 8 frames --- Level 3 - 12 frames"** (DAR Default) 
+
+* **Multihit Shield Attacks with scaling Perfect Parries - Normal** - Basic Level - 1 frames --- Level 1 - 3 frames --- Level 2 - 5 frames --- Level 3 - 7 frames"**
+
+* **Multihit Shield Attacks with scaling Perfect Parries - Hard** - Basic Level - 0 frames --- Level 1 - 1 frames --- Level 2 - 2 frames --- Level 3 - 3 frames"**
 
 ### **Side Attack**
 
