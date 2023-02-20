@@ -192,11 +192,6 @@ This adds a new mechanic: when you kill enemies like Yigas, Talus, Wizzrobes, an
 * 75%
 * 85%
 
-## Dark Army Overhaul
-You can choose to play with the regular gameplay or try the Dark Army Overhaul. DAR Overhaul is basically a light version of [Hyrule Rebalanced](https://gamebanana.com/mods/49532) with the same values for the economy, weapons damage, enemies life and power. Armors have same values of [Armor Revamp](https://gamebanana.com/mods/323889) but they will increase their effect level as well when you upgrade them. DAR Overhaul includes also 'Custom Weapon Durability', 'Custom Champions Weapons', 'Magical Weapons, 'Free Shieldsurfing' and 'Ancient Shield Auto-Reflect Guardian Beams'. It is still a WIP option.
-* Defualt Gameplay
-* DAR Overhaul (WIP)
-
 # DAR SW PATCH MODULE - Options
 ## Rebalanced Drops
 Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
