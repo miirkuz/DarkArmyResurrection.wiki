@@ -168,6 +168,9 @@ There's gonna be 5 Quievers unlockable by completing Divine Beasts quests. You'l
 
 **NOTE**: activating this option will give you a Quiever with a level based on how many divine beasts you've defeated so be aware that your extra arrows will be lost.
 
+## Dark Army Overhaul
+You can choose to play with the regular gameplay or try the Dark Army Overhaul. DAR Overhaul is basically a light version of [Hyrule Rebalanced](https://gamebanana.com/mods/49532) with the same values for the economy, weapons damage, enemies life and power. Armors have same values of [Armor Revamp](https://gamebanana.com/mods/323889) but they will increase their effect level as well when you upgrade them. DAR Overhaul includes also 'Custom Weapon Durability', 'Custom Champions Weapons', 'Magical Weapons, 'Free Shieldsurfing' and 'Ancient Shield Auto-Reflect Guardian Beams'.
+
 ## **Random Crash Areas**
 
 The most of the Random Crashes has been fixed in this release, however there are some areas on the map that are still kind of affected by random crashes. 
