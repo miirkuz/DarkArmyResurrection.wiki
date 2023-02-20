@@ -1,5 +1,7 @@
 To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, [Python 3.8.10](https://www.python.org/downloads/release/python-3810/) and [BCML](https://gamebanana.com/tools/6624) version 3.10.4 (highly reccomended) or higher. To improve general compatibility with other mods I've decided to split the mods in 5 parts: 
 
+**OVERHAUL** - this contains the overhaul optional gameplay (optional)
+
 **CORE** - this contain the core files for DAR. (essential)
 
 **OPTIONS** - this contains all the install options for DAR. (essential)
@@ -14,15 +16,17 @@ To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, 
 
 Install each MODULE individually following this priority order (lowest to highest):
 
-**CORE** (lowest)
+**OVERHAUL (optional)** (lowest)
 
-**OPTIONS** 
+**CORE (essential)**
 
-**SW PATCH**
+**OPTIONS (essential)** 
 
-**ROTP PATCH**
+**SW PATCH (optional)**
 
-**COMBAT SYSTEM** (highest)
+**ROTP PATCH (optional)**
+
+**COMBAT SYSTEM (essential)** (highest)
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(229).png?raw=true)
 
