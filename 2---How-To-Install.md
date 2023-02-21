@@ -31,7 +31,7 @@ Install each MODULE individually following this priority order (lowest to highes
 Take the image below as a reference of Priorities order when using other mods.
 
 
-![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(452).png)
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(455).png)
 
 After installing all the DAR parts and set the right priorities, follow all these steps:
 * Close BCML
