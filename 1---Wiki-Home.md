@@ -30,22 +30,22 @@ As you progress through the game, Calamity powers will gradually increase spawni
 There are 6 levels:
 
 ### Start of the Game - Level 1:
-Random Junior and Middle Stals; Junior Enemies; Mini Baby Guardians; Junior Lynels. - One Red Star to save Souls and Skills
+Random Junior and Middle Stals; Junior Enemies; Mini Baby Guardians; Junior Lynels. - One Red Star needed to save Souls and Skills
 
 ### 20 Dungeon or 1 Divine Beast Completed - Level 2:
-Random Middle and Senior Stals; Junior and Middle Enemies; Baby and Junior Mini Guardians; Middle Lynels. - One Red Star to save Souls and Skills
+Random Middle and Senior Stals; Junior and Middle Enemies; Baby and Junior Mini Guardians; Middle Lynels. - One Red Star needed to save Souls and Skills
 
 ### 35 Dungeon or 2 Divine Beasts Completed - Level 3:
-Random Senior and Cursed Stals; Junior, Middle and Senior Enemies; Junior and Middle Guardians; Senior Lynels. - Two Red Star to save Souls and Skills
+Random Senior and Cursed Stals; Junior, Middle and Senior Enemies; Junior and Middle Guardians; Senior Lynels. - Two Red Star needed to save Souls and Skills
 
 ### 50 Dungeons or 3 Divine Beasts Completed - Level 4:
-Random Cursed and Gold Stals; Junior, Middle, Senior and Cursed Enemies; Junior and Senior Mini Guardians; Cursed Lynels. - Two Red Star to save Souls and Skills
+Random Cursed and Gold Stals; Junior, Middle, Senior and Cursed Enemies; Junior and Senior Mini Guardians; Cursed Lynels. - Two Red Star needed to save Souls and Skills
 
 ### 60 Dungeons or 4 Divine Beasts Completed - Level 5:
-Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies; Junior, Middle, and Senior Mini Guardians; Gold Lynels. - Three Red Star to save Souls and Skills
+Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies; Junior, Middle, and Senior Mini Guardians; Gold Lynels. - Three Red Star needed to save Souls and Skills
 
-### One Hit Obliterator Quest Completed - Level 6:
-Malice Enemies unlocked. - Three Red Star to save Souls and Skills
+### 80 Dungeons or One Hit Obliterator Quest Completed - Level 6:
+Malice Enemies unlocked. - Three Red Star needed to save Souls and Skills
 
 ## **Weapons**
 This mod also changes some of the mechanics around weapons in the game. 3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. Along with that, Weapons no longer break on being thrown. Wooden Weapons don't burn, but stay on fire to keep the elemental damage. Stals and regular enemies will also be equipped with territorial weapons, for example if you are in the Gerudo Desert you gonna find Stals and regular enemies equipped with Gerudo weapons.
