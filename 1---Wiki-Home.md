@@ -23,25 +23,29 @@ As you complete divine beasts, like in the base game, the enemies level up and g
 
 The Bosses and Divine Beasts are also much stronger. Bosses HP has been doubled, they have more resistance, and take less damage from their weak points. Along with that, there's now more enemies inside Divine Beasts.
 
-## **Enemies Scaling System**
-The enemies scaling system in Breath of the Wild has been overhauled. As you complete Dungeons or Divine Beasts, enemies will enter higher tiers, gain more HP, and deal more damage. Along with that, they will also be equipped with even stronger weapons. 
-### Start of the Game:
-Random Junior and Middle Stals; Junior Enemies; Mini Baby Guardians; Junior Lynels.
+## **Calamity Curse Level** (Scaling System)
 
-### 20 Dungeon or 1 Divine Beast Completed:
-Random Middle and Senior Stals; Junior and Middle Enemies; Baby and Junior Mini Guardians; Middle Lynels.
+As you progress through the game, Calamity powers will gradually increase spawning stronger enemies and requiring more Red Stars to prevent Punitive Death and Punitive Moon from stealing your Souls and Skills.
 
-### 35 Dungeon or 2 Divine Beasts Completed:
-Random Senior and Cursed Stals; Junior, Middle and Senior Enemies; Junior and Middle Guardians; Senior Lynels.
+There are 6 levels:
 
-### 50 Dungeons or 3 Divine Beasts Completed:
-Random Cursed and Gold Stals; Junior, Middle, Senior and Cursed Enemies; Junior and Senior Mini Guardians; Cursed Lynels.
+### Start of the Game - Level 1:
+Random Junior and Middle Stals; Junior Enemies; Mini Baby Guardians; Junior Lynels. - One Red Star to save Souls and Skills
 
-### 60 Dungeons or 4 Divine Beasts Completed:
-Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies; Junior, Middle, and Senior Mini Guardians; Gold Lynels.
+### 20 Dungeon or 1 Divine Beast Completed - Level 2:
+Random Middle and Senior Stals; Junior and Middle Enemies; Baby and Junior Mini Guardians; Middle Lynels. - One Red Star to save Souls and Skills
 
-### Completing One Hit Obliterator Quest
-Malice Enemies will spawn everyday.
+### 35 Dungeon or 2 Divine Beasts Completed - Level 3:
+Random Senior and Cursed Stals; Junior, Middle and Senior Enemies; Junior and Middle Guardians; Senior Lynels. - Two Red Star to save Souls and Skills
+
+### 50 Dungeons or 3 Divine Beasts Completed - Level 4:
+Random Cursed and Gold Stals; Junior, Middle, Senior and Cursed Enemies; Junior and Senior Mini Guardians; Cursed Lynels. - Two Red Star to save Souls and Skills
+
+### 60 Dungeons or 4 Divine Beasts Completed - Level 5:
+Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies; Junior, Middle, and Senior Mini Guardians; Gold Lynels. - Three Red Star to save Souls and Skills
+
+### One Hit Obliterator Quest Completed - Level 6:
+Malice Enemies unlocked. - Three Red Star to save Souls and Skills
 
 ## **Weapons**
 This mod also changes some of the mechanics around weapons in the game. 3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. Along with that, Weapons no longer break on being thrown. Wooden Weapons don't burn, but stay on fire to keep the elemental damage. Stals and regular enemies will also be equipped with territorial weapons, for example if you are in the Gerudo Desert you gonna find Stals and regular enemies equipped with Gerudo weapons.
