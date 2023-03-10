@@ -10,7 +10,7 @@ This mod has many design changes and pillars. Most of the changes are explained 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CORE.png?raw=true)
 
 ## **Enemies**
-The enemies of Hyrule have risen in numbers. This mod adds in an enemy spawning mechanic, allowing for more random encounters with Guardians, Hinox, Talus, and Lynels. Along with that, Stal enemies have been completely reworked. There's now a resurrection mechanic, in which there's a random chance that they will come back as a Stal instead of staying dead. This can happen to Bokoblins, Moblins, Lizalfos, and Hinox. Along with that, Stal Lynels spawn at night, and drop legendary elemental weapons.
+This mod adds a random enemy spawning mechanic, allowing for more random encounters with Guardians, Hinox, Talus, and Lynels. Along with that, Stal enemies have been completely reworked. There's now a resurrection mechanic, in which there's a random chance that they will come back as a Stal instead of staying dead. This can happen to Bokoblins, Moblins, Lizalfos, and Hinox. Along with that, Stal Lynels spawn at night, and drop legendary elemental weapons. A new rank has been introduced, Malice Enemies. Those enemies are the strongest, meaning that they have high hp, resistance to elemental attacks, they cannot be stunned and their attacks deals lots of damage so be prepared to face them or run away. Malice Enemies will randomly spawn during days of full moon and new moon.
 
 There's now a tier system of Stal enemies, indicated by their horn color and eyes.
 * Yellow horn and eyes, Junior enemies (weakest).
@@ -24,8 +24,7 @@ As you complete divine beasts, like in the base game, the enemies level up and g
 The Bosses and Divine Beasts are also much stronger. Bosses HP has been doubled, they have more resistance, and take less damage from their weak points. Along with that, there's now more enemies inside Divine Beasts.
 
 ## **Enemies Scaling System**
-The enemies scaling system in Breath of the Wild has been overhauled. As you complete Dungeons or Divine Beasts, enemies will enter higher tiers, gain more HP, and deal more damage. Along with that, they will also be equipped with even stronger weapons.
-
+The enemies scaling system in Breath of the Wild has been overhauled. As you complete Dungeons or Divine Beasts, enemies will enter higher tiers, gain more HP, and deal more damage. Along with that, they will also be equipped with even stronger weapons. 
 ### Start of the Game:
 Random Junior and Middle Stals; Junior Enemies; Mini Baby Guardians; Junior Lynels.
 
@@ -40,6 +39,9 @@ Random Cursed and Gold Stals; Junior, Middle, Senior and Cursed Enemies; Junior 
 
 ### 60 Dungeons or 4 Divine Beasts Completed:
 Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies; Junior, Middle, and Senior Mini Guardians; Gold Lynels.
+
+### Completing One Hit Obliterator Quest
+Malice Enemies will spawn everyday.
 
 ## **Weapons**
 This mod also changes some of the mechanics around weapons in the game. 3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. Along with that, Weapons no longer break on being thrown. Wooden Weapons don't burn, but stay on fire to keep the elemental damage. Stals and regular enemies will also be equipped with territorial weapons, for example if you are in the Gerudo Desert you gonna find Stals and regular enemies equipped with Gerudo weapons.
