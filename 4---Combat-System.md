@@ -1,6 +1,10 @@
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CS.png)
 
-The DAR Combat System adds new attack animations and a couple of new combat mechanics. It's based on a levelling system included in Dark Army Resurrection, so the higher is your Skill level, the better will be your moveset. Sheikah Slate will now be upgraded through the Skill System, by collecting Sheikah Souls and Sheika Giant Souls, only the Sensor + can be upgraded in Hateno Ancient Lab. Here is a detailed list of the special bonus unlocked by levelling up:
+The DAR Combat System adds new attack animations and a couple of new combat mechanics. It's based on a levelling system included in Dark Army Resurrection, so the higher is your Skill level, the better will be your moveset. Sheikah Slate will now be upgraded through the Skill System, by collecting Sheikah Souls and Sheika Giant Souls, only the Sensor + can be upgraded in Hateno Ancient Lab. 
+
+***
+
+Here is a detailed list of the special bonus unlocked by levelling up:
 
 ### **Basic Level**
 
@@ -110,6 +114,8 @@ Running Speed +30%
 
 Stasis +
 
+***
+
 Shield Skills include Counter Attack Skills and brand new Shield Skills. Perfect Parries time window is gonna scale depending on your Shield Skill Level so the higher is your Skill Level, the easier is to trigger Perfect Parries. All Vanilla shields can now attack, having a damage range from 5 to 40 depending on the shield.
 
 DAR Combat System also adds Easy Slow Bow, Double Jump Skill available from the beginning of the game, a new method to perform Jump Attack, a new Side Jump Attack, and Archery Stamina.
@@ -128,6 +134,8 @@ To perform a Side Jump Attack you need to press ZL (lock on enemy), press X + le
 
 
 Archery Stamina will make the Stamina Wheel works like when you are entering Divine Beast Vah Medoh, opening the paraglider will fully recover your Stamina.
+
+***
 
 You can customize your Combat System by selecting the following options:
 
