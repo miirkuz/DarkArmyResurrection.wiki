@@ -43,13 +43,13 @@ This prohibition is different from the rest. Disable Hero's Souls means you cann
 
 * **Punitive Death**
 
-Punitive Death means that all monsters respawn on death. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees (optional). You respawn at the nearest checkpoint. This is the ultimate Souls mechanic. You have an option to don't lose rupees on death.
+Punitive Death means that all monsters respawn on death. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees (optional). You respawn at the nearest checkpoint. This is the ultimate Souls mechanic. Here You can select what kind of indicator is shown, Death Counter or Health. You also have an option to don't lose rupees on death.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6311ee6871fd6.jpg)
 
 * **Punitive Blood Moon**
 
-This works similarly to how Punitive Death works, but it's not as harsh. Every time a Blood Moon occurs, you'll lose all Souls, Chest Keys, and Sheikah Batteries. However, you do not lose your rupees. Enemies still respawn as normal.
+This works similarly to how Punitive Death works, but it's not as harsh. Every time a Blood Moon occurs, you'll lose all Souls, Chest Keys, and Sheikah Batteries. However, you do not lose your rupees. Enemies still respawn as normal. Of course those penalities won't apply during Panic Moons.
 Enable (DEFAULT)
 
 * **Others**
@@ -62,11 +62,11 @@ Disable (DEFAULT)
 
 * **Wallets**
 
-Activate Scaling Wallets System (Disabled by default to prevent losing Rupees).
+Activate Scaling Wallets System (Disabled by default to prevent losing Rupees, so you need to manually enable it).
 
 * **Quivers**
 
-Activate Scaling Quivers System (Disabled by default to prevent losing Arrows).
+Activate Scaling Quivers System (Disabled by default to prevent losing Arrows, so you need to manually enable it).
 
 ### Miscellaneous
 This is the category with other options and mechanics in the mod, that don't quite fall under "souls-bourne" mechanics.
