@@ -10,7 +10,7 @@ This mod has many design changes and pillars. Most of the changes are explained 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CORE.png?raw=true)
 
 ## **Enemies**
-This mod adds a random enemy spawning mechanic, allowing for more random encounters with Guardians, Hinox, Talus, and Lynels. Along with that, Stal enemies have been completely reworked. There's now a resurrection mechanic, in which there's a random chance that they will come back as a Stal instead of staying dead. This can happen to Bokoblins, Moblins, Lizalfos, and Hinox. Along with that, Stal Lynels spawn at night, and drop legendary elemental weapons. A new rank has been introduced, Malice Enemies. Those enemies are the strongest, meaning that they have high hp, resistance to elemental attacks, they cannot be stunned and their attacks deals lots of damage so be prepared to face them or run away. Malice Enemies will randomly spawn during days of full moon and new moon.
+This mod adds a random enemy spawning mechanic, allowing for more random encounters with Guardians, Hinox, Talus, and Lynels. Along with that, Stal enemies have been completely reworked. There's now a resurrection mechanic, in which there's a random chance that they will come back as a Stal instead of staying dead. This can happen to Bokoblins, Moblins, Lizalfos, and Hinox. Along with that, Stal Lynels spawn at night, and drop legendary elemental weapons. A new rank has been introduced, Malice Enemies. Those enemies are the strongest, meaning that they have high hp, resistance to elemental attacks, they cannot be stunned and their attacks deals lots of damage so be prepared to face them or run away. Malice Enemies will randomly spawn during days of full moon and new moon. Ancient Arrows won't vanish enemies, just regular stals.
 
 There's now a tier system of Stal enemies, indicated by their horn color and eyes.
 * Yellow horn and eyes, Junior enemies (weakest).
@@ -72,28 +72,28 @@ As you progress through the game, the contents of the Randomized Chests get bett
 ### **Start of the Game**
 Weapons - Bone's Weapons, Spike bone's weapons, Traveler's weapons, Soldier's weapons, Regular Ancient Weapons, Territorial Weapons, Whip Sword, Lynel Axe.
 
-Items - Regular Arrows Bundles (x5, x10), Purple Rupee, Elemental Arrows Bundles (x5), Opal, Amber, Luminous Stone.
+Items - Regular Arrows Bundles (x5, x10), Ancient Arrows, Ancient Arrows Bundle (x3), Purple Rupee, Elemental Arrows Bundles (x5), Opal, Amber, Luminous Stone.
 
 Armors - All armors, All Horse's Saddles, All Horse's Reins.
 
 ### **1 Divine Beast Completed**
 Weapons - Dragonbone's Weapons, Knight's Weapons, Fire Weapons, Ancient Weapons +, Lynel's Weapons, Falcon Bow, Edge of Duality, Cerimonial Trident, Demon Carver, Meteor Rod, Blizzard Rod, Thunderstorm Rod.
 
-Items - Ancient Arrow (x1), Silver Rupee, Travel Medallion.
+Items - Ancient Arrow Bundle (x5), Silver Rupee, Travel Medallion.
 
 Armors - All armors, All Horse's Saddles, All Horse's Reins.
 
 ### **2 Divine Beasts Completed**
 Weapons - Royal's Weapons, Ice Weapons, Ancient Weapons ++, Mighty Lynel's Weapons.
 
-Items - Ancient Arrows Bundle (x3), Gold Rupee, Star Fragment.
+Items - Gold Rupee, Star Fragment.
 
 Armors - All armors, All Horse's Saddles, All Horse's Reins.
 
 ### **3 Divine Beasts Completed**
 Weapons - Royal Guard's Weapons, Electrical Weapons, Cherry's Ancient Weapons, Savage Lynel's Weapons.
 
-Items - Ancient Arrows Bundle (x5), Master Cycle Zero Rune.
+Items - Master Cycle Zero Rune.
 
 Armors - All armors, All Horse's Saddles, All Horse's Reins.
 
