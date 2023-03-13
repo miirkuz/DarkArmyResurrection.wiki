@@ -8,11 +8,11 @@ Enemies drops are reduced to balance the game and to improve stability due to hi
 ## Harder Enemies
 Enemies will be faster and more agressive.
 
-## Hyrule Rebalanced Enemies Poise
-Enemies react to attacks like in Hyrule Rebalanced.
-
 ## Harder Bosses
 Bosses will have double life, more resistance and will take less damage on weakpoints, also, they gonna be stronger, faster and more aggressive
+
+## No Enemies Vanish with Ancient Arrows
+Ancient Arrow will Vanish just regular Stals.
 
 ## Black Stals
 Changes the color of Stals to be black.
@@ -34,8 +34,11 @@ Changes the values of when enemies and weapons should scale. This is not related
 
 Technical: The scaling score in the base game wasn't designed for the random enemy spawning in the mod. This increases the triggering score, otherwise you'd start seeing gold enemies before the first Divine Beast.
 
+## Hyrule Rebalanced Enemies Poise
+Enemies react to attacks like in Hyrule Rebalanced.
+
 ## Custom Weapon Durability
-3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. (This option is included in the Overhaul, so if you want to play with the Overhaul you don't need to select this).
+3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. (Suggested with Overhaul)
 
 ## Custom Champions Weapons
 Champion Weapons have been buffed.
@@ -45,19 +48,19 @@ Champion Weapons have been buffed.
 * Scimitar of the Seven has an Electric charge with a quick recharge
 * Lightscale Trident has an Ice charge with a quick recharge 
 
-(This option is included in the Overhaul, so if you want to play with the Overhaul you don't need to select this).
+(Suggested with Overhaul)
 
 ## Enable Magical Weapons
-[Magical Weapons](https://gamebanana.com/mods/289740) are a series of territorial weapons that have been lightly recolored and have some magical powers that can be used with the 'R' button and deals double damage than their regular counterparts. (This option is included in the Overhaul, so if you want to play with the Overhaul you don't need to select this).
+[Magical Weapons](https://gamebanana.com/mods/289740) are a series of territorial weapons that have been lightly recolored and have some magical powers that can be used with the 'R' button and deals double damage than their regular counterparts. (Suggested with Overhaul)
 
 ## Free Shieldsurfing
-Shields no longer take damage from Shieldsurfing. They also have no friction, so surfing is easier. (This option is included in the Overhaul, so if you want to play with the Overhaul you don't need to select this).
+Shields no longer take damage from Shieldsurfing. They also have no friction, so surfing is easier. (Suggested with Overhaul).
 
 ## Armors Overhaul
-All armors will be upgradeble and dyeble, upgrading armors will also increase the effect level. (This option is included in the Overhaul, so if you want to play with the Overhaul you don't need to select this).
+All armors will be upgradeble and dyeble, upgrading armors will also increase the effect level. (Suggested with Overhaul)
 
 ## Ancient Shield Auto-Reflect Guardian Beams
-Ancient Shields will auto-reflect Guardian Beams. This is up to you, if you are good enough with timing, don't select this; otherwise if you want an extra help against Guardians you should definitely select this. (This option is included in the Overhaul, so if you want to play with the Overhaul you don't need to select this).
+Ancient Shields will auto-reflect Guardian Beams. This is up to you, if you are good enough with timing, don't select this; otherwise if you want an extra help against Guardians you should definitely select this. (Suggested with Overhaul)
 
 ## Alternative Weapons and Items Revival
 Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
@@ -127,6 +130,17 @@ This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/Dar
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/630f17213edd5.jpg)
 
+## DAR Malice Enemies
+Here you have 3 options to choose, depending on your Modlist you need to select the right options to balance Malice Enemies:
+
+* Malice Enemies for default gameplay
+
+* Malice Enemies for Overhaul
+
+* Malice Enemies for ROTP
+
+NOTE: DAR Malice Enemies won't overwrite ROTP Malice Enemies.
+
 ## Starting Health
 Select with how many hearts you'll begin a new game.
 * 1 Heart
@@ -150,7 +164,7 @@ This allows for you to change the time for the Master Sword to recharge. Do not 
 * 2 and a half Minutes
 
 ## Custom Bomb Rune
-Once upgraded your Bomb Runes will be explosive like TNT barrels burning enemies around, and have an increased damage of 60. Since they are explosive, you cannot use bombs in volcano area, so there is an option to make explosive just Square Bombs. However you can select both explosive bombs, then before going in the volcano area, reinstall the OPTIONS module selcting regular bomb. Once you clearead volcano area you can reinstall selecting explosive bombs again. Unfortunately I didn't figure out how to implement this option in campfire options.
+Once upgraded your Bomb Runes will be explosive like TNT barrels burning enemies around, and have an increased damage of 75. Since they are explosive, you cannot use bombs in volcano area or perform Wind Bombs glitch, however you can select toggle Bombs Type in any Campfire Menu selecting Customize -> Soulslike Gameplay -> Skills System -> Bombs. If you don't want to toggle Bombs in Campfire Menu there is an option to make just Square Bombs explosive. 
 * Use Default Bombs Rune
 * Explosive Fire Upgraded Square Bomb Rune
 * Explosive Fire Upgraded Bombs Rune (Round and Square)
