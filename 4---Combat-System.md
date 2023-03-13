@@ -1,6 +1,6 @@
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CS.png)
 
-The DAR Combat System adds new attack animations and a couple of new combat mechanics. It's based on a levelling system included in Dark Army Resurrection, so the higher is your Skill level, the better will be your moveset. Here is a detailed list of the special bonus unlocked by levelling up:
+The DAR Combat System adds new attack animations and a couple of new combat mechanics. It's based on a levelling system included in Dark Army Resurrection, so the higher is your Skill level, the better will be your moveset. Sheikah Slate will now be upgraded through the Skill System, by collecting Sheikah Souls and Sheika Giant Souls, only the Sensor + can be upgraded in Hateno Ancient Lab. Here is a detailed list of the special bonus unlocked by levelling up:
 
 ### **Basic Level**
 
@@ -15,6 +15,10 @@ Perfect Parries nerfed to 2 frames (Vanilla value is 4)
 * **Weapons**
 
 Original Game moveset
+
+* **Sheikah**
+
+Basic Slate
 
 ### **Level 1**
 
@@ -33,6 +37,10 @@ Attack Speed +15/20%
 Random Combos
 
 Random Dash Attack
+
+* **Sheikah**
+
+Fire Bombs dealing a damage of 75
 
 ### **Level 2**
 
@@ -57,6 +65,12 @@ Multihit Charge Attack
 Multihit Jump Attack
 
 Multihit Dash Attack
+
+* **Sheikah**
+
+Fire Bombs 
+
+Running Speed +30%
 
 ### **Level 3**
 
@@ -88,6 +102,14 @@ Ultimate Multihit Dash Attack
 
 Multihit Combo Finisher
 
+* **Sheikah**
+
+Fire Bombs
+
+Running Speed +30%
+
+Stasis +
+
 Shield Skills include Counter Attack Skills and brand new Shield Skills. Perfect Parries time window is gonna scale depending on your Shield Skill Level so the higher is your Skill Level, the easier is to trigger Perfect Parries. All Vanilla shields can now attack, having a damage range from 5 to 40 depending on the shield.
 
 DAR Combat System also adds Easy Slow Bow, Double Jump Skill available from the beginning of the game, a new method to perform Jump Attack, a new Side Jump Attack, and Archery Stamina.
@@ -109,7 +131,6 @@ Archery Stamina will make the Stamina Wheel works like when you are entering Div
 
 You can customize your Combat System by selecting the following options:
 
-### **Bow Speed** (DAR Default)
 ### **Easy Slow Bow** (DAR Default)
 ### **Multihit Charged Attack** (DAR Default)
 ### **Multihit Random Dash Attack** (DAR Default)
@@ -135,6 +156,21 @@ You have 3 options:
 * **Unlock Archery Stamina reaching Bow Skill Level 3** (DAR Default) 
 
 * **Use Archery Stamina from the beginning**
+
+### **Bow Speed**
+
+You have 3 options:
+
+* **Use Vanilla values** (Not Scaling)
+
+* **Scaling Bow Speed** (DAR Default)
+
+Basic Level -60%, Level 1 -30%, Level 2 Default Speed, Level 3 +100%
+
+* **Scaling Bow Speed Faster** (Archery Builds)
+
+Basic Level Default Speed, Level 1 +50%, Level 2 +100%, Level 3 +200%
+
 ### **Shield Skills**
 
 You have 4 options:
@@ -157,11 +193,11 @@ Basic Level: 0 frames --- Level 1: 1 frames --- Level 2: 2 frames --- Level 3: 3
 
 You have 3 options:
 
-* **Vanilla Side Attack** (DAR Default)
+* **Vanilla Side Attack** 
 
 * **Side Jump Attack**
 
-* **Side Dash Attack**
+* **Side Dash Attack** (DAR Default)
 
 ### **Skill Level Selection**
 
