@@ -29,6 +29,9 @@ Barrels will contain random food, Iron Boxes contain random Roasted Food, Wood B
 ## Harder Divine Beasts
 More enemies inside Divine Beasts. **DO NOT SELECT when using ROTP.**
 
+## Custom Items Effects
+Rebalance special food Effects (Attack Up, Defence Up, etc...), speed up effect will be removed.
+
 ## Fixed Level Scaling
 Changes the values of when enemies and weapons should scale. This is not related to Divine Beasts. Best to keep this on, only disable if you know what you're doing. **DO NOT SELECT when using ROTP.**
 
@@ -92,7 +95,65 @@ One charge for each abilities with fast recharge.
 This let you get the Master Sword with 10 heart instead of 13. This is a personal choice, it's up to you if you want to use this or not.
 
 ## Custom Player Stats
-Custom Attack, Defense, Skills, Speed and Stamina. You run and climb faster. However, jumping costs stamina, and stamina drains faster. This is based off the [Class Maker Mod](https://gamebanana.com/mods/49768), so you can customize it even further.
+Custom Attack, Defense, Skills, Speed and Stamina. You run and climb faster. However, jumping costs stamina, and stamina drains faster. This is based off the [Class Maker Mod](https://gamebanana.com/mods/49768), so you can customize it even further. Here is detailed list:
+
+**ATTACK**
+ 
+Charged Attack with Spear and Sword -25%
+
+Charged Attack with Large Sword -50%
+
+Combos Chain +50%
+
+Jump Attack +100%
+
+Sneakstrike +100%
+
+Headshots -50%
+
+Faster Charged Attack
+
+Bombs Damage 38
+
+Bombs Plus Damage 75
+ 
+**DEFENCE**
+
+Defence +25%
+
+Arrows +75%
+
+No Ragdoll
+ 
+**SPECIAL**
+
+Faster Move
+
+Faster Swim
+
+Faster Climb
+
+Faster Glide
+
+Long Shield Surf Jump
+
+Easy Slow Motion Bow
+ 
+**STAMINA**
+
+Slow Recovery
+
+Jump Drain
+
+Run Low Drain
+
+Swim Low Drain
+
+Climb Low Drain
+
+Climb Jump High Drain
+
+Slow Motion Bow High Drain
 
 ## Powerful Magnesis Rune
 The reach of the Magnesis Rune is doubled, allowing for grabbing metal objects from farther away.
