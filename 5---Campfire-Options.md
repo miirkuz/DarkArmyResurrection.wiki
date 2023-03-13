@@ -16,6 +16,7 @@ Main options like Souls Like Gameplay, Manual Save, Prohibitions, and so on.
 This is one of the pillars of the modpack. The idea is to introduce mechanics to make the game feel more like a souls-bourne, and be more challenging than regular Breath of the Wild.
 * **Skill System**
 
+Once you reach Sheikah Skill Level 1, you can select which kind of Bombs you want to equiq depending on your needs, you can choose Regular Bombs or Upgraded Fire Bombs. (Note with that with Fire Bombs you can't use bombs in Volcano Area and you cannot perform WindBombs).
 The Skill System makes Enemies have a chance to drop Souls. These Souls increase your your abilities and strength of your weapons. For more information about the Skill Souls System, [click here](https://github.com/miirkuz/DarkArmyResurrection/wiki#skill-souls-system). There is a warning about disabling it.
 Enable (DEFAULT)
 
