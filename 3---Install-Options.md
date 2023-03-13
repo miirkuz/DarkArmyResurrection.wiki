@@ -54,7 +54,35 @@ Champion Weapons have been buffed.
 (Suggested with Overhaul)
 
 ## Enable Magical Weapons
-[Magical Weapons](https://gamebanana.com/mods/289740) are a series of territorial weapons that have been lightly recolored and have some magical powers that can be used with the 'R' button and deals double damage than their regular counterparts. (Suggested with Overhaul)
+Magical Weapons are a series of territorial weapons that have been lightly recolored and have some magical powers that can be used with the 'R' button and deals double damage than their regular counterparts. (Suggested with Overhaul)
+
+Here is a list of the Magical Weapons with their related Powers:
+
+* Gerudo Scimitar Shocking Thunder - Cast a Thunder that will shocks all close enemies.
+
+* Moonlight Scimitar Shocking Thunder Field - Cast a Thunder Ball that remains still and will shock and damage all enemies in the close area.
+
+* Golden Claymore Big Shocking Thunder Field - Cast a Thunder Ball that remains still and will shock and damage all enemies in the close area (bigger range).
+
+* Gerudo Spear Shocking Thunder Ball - Throw a Thunder Ball that  will shock and damage all enemies close to it.
+
+* Cobble Crusher Burning Fire Field - Cast a Fire field that will burn all enemies and objects in the close area.
+
+* Stone Smasher Big Burning Fire Field - Cast a Fire field that will burn all enemies and objects in the close area (bigger range).
+
+* Drillshaft Burning Fire Ball - Throw a Fireball that will burn and damage hitted enemies
+
+* Zora Sword Freezing Ice Field - Cast an Ice field that will freeze all enemies in the close area.
+
+* Silver Long Sword Big Freezing Ice Field - Cast an Ice field that will freeze all enemies in the close area (bigger range).
+
+* Zora Spear Freezing Ice Ball - Throw an Iceball that will freeze all enemies close to it.
+
+* Silverscale Spear Big Freezing Ice Ball - Throw an Iceball that will freeze all enemies close to it (bigger range).
+
+* Feathered Edge Wind Power - Everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
+
+* Feathered Spear Wind Power - Everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
 
 ## Free Shieldsurfing
 Shields no longer take damage from Shieldsurfing. They also have no friction, so surfing is easier. (Suggested with Overhaul).
