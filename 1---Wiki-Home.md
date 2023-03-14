@@ -128,6 +128,9 @@ To reach Level 2 (or Level 3 if you have completed the Divine Beast obtaining a 
 
 However, after completing Divine Beasts you gain Permanent Skill Upgrades, depending on the Divine Beast. Completing Divine Beasts will unlock a permanent Level 1 Skill for the respective weapon:
 
+* Defeating Master Kohga will unlock a permanent Level 1 Sheikah skill.
+Getting 3 Ancient Souls will increase it to a Level 2 Sheikah Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Sheikah Skill.
+
 * Divine Beast Vah Ruta will unlock a permanent Level 1 Skill with Spears.
 Getting 3 Ancient Souls will increase it to a Level 2 Spear Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Spear Skill.
 
