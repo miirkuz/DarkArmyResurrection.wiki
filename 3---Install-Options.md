@@ -150,8 +150,6 @@ Bombs Plus Damage 75
 Defence +25%
 
 Arrows +75%
-
-No Ragdoll
  
 **SPECIAL**
 
@@ -182,6 +180,9 @@ Climb Low Drain
 Climb Jump High Drain
 
 Slow Motion Bow High Drain
+
+## No Ragdoll (No Wind Bombs Glitch)
+Link won't ragdoll when taking damage, this won't let you use Wind Bombs glitch
 
 ## Powerful Magnesis Rune
 The reach of the Magnesis Rune is doubled, allowing for grabbing metal objects from farther away.
