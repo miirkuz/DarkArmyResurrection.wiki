@@ -8,9 +8,6 @@ Enemies drops are reduced to balance the game and to improve stability due to hi
 ## Harder Enemies
 Enemies will be faster and more agressive.
 
-## Harder Bosses
-Bosses will have double life, more resistance and will take less damage on weakpoints, also, they gonna be stronger, faster and more aggressive
-
 ## No Enemies Vanish with Ancient Arrows
 Ancient Arrow will Vanish just regular Stals.
 
@@ -230,6 +227,16 @@ Here you have 3 options to choose, depending on your Modlist you need to select 
 * Malice Enemies for ROTP
 
 NOTE: DAR Malice Enemies won't overwrite ROTP Malice Enemies.
+
+## Harder Bosses
+Bosses will have increased life, more resistance and will take less damage on weakpoints, they gonna be stronger, faster and more aggressive. Also all of the Blights will get the damage multiplier, no matter which order you choose to fight them, so they gonna be way tougher.
+You have 3 options:
+
+* Don't use Harder Bosses
+
+* Harder Bosses
+
+* ROTP Harder Bosses
 
 ## Starting Health
 Select with how many hearts you'll begin a new game.
