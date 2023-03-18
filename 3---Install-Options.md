@@ -232,11 +232,13 @@ NOTE: DAR Malice Enemies won't overwrite ROTP Malice Enemies.
 Bosses will have increased life, more resistance and will take less damage on weakpoints, they gonna be stronger, faster and more aggressive. Also all of the Blights will get the damage multiplier, no matter which order you choose to fight them, so they gonna be way tougher.
 You have 3 options:
 
-* Don't use Harder Bosses
+* Regular Bosses
 
-* Harder Bosses
+* Vanilla Harder Bosses
 
-* ROTP Harder Bosses
+* Overhaul Harder Bosses
+
+* ROTP Harder Bosses (Castle Blights won't be harder using Relics)
 
 ## Starting Health
 Select with how many hearts you'll begin a new game.
