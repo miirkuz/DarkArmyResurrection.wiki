@@ -52,11 +52,5 @@ After installing, if the game randomly crash after a couple of minutes of playin
 * Uninstall Python from your pc
 * Download and install Python 3.8.10 from [here](https://www.python.org/downloads/release/python-3810/)
 * Make sure to select 'Add Python to Path' during Python installation
-* Install BCML, open a terminal and type: `pip install bcml`
+* Install BCML, open a terminal and type: `pip install bcml==3.10.4`
 * Follow 1st method instruction
-
-**3rd method**
-
-If you still get problems try to repeat 2nd method but when you are installing BCML, type: `pip install bcml==3.10.4`
-
-This version of BCML is the one I used for testing the mods, it runs perfectly.
