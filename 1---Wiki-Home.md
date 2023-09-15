@@ -19,6 +19,7 @@ There's now a tier system of Stal enemies, indicated by their horn color and eye
 * Blue horn and eyes, Cursed enemies.
 * Green horn and eyes, Gold enemies.
 * Purple horn and eyes, High rank Stals (strongest).
+
 As you complete divine beasts, like in the base game, the enemies level up and get stronger. The same things happen to the Stals. Along with that, their likelihood of Resurrecting increases with their level.
 
 The Bosses and Divine Beasts are also much stronger. Bosses HP has been doubled, they have more resistance, and take less damage from their weak points. Along with that, there's now more enemies inside Divine Beasts.
