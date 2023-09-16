@@ -26,7 +26,7 @@ Barrels will contain random food, Iron Boxes contain random Roasted Food, Wood B
 ## Harder Divine Beasts
 More enemies inside Divine Beasts. **DO NOT SELECT when using ROTP.**
 
-## Custom Items Effects
+## Custom Items Effects (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
 Rebalance special food Effects (Attack Up, Defence Up, etc...), speed up effect will be removed.
 
 ## Fixed Level Scaling
@@ -37,10 +37,10 @@ Technical: The scaling score in the base game wasn't designed for the random ene
 ## Hyrule Rebalanced Enemies Poise
 Enemies react to attacks like in Hyrule Rebalanced.
 
-## Custom Weapon Durability
+## Custom Weapon Durability (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
 3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. (Suggested with Overhaul)
 
-## Custom Champions Weapons
+## Custom Champions Weapons (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
 Champion Weapons have been buffed.
 * The Great Eagle Bow is now Fireproof
 * Daybreaker Shield is Lightning-proof and auto-reflects Guardian Beams
@@ -50,7 +50,7 @@ Champion Weapons have been buffed.
 
 (Suggested with Overhaul)
 
-## Enable Magical Weapons
+## Enable Magical Weapons (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
 Magical Weapons are a series of territorial weapons that have been lightly recolored and have some magical powers that can be used with the 'R' button and deals double damage than their regular counterparts. (Suggested with Overhaul)
 
 Here is a list of the Magical Weapons with their related Powers:
@@ -81,13 +81,13 @@ Here is a list of the Magical Weapons with their related Powers:
 
 * Feathered Spear Wind Power - Everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
 
-## Free Shieldsurfing
+## Free Shieldsurfing (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
 Shields no longer take damage from Shieldsurfing. They also have no friction, so surfing is easier. (Suggested with Overhaul).
 
 ## Armors Overhaul
 All armors will be upgradeble and dyeble, upgrading armors will also increase the effect level. (Suggested with Overhaul)
 
-## Ancient Shield Auto-Reflect Guardian Beams
+## Ancient Shield Auto-Reflect Guardian Beams (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
 Ancient Shields will auto-reflect Guardian Beams. This is up to you, if you are good enough with timing, don't select this; otherwise if you want an extra help against Guardians you should definitely select this. (Suggested with Overhaul)
 
 ## Alternative Weapons and Items Revival
@@ -98,7 +98,7 @@ Enemies will bleed, cause bug with some enemies effects animations.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6379ee491ce6d.jpg)
 
-## Disable Safe Areas
+## Disable Safe Areas (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
 Enemies will spawn everywhere, even inside villages and stables.
 
 ## Normal Arrows Bundle X2
@@ -178,14 +178,14 @@ Climb Jump High Drain
 
 Slow Motion Bow High Drain
 
-## No Ragdoll (No Wind Bombs Glitch)
+## No Ragdoll (No Wind Bombs Glitch) (DELUXE TOGGLABLE, "OFF" IN BASIC AND FREE)
 Link won't ragdoll when taking damage, this won't let you use Wind Bombs glitch
 
 ## Powerful Magnesis Rune
 The reach of the Magnesis Rune is doubled, allowing for grabbing metal objects from farther away.
 
-## Scaling Max Fairy Number
-You gonna start the game with just one fairy to carry. Every Great Fairy Fountain unlocked give you one more fairy to carry for a maximum of five. NOTE: This prevents cooking with fairies, and thus prevents making any recipes that require fairies. Like for the Fairy Ice-cream in Second Wind.
+## Scaling Max Fairy Number (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
+You gonna start the game with just one fairy to carry. Every Great Fairy Fountain unlocked give you one more fairy to carry for a maximum of five.
 
 ## No Fog in Lost Woods
 Removes the teleportation fog in the lost woods. This lets you go wherever you want in the woods.
@@ -209,11 +209,11 @@ This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/Dar
 
 * High Souls Drops - There's a 30% chance of a skill soul dropping.
 
-* ROTP - Low Souls Drops - There's a 10% chance of a skill soul dropping.
+* ROTP - Low Souls Drops - There's a 10% chance of a skill soul dropping. (DELUXE ONLY)
 
-* ROTP - Normal Souls Drops - There's a 20% chance of a skill soul dropping.
+* ROTP - Normal Souls Drops - There's a 20% chance of a skill soul dropping. (DELUXE ONLY)
 
-* ROTP - High Souls Drops (SUGGESTED WITH ROTP) - There's a 30% chance of a skill soul dropping.
+* ROTP - High Souls Drops (SUGGESTED WITH ROTP) - There's a 30% chance of a skill soul dropping. (DELUXE ONLY)
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/630f17213edd5.jpg)
 
@@ -224,7 +224,7 @@ Here you have 3 options to choose, depending on your Modlist you need to select 
 
 * Malice Enemies for Overhaul
 
-* Malice Enemies for ROTP
+* Malice Enemies for ROTP (DELUXE ONLY)
 
 NOTE: DAR Malice Enemies won't overwrite ROTP Malice Enemies.
 
@@ -238,9 +238,9 @@ You have 3 options:
 
 * Overhaul Harder Bosses
 
-* ROTP Harder Bosses (Castle Blights won't be harder using Relics)
+* ROTP Harder Bosses (Castle Blights won't be harder using Relics) (DELUXE ONLY)
 
-## Starting Health
+## Starting Health (DELUXE ONLY)
 Select with how many hearts you'll begin a new game.
 * 1 Heart
 * 2 Hearts
@@ -270,19 +270,19 @@ Once upgraded your Bomb Runes will be explosive like TNT barrels burning enemies
 
 ## Select probability of Enemies Resurrection
 This Option allows for enemies, like Bokoblins, Lizalfos, Moblins, and Hinox to resurrect and come back as a Stal. The stronger they are, the more likely they're resurrect. Whatever color they were when alive is what they become as a Stal.
-* No Resurrections
-* Very Low Probability - 10% Junior, 20% Middle, 30% Senior, 40% Cursed, 50% Gold
+* No Resurrections (DELUXE ONLY)
+* Very Low Probability - 10% Junior, 20% Middle, 30% Senior, 40% Cursed, 50% Gold (DELUXE ONLY)
 * Low Probability - 20% Junior, 30% Middle, 40% Senior, 50% Cursed, 60% Gold
 * Default Probability (SUGGESTED) - 30% Junior, 40% Middle, 50% Senior, 60% Cursed, 70% Gold
 * High Probability - 40% Junior, 50% Middle, 60% Senior, 70% Cursed, 80% Gold
 * Very High Probability - 50% Junior, 60% Middle, 70% Senior, 80% Cursed, 90% Gold
-* 100% Resurrection - Enemies will ALWAYS resurrect.
-* ROTP - Very Low Probability - 10% Junior, 20% Middle, 30% Senior, 40% Cursed, 50% Gold
-* ROTP - Low Probability - 20% Junior, 30% Middle, 40% Senior, 50% Cursed, 60% Gold
-* ROTP - Default Probability (SUGGESTED) - 30% Junior, 40% Middle, 50% Senior, 60% Cursed, 70% Gold
-* ROTP - High Probability - 40% Junior, 50% Middle, 60% Senior, 70% Cursed, 80% Gold
-* ROTP - Very High Probability - 50% Junior, 60% Middle, 70% Senior, 80% Cursed, 90% Gold
-* ROTP - 100% Resurrection - Enemies will ALWAYS resurrect.
+* 100% Resurrection - Enemies will ALWAYS resurrect. (DELUXE ONLY)
+* ROTP - Very Low Probability - 10% Junior, 20% Middle, 30% Senior, 40% Cursed, 50% Gold (DELUXE ONLY)
+* ROTP - Low Probability - 20% Junior, 30% Middle, 40% Senior, 50% Cursed, 60% Gold (DELUXE ONLY)
+* ROTP - Default Probability (SUGGESTED) - 30% Junior, 40% Middle, 50% Senior, 60% Cursed, 70% Gold (DELUXE ONLY)
+* ROTP - High Probability - 40% Junior, 50% Middle, 60% Senior, 70% Cursed, 80% Gold (DELUXE ONLY)
+* ROTP - Very High Probability - 50% Junior, 60% Middle, 70% Senior, 80% Cursed, 90% Gold (DELUXE ONLY)
+* ROTP - 100% Resurrection - Enemies will ALWAYS resurrect. (DELUXE ONLY)
 
 ## Select probability of generating Cursed Heads after killing Stal Enemies
 Cursed Heads are often found in Divine Beasts in the base game. In Second Wind, they can spawn in when killing Stal Enemies. However, this lets you change the probability of them spawning in. This also adds in Elemental Cursed Heads.
@@ -297,22 +297,22 @@ Cursed Heads are often found in Divine Beasts in the base game. In Second Wind, 
 ## Enemies Drops Keese and Chuchus Probability
 This adds a new mechanic: when you kill enemies like Yigas, Talus, Wizzrobes, and Guardians, they have a probability to drop Keese and Chuchus on death. For example, Guardians have probability to drop Electric Chuchus.
 * Disable Keese and Chuchus drops
-* 15%
+* 15% (DELUXE ONLY)
 * 25%
-* 35%
+* 35% (DELUXE ONLY)
 * 50% (SUGGESTED)
-* 65%
+* 65% (DELUXE ONLY)
 * 75%
-* 85%
+* 85% (DELUXE ONLY)
 
-# DAR SW PATCH MODULE - Options
+# DAR SW PATCH MODULE - Options (DELUXE ONLY)
 ## Rebalanced Drops
 Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
 
 ## Alternative Weapons and Items Revival
 Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
 
-# DAR ROTP PATCH MODULE - Options
+# DAR ROTP PATCH MODULE - Options (DELUXE ONLY)
 ## Rebalanced Drops
 Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
 
