@@ -139,13 +139,13 @@ Archery Stamina will make the Stamina Wheel works like when you are entering Div
 
 You can customize your Combat System by selecting the following options:
 
-### **Easy Slow Bow** (DAR Default)
-### **Multihit Charged Attack** (DAR Default)
-### **Multihit Random Dash Attack** (DAR Default)
-### **Fast Flurry Rush with Multihit Finisher** (DAR Default)
+### **Easy Slow Bow** (DAR Default) 
+### **Multihit Charged Attack** (DAR Default) (ON in FREE version but NOT TOGGABLE)
+### **Multihit Random Dash Attack** (DAR Default) (ON in FREE version but NOT TOGGABLE)
+### **Fast Flurry Rush with Multihit Finisher** (DAR Default) (ON in FREE version but NOT TOGGABLE)
 ### **Long Shield Surf Jump** (DAR Default)
-### **Extra Run Speed** (DAR Default)
-### **Random Combos with Multihit Finishers** (DAR Default)
+### **Extra Run Speed** (DAR Default) (ON in FREE version but NOT TOGGABLE)
+### **Random Combos with Multihit Finishers** (DAR Default) (ON in FREE version but NOT TOGGABLE)
 ### **Double Jump and New Multihit Jump Attack** (DAR Default)
 
 You have 3 options:
@@ -197,7 +197,7 @@ Basic Level: 1 frame --- Level 1: 3 frames --- Level 2: 5 frames --- Level 3: 7 
 
 Basic Level: 0 frames --- Level 1: 1 frames --- Level 2: 2 frames --- Level 3: 3 frames
 
-### **Side Attack**
+### **Side Attack** (ON in FREE version but NOT TOGGABLE)
 
 You have 3 options:
 
@@ -207,9 +207,9 @@ You have 3 options:
 
 * **Side Dash Attack** (DAR Default)
 
-### **Skill Level Selection**
+### **Skill Level Selection** (ON in FREE version but NOT TOGGABLE)
 
-You have 4 options:
+You have 4 options: 
 
 * **Scaling Level** (DAR Default)
 
