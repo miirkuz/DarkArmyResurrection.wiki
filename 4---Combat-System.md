@@ -146,7 +146,7 @@ You can customize your Combat System by selecting the following options:
 ### **Long Shield Surf Jump** (DAR Default)
 ### **Extra Run Speed** (DAR Default) (ON in FREE version but NOT TOGGABLE)
 ### **Random Combos with Multihit Finishers** (DAR Default) (ON in FREE version but NOT TOGGABLE)
-### **Double Jump and New Multihit Jump Attack** (DAR Default)
+### **Double Jump and New Multihit Jump Attack**
 
 You have 3 options:
 
