@@ -1,4 +1,4 @@
-# **Hardcore Mode
+# Hardcore Mode
 Hardcore Mode is a DAR free preset, with the goal of increase the difficulty of the original game, increasing the number and the rank of Enemies from the begin of the game, but giving you some benefit like starting with max weapons slots and the chance to find all items from the beginning (including Master Cycle, Bow of Light, Ancient Champions Weapons, Champions Weapons and so on).
 Here are the options included in this preset, those options are not toggable.
 * High Souls Drops
