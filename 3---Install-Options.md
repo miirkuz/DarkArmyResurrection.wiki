@@ -1,6 +1,12 @@
 # CORE MODULE - Options
+## Vanilla Drops
+Original Game drops.
+
 ## Rebalanced Drops
 Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
+
+## Hardcore Drops
+Chest Keys, Sheikah Batteries, Whip Swords and Lynel Axes drops will be increased.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-OPTIONS.png?raw=true)
 
@@ -10,6 +16,9 @@ Enemies will be faster and more agressive.
 
 ## No Enemies Vanish with Ancient Arrows
 Ancient Arrow will Vanish just regular Stals.
+
+## Hardcore Gameplay
+Enemies rank will be higher from the beginning of the game and better weapons have been added in the Great Plateau.
 
 ## Black Stals
 Changes the color of Stals to be black.
@@ -207,13 +216,21 @@ This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/Dar
 
 * Normal Souls Drops (SUGGESTED) - There's a 20% chance of a skill soul dropping.
 
-* High Souls Drops - There's a 30% chance of a skill soul dropping.
+* High Souls Drops (HARDCORE) - There's a 30% chance of a skill soul dropping.
 
 * ROTP - Low Souls Drops - There's a 10% chance of a skill soul dropping. (DELUXE ONLY)
 
 * ROTP - Normal Souls Drops - There's a 20% chance of a skill soul dropping. (DELUXE ONLY)
 
 * ROTP - High Souls Drops (SUGGESTED WITH ROTP) - There's a 30% chance of a skill soul dropping. (DELUXE ONLY)
+
+## Stals Souls Drop Rate
+
+* Low Souls Drops - There's a 10% chance of a skill soul dropping.
+
+* Normal Souls Drops (SUGGESTED) - There's a 20% chance of a skill soul dropping.
+
+* High Souls Drops - There's a 30% chance of a skill soul dropping.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/630f17213edd5.jpg)
 
@@ -253,6 +270,16 @@ Changes how the camera looks and operates. This mod is different than the FOV Mo
 * Use Default Camera
 * Medium Camera (SUGGESTED)
 * Far Camera
+
+##Random Enemies
+Choose what kind of Autoplacement System to use
+* Classic Autoplacement (DAR DEFAULT)
+* Hardcore Autoplacement, more and higher rank Enemies (HARDCORE)
+
+##Random Chests
+Choose what kind of Random Chest System you wanna use
+* Scaling Random Chests (DAR DEFAULT) you'll get better items as long as you progress in the game
+* Full Random Chests (HARDCORE) you can get all items from the beginning (including Master Cycle, Bow of Light, Ancient Champions Weapons, Champions Weapons and so on)
 
 ## Master Sword Recharge Time
 This allows for you to change the time for the Master Sword to recharge. Do not select an option if using "The Sword that Sealed the Darkness", as that mod removes the recharge timer.
