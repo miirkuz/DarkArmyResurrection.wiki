@@ -70,60 +70,33 @@ The **Lynel Axe** is an effective weapon against Lynels, dealing 4x damage.
 New **Magical Weapons** with unique powers and are usually equipped by Stal Lynels.
 Here is a list of all Magical Weapons:
 
-*Gerudo Scimitar Shocking Thunder, cast a Thunder that will shocks all close enemies.
-*Moonlight Scimitar Shocking Thunder Field, cast a Thunder Ball that remains still and will shock and damage all enemies in the close area.
-
-
-
-*Golden Claymore Big Shocking Thunder Field
-Cast a Thunder Ball that remains still and will shock and damage all enemies in the close area (bigger range).
-
-*Gerudo Spear Shocking Thunder Ball
-Throw a Thunder Ball that  will shock and damage all enemies close to it.
-
-
-
-*Cobble Crusher Burning Fire Field
-Cast a Fire field that will burn all enemies and objects in the close area.
-
-
-
-*Stone Smasher Big Burning Fire Field
-Cast a Fire field that will burn all enemies and objects in the close area (bigger range).
-
-*Drillshaft Burning Fire Ball
-Throw a Fireball that will burn and damage hitted enemies
-
-
-
-*Zora Sword Freezing Ice Field
-Cast an Ice field that will freeze all enemies in the close area.
-
-
-
-*Silver Long Sword Big Freezing Ice Field
-Cast an Ice field that will freeze all enemies in the close area (bigger range).
-
-*Zora Spear Freezing Ice Ball
-Throw an Iceball that will freeze all enemies close to it.
-
-
-
-*Silverscale Spear Big Freezing Ice Ball
-Throw an Iceball that will freeze all enemies close to it (bigger range).
-
-*Feathered Edge Wind Power
-Everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
-
-
-
-*Feathered Spear Wind Power
-Everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf). These weapons can be found in chests hidden around Hyrule, except for guarded respawning chests.
+***Gerudo Scimitar Shocking Thunder**, cast a Thunder that will shocks all close enemies.
+***Moonlight Scimitar Shocking Thunder Field**, cast a Thunder Ball that remains still and will shock and damage all enemies in the close area.
+***Golden Claymore Big Shocking Thunder Field**, cast a Thunder Ball that remains still and will shock and damage all enemies in the close area (bigger range).
+***Gerudo Spear Shocking Thunder Ball**, throw a Thunder Ball that  will shock and damage all enemies close to it.
+***Cobble Crusher Burning Fire Field**, cast a Fire field that will burn all enemies and objects in the close area.
+***Stone Smasher Big Burning Fire Field**, cast a Fire field that will burn all enemies and objects in the close area (bigger range).
+***Drillshaft Burning Fire Ball**, throw a Fireball that will burn and damage hitted enemies
+***Zora Sword Freezing Ice Field**, cast an Ice field that will freeze all enemies in the close area.
+***Silver Long Sword Big Freezing Ice Field**, cast an Ice field that will freeze all enemies in the close area (bigger range).
+***Zora Spear Freezing Ice Ball**, throw an Iceball that will freeze all enemies close to it.
+***Silverscale Spear Big Freezing Ice Ball**, Throw an Iceball that will freeze all enemies close to it (bigger range).
+***Feathered Edge Wind Power**, everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
+***Feathered Spear Wind Power**, everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
 
 ## **Saving and Death System**
-This mod also adds in the option to disable manual saving and autosaves. What this means is you can ONLY save at Campfires, Inns, and Sleeping in beds. Autosave will be made in Dungeons and Divine Beasts. This also creates Checkpoints, which leads into the Death System.
+This mod also adds in the option to **Disable Manual Saving and Autosaves**. What this means is you can ONLY save at Campfires, Inns, and Sleeping in beds. Autosave will be made in Dungeons and Divine Beasts. This also creates Checkpoints, which leads into the Death System.
 
-When you die, your death is Punitive. On death, all enemies respawn. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees. You respawn at the latest checkpoint. This is the Ultimate Souls mechanic.
+## **Punitive Death**
+When you die, you lose all Souls, one level of your Skills, Chest Keys, Shiekah Batteries, and all rupees (optional), also all Enemies will be revived and you respawn at the nearest checkpoint. 
+To prevent this you need to collect Red Stars dropped by Enemies. Depending on the Calamity Level, you may need 1 to 3 Red Stars to protect your Skills and Souls.
+This is the ultimate Souls mechanic. 
+In the DELUXE version you can select what kind of indicator is shown, Death Counter or Health. You also have an option to don't lose rupees on death.
+
+## **Punitive Moon**
+This works similarly to how Punitive Death works, but it's not as harsh. Every time a Blood Moon occurs, you'll lose all Souls, one level of your Skills, Chest Keys, Sheikah Batteries and Fairies. However, you do not lose your rupees. Enemies still respawn as normal. 
+To prevent this you need to collect Red Stars dropped by Enemies. Depending on the Calamity Level, you may need 1 to 3 Red Stars to protect your Skills and Souls.
+Of course those penalities won't apply during Panic Moons.
 
 ## **Chests System**
 This mod adds 3 new systems to Chests, to make chest rewards more challenging and dynamic.
