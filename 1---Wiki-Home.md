@@ -32,30 +32,6 @@ As you **complete Divine Beasts**, like in the base game, the **Enemies Level Up
 
 The **Bosses and Divine Beasts are also much stronger**. Bosses HP has been doubled, they have more resistance, and take less damage from their weak points. Along with that, there's now more enemies inside Divine Beasts.
 
-## **Calamity Curse Level** (Scaling System)
-
-As you progress through the game, Calamity powers will gradually increase spawning stronger enemies and requiring more **Red Stars** to prevent **Punitive Death** and **Punitive Moon** from stealing your Souls and Skills.
-
-There are 6 levels:
-
-### Start of the Game - Level 1:
-Random Junior and Middle Stals; Junior Enemies; Mini Baby Guardians; Junior Lynels. - One Red Star needed to save Souls and Skills
-
-### 20 Dungeon or 1 Divine Beast Completed - Level 2:
-Random Middle and Senior Stals; Junior and Middle Enemies; Baby and Junior Mini Guardians; Middle Lynels. - One Red Star needed to save Souls and Skills
-
-### 35 Dungeon or 2 Divine Beasts Completed - Level 3:
-Random Senior and Cursed Stals; Junior, Middle and Senior Enemies; Junior and Middle Guardians; Senior Lynels. - Two Red Star needed to save Souls and Skills
-
-### 50 Dungeons or 3 Divine Beasts Completed - Level 4:
-Random Cursed and Gold Stals; Junior, Middle, Senior and Cursed Enemies; Junior and Senior Mini Guardians; Cursed Lynels. - Two Red Star needed to save Souls and Skills
-
-### 60 Dungeons or 4 Divine Beasts Completed - Level 5:
-Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies; Junior, Middle, and Senior Mini Guardians; Gold Lynels. - Three Red Star needed to save Souls and Skills
-
-### 80 Dungeons or One Hit Obliterator Quest Completed - Level 6:
-Malice Enemies unlocked. - Three Red Star needed to save Souls and Skills
-
 ## **Weapons**
 This mod also changes some of the mechanics around weapons in the game. **3X weapons durability**. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. Along with that, **Weapons no longer break on being thrown**. Wooden Weapons don't burn, but stay on fire to keep the elemental damage. Stals and regular enemies will also be equipped with territorial weapons, for example if you are in the Gerudo Desert you gonna find Stals and regular enemies equipped with Gerudo weapons.
 
@@ -84,7 +60,7 @@ Here is a list of all Magical Weapons:
 ***Feathered Edge Wind Power**, everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
 ***Feathered Spear Wind Power**, everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
 
-## **Saving and Death System**
+## **Saving System**
 This mod also adds in the option to **Disable Manual Saving and Autosaves**. What this means is you can ONLY save at Campfires, Inns, and Sleeping in beds. Autosave will be made in Dungeons and Divine Beasts. This also creates Checkpoints, which leads into the Death System.
 
 ## **Punitive Death**
@@ -97,6 +73,30 @@ In the DELUXE version you can select what kind of indicator is shown, Death Coun
 This works similarly to how Punitive Death works, but it's not as harsh. Every time a Blood Moon occurs, you'll lose all Souls, one level of your Skills, Chest Keys, Sheikah Batteries and Fairies. However, you do not lose your rupees. Enemies still respawn as normal. 
 To prevent this you need to collect Red Stars dropped by Enemies. Depending on the Calamity Level, you may need 1 to 3 Red Stars to protect your Skills and Souls.
 Of course those penalities won't apply during Panic Moons.
+
+## **Calamity Curse Level** (Scaling System)
+
+As you progress through the game, Calamity powers will gradually increase spawning stronger enemies and requiring more **Red Stars** to prevent **Punitive Death** and **Punitive Moon** from stealing your Souls and Skills.
+
+There are 6 levels:
+
+### Start of the Game - Level 1:
+Random Junior and Middle Stals; Junior Enemies; Mini Baby Guardians; Junior Lynels. - One Red Star needed to save Souls and Skills
+
+### 20 Dungeon or 1 Divine Beast Completed - Level 2:
+Random Middle and Senior Stals; Junior and Middle Enemies; Baby and Junior Mini Guardians; Middle Lynels. - One Red Star needed to save Souls and Skills
+
+### 35 Dungeon or 2 Divine Beasts Completed - Level 3:
+Random Senior and Cursed Stals; Junior, Middle and Senior Enemies; Junior and Middle Guardians; Senior Lynels. - Two Red Star needed to save Souls and Skills
+
+### 50 Dungeons or 3 Divine Beasts Completed - Level 4:
+Random Cursed and Gold Stals; Junior, Middle, Senior and Cursed Enemies; Junior and Senior Mini Guardians; Cursed Lynels. - Two Red Star needed to save Souls and Skills
+
+### 60 Dungeons or 4 Divine Beasts Completed - Level 5:
+Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies; Junior, Middle, and Senior Mini Guardians; Gold Lynels. - Three Red Star needed to save Souls and Skills
+
+### 80 Dungeons or One Hit Obliterator Quest Completed - Level 6:
+Malice Enemies unlocked. - Three Red Star needed to save Souls and Skills
 
 ## **Chests System**
 This mod adds 3 new systems to Chests, to make chest rewards more challenging and dynamic.
