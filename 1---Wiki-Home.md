@@ -43,7 +43,7 @@ The **Whip Sword** has been added to the game. This weapon is the "Sword of the 
 
 The **Lynel Axe** is an effective weapon against Lynels, dealing 4x damage.
 
-New **Magical Weapons** with unique powers and are usually equipped by Stal Lynels.
+New **Magical Weapons** with unique powers, usually equipped by Stal Lynels.
 Here is a list of all Magical Weapons:
 
 * **Gerudo Scimitar Shocking Thunder**, cast a Thunder that will shocks all close enemies.
