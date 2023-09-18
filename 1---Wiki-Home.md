@@ -67,8 +67,8 @@ When you die, your death is Punitive. On death, all enemies respawn. You lose al
 This mod adds 3 new systems to Chests, to make chest rewards more challenging and dynamic.
 
 Chests contents can now be randomly generated. As you complete more Divine Beasts, your rewards get better.
-There's a new Locked Chest mechanic. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. Chest Keys can be found inside barrels, boxes, and by killing some enemies. You can carry a maximum of 10 keys. Chests that contain required content, like keys, have not been changed. Along with that, the Second Wind Compatibility option adds in support for those chests added in the mod. Champion Weapon chests have also been protected, along with the chests in the Shrine of Resurrection.
-As you progress through the game, the contents of the Randomized Chests get better.
+There's a new Locked Chest mechanic. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. Chest Keys can be found inside barrels, boxes, and by killing some enemies. You can also buy Chest Keys from Beedle. You can carry a maximum of 10 keys. Chests that contain required content, like keys, have not been changed. Along with that, the Second Wind Compatibility option adds in support for those chests added in the mod. Champion Weapon chests have also been protected, along with the chests in the Shrine of Resurrection.
+By default as you progress through the game, the contents of the Randomized Chests get better, however you can choose to have the chance to get all items from the beginning (including Master Cycle, Bow of Light, Ancient Champions Weapons, Champions Weapons and so on) by choosing "Full Random Chests" in the Install Options.
 
 ### **Start of the Game**
 Weapons - Bone's Weapons, Spike bone's weapons, Traveler's weapons, Soldier's weapons, Regular Ancient Weapons, Territorial Weapons, Whip Sword, Lynel Axe.
@@ -144,6 +144,8 @@ Getting 3 Ancient Souls will increase it to a Level 2 Large Swords Skill, while 
 * Divine Beast Vah Medoh will unlock a permanent Level 1 skill with Shields and Bows.
 Getting 3 Ancient Souls will increase it to a Level 2 Bow Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Bow Skill.
 Getting 3 Ancient Souls will increase it to a Level 2 Shield Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Shield Skill.
+
+You can also buy Souls from Kilton.
 
 Punitive Death and Punitive Blood Moon will destroy all your temporary souls collected and you'll lose 1 level for each skill, unless you have a Red Star, in this case your souls and your skills will be saved. Red Stars are magical artifact that will be destroyed in place of your Souls and Skills, protecting them. You can hold a maximum of 3 Red Stars, and they are dropped by Bokoblin, Lizalfos, Moblins, Yigas, Wizzrobes Lynels, Hinox, Talus and Moldugas.
 This will enhance the experience with the Soul System which will be based on farming souls, promoting fights.
