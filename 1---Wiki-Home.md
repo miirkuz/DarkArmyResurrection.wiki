@@ -1,6 +1,10 @@
 # **Dark Army Resurrection**
 Something went wrong with the ritual that awakened Link, maybe Zelda said the wrong words, who knows, the fact is that the Dark Army has been awakened.
-Dark Army Resurrection is one of the most popular mod for Legend of Zelda: Breath of the Wild.
+
+I'm Miirkuz, a mod creator for Legend of Zelda: Breath of the Wild with 3 years experience and **Dark Army Resurrection** is my main project.
+
+With **more than 2 years** of developing and **more than 40.000 downloads**, DAR has become pretty popular even because some of the most important streamers have been playing with DAR for months.
+
 This mod add tons of unique features to the original game like a Skill System based on Souls, Random Locked Chests System, Random Spawning Enemies, lots of Unique Weapons, Punitive Death, Punitive Blood Moon, Replayable Divine Beasts and many many more. You can also have full control on most of those features through a Campfire Menu in game.
 Most of the changes are explained at length in the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/3---Install-Options) page or on the [Campfire Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/4---Campfire-Options) page.
 
