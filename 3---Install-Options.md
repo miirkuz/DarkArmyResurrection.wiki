@@ -271,12 +271,12 @@ Changes how the camera looks and operates. This mod is different than the FOV Mo
 * Medium Camera (SUGGESTED)
 * Far Camera
 
-##Random Enemies
+## Random Enemies
 Choose what kind of Autoplacement System to use
 * Classic Autoplacement (DAR DEFAULT)
 * Hardcore Autoplacement, more and higher rank Enemies (HARDCORE)
 
-##Random Chests
+## Random Chests
 Choose what kind of Random Chest System you wanna use
 * Scaling Random Chests (DAR DEFAULT) you'll get better items as long as you progress in the game
 * Full Random Chests (HARDCORE) you can get all items from the beginning (including Master Cycle, Bow of Light, Ancient Champions Weapons, Champions Weapons and so on)
