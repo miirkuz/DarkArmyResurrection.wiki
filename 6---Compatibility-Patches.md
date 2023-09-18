@@ -53,6 +53,7 @@ Weapons and Items will respawn everytime the Lord of the Mountain appears, inste
 
 # INSTALLATION
 [Compatibility Patches - Video Tutorial](https://www.youtube.com/watch?v=Gw8AGHEs_js&t=302s)
+
 The installation priority must follow the image below
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(229).png?raw=true)
