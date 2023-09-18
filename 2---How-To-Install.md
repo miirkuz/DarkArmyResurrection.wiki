@@ -14,6 +14,8 @@ To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, 
 **ROTP PATCH** - this is the ROTP compatibility patch for DAR. (optional)
 [Link](https://github.com/miirkuz/DarkArmyResurrection/wiki/6-Compatibility-Patches#relics-of-the-past-compatibility-patch-for-dar-and-second-wind)
 
+[DAR Installation - Video Tutorial](https://www.youtube.com/watch?v=Z3irBtOkKPs&t=78s)
+
 Install each MODULE individually following this priority order (lowest to highest):
 
 **OVERHAUL (optional)** (lowest)
