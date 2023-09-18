@@ -51,6 +51,8 @@ Enemies drops are reduced to balance the game and to improve stability due to hi
 ## Alternative Weapons and Items Revival
 Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
 
+# INSTALLATION
+[Compatibility Patches - Video Tutorial](https://www.youtube.com/watch?v=Gw8AGHEs_js&t=302s)
 The installation priority must follow the image below
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Screenshot%20(229).png?raw=true)
@@ -101,4 +103,12 @@ C:\Users\miirk\AppData\Local\bcml\mods\0101_SecondWindv1.9.13a\aoc\0010\Map\Main
 and delete the folder 'E-4'. 
 
 Open BCML, select Second Wind and click on Reprocess, then launch the game.
+
+# RANDOM CRASHES AREA
+
+The most of the Random Crashes has been fixed in this release, however there are some areas on the map that are still kind of affected by random crashes, when playing DAR along SW or ROTP.
+
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/Critical%20Areas.png)
+
+Red areas showed on the map are the one that can be affected by random crashes, so in those areas autoplaced enemies will be auto limited. Before approaching this area, save the game and reload your save. This will prevent the most of the crashes in those areas.
 
