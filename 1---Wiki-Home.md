@@ -46,19 +46,19 @@ The **Lynel Axe** is an effective weapon against Lynels, dealing 4x damage.
 New **Magical Weapons** with unique powers and are usually equipped by Stal Lynels.
 Here is a list of all Magical Weapons:
 
-***Gerudo Scimitar Shocking Thunder**, cast a Thunder that will shocks all close enemies.
-***Moonlight Scimitar Shocking Thunder Field**, cast a Thunder Ball that remains still and will shock and damage all enemies in the close area.
-***Golden Claymore Big Shocking Thunder Field**, cast a Thunder Ball that remains still and will shock and damage all enemies in the close area (bigger range).
-***Gerudo Spear Shocking Thunder Ball**, throw a Thunder Ball that  will shock and damage all enemies close to it.
-***Cobble Crusher Burning Fire Field**, cast a Fire field that will burn all enemies and objects in the close area.
-***Stone Smasher Big Burning Fire Field**, cast a Fire field that will burn all enemies and objects in the close area (bigger range).
-***Drillshaft Burning Fire Ball**, throw a Fireball that will burn and damage hitted enemies
-***Zora Sword Freezing Ice Field**, cast an Ice field that will freeze all enemies in the close area.
-***Silver Long Sword Big Freezing Ice Field**, cast an Ice field that will freeze all enemies in the close area (bigger range).
-***Zora Spear Freezing Ice Ball**, throw an Iceball that will freeze all enemies close to it.
-***Silverscale Spear Big Freezing Ice Ball**, Throw an Iceball that will freeze all enemies close to it (bigger range).
-***Feathered Edge Wind Power**, everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
-***Feathered Spear Wind Power**, everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
+* **Gerudo Scimitar Shocking Thunder**, cast a Thunder that will shocks all close enemies.
+* **Moonlight Scimitar Shocking Thunder Field**, cast a Thunder Ball that remains still and will shock and damage all enemies in the close area.
+* **Golden Claymore Big Shocking Thunder Field**, cast a Thunder Ball that remains still and will shock and damage all enemies in the close area (bigger range).
+* **Gerudo Spear Shocking Thunder Ball**, throw a Thunder Ball that  will shock and damage all enemies close to it.
+* **Cobble Crusher Burning Fire Field**, cast a Fire field that will burn all enemies and objects in the close area.
+* **Stone Smasher Big Burning Fire Field**, cast a Fire field that will burn all enemies and objects in the close area (bigger range).
+* **Drillshaft Burning Fire Ball**, throw a Fireball that will burn and damage hitted enemies
+* **Zora Sword Freezing Ice Field**, cast an Ice field that will freeze all enemies in the close area.
+* **Silver Long Sword Big Freezing Ice Field**, cast an Ice field that will freeze all enemies in the close area (bigger range).
+* **Zora Spear Freezing Ice Ball**, throw an Iceball that will freeze all enemies close to it.
+* **Silverscale Spear Big Freezing Ice Ball**, Throw an Iceball that will freeze all enemies close to it (bigger range).
+* **Feathered Edge Wind Power**, everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
+* **Feathered Spear Wind Power**, everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
 
 ## **Saving System**
 This mod also adds in the option to **Disable Manual Saving and Autosaves**. What this means is you can ONLY save at Campfires, Inns, and Sleeping in beds. Autosave will be made in Dungeons and Divine Beasts. This also creates Checkpoints, which leads into the Death System.
