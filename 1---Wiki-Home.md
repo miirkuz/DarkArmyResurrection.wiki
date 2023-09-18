@@ -1,11 +1,12 @@
 # **Dark Army Resurrection**
 Something went wrong with the ritual that awakened Link, maybe Zelda said the wrong words, who knows, the fact is that the Dark Army has been awakened.
+Dark Army Resurrection is one of the most popular mod for Legend of Zelda: Breath of the Wild.
+This mod add tons of unique features to the original game like a Skill System based on Souls, Random Locked Chests System, Random Spawning Enemies, lots of Unique Weapons, Punitive Death, Punitive Blood Moon, Replayable Divine Beasts and many many more. You can also have full control on most of those features through a Campfire Menu in game.
+Most of the changes are explained at length in the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/3---Install-Options) page or on the [Campfire Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/4---Campfire-Options) page.
 
 Join [Dark Army Resurrection Discord Server](https://discord.gg/Xcrf7cSwP9) to get full support, updates, beta versions, troubleshooting and more.
 
 This mod require a specific procedure to be installed correctly, so make sure to take a look on [How To Install](https://github.com/miirkuz/DarkArmyResurrection/wiki/2---How-To-Install)
-
-This mod has many design changes and pillars. Most of the changes are explained at length in the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/3---Install-Options) page or on the [Campfire Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/4---Campfire-Options) page.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CORE.png?raw=true)
 
@@ -122,6 +123,8 @@ Items - Bomb Arrows Bundle (x10), Diamond.
 
 ## **Skill Souls System**
 This system is to make the player grow stronger as they progress through the game. This system comes in 4 parts: Ancient Souls, Ancient Giant Souls, Temporary Skills and Permanent Skills. You need to collect 3 Souls of the same kind in order to get a Skill Level upgrade. 
+
+[Souls and Skills - Video Tutorial](https://www.youtube.com/watch?v=63WjQa7chd0)
 
 To reach Level 1 (or Level 2 if you have completed the Divine Beast obtaining a permanent Skill), you'll need to collect 3 Ancient Souls of the same skill instead of just 1. For example to reach Sword Skill Level 1 you'll need to collect 3 Sword Ancient Souls. Ancient Souls are dropped by Bokoblin, Lizalfos, Moblins, Yigas and Wizzrobes.
 
