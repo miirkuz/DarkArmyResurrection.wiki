@@ -5,7 +5,10 @@ I'm Miirkuz, a mod creator for Legend of Zelda: Breath of the Wild with 3 years 
 
 With **more than 2 years** of developing and **more than 40.000 downloads**, DAR has become pretty popular even because some of the most important streamers have been playing with DAR for months.
 
-This mod add tons of unique features to the original game like a Skill System based on Souls, Random Locked Chests System, Random Spawning Enemies, lots of Unique Weapons, Punitive Death, Punitive Blood Moon, Replayable Divine Beasts and many many more. You can also have full control on most of those features through a Campfire Menu in game.
+This mod add tons of unique features to the original game like a **Skill System** based on collecting **Souls**, **Random Locked Chests System**, **Random Spawning Enemies*, lots of **Unique Weapons**, **Punitive Death**, **Punitive Blood Moon**, **Replayable Divine Beasts** and many many more.
+
+The thing that makes this mod unique is the fact that you can **customize** it using **more than 100 options** and some of them are selectable in game through a **Campfire Menu**!
+
 Most of the changes are explained at length in the [Install Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/3---Install-Options) page or on the [Campfire Options](https://github.com/miirkuz/DarkArmyResurrection/wiki/4---Campfire-Options) page.
 
 Join [Dark Army Resurrection Discord Server](https://discord.gg/Xcrf7cSwP9) to get full support, updates, beta versions, troubleshooting and more.
@@ -15,7 +18,7 @@ This mod require a specific procedure to be installed correctly, so make sure to
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CORE.png?raw=true)
 
 ## **Enemies**
-This mod adds a random enemy spawning mechanic, allowing for more random encounters with Guardians, Hinox, Talus, and Lynels. Along with that, Stal enemies have been completely reworked. There's now a resurrection mechanic, in which there's a random chance that they will come back as a Stal instead of staying dead. This can happen to Bokoblins, Moblins, Lizalfos, and Hinox. Along with that, Stal Lynels spawn at night, and drop legendary elemental weapons. A new rank has been introduced, Malice Enemies. Those enemies are the strongest, meaning that they have high hp, resistance to elemental attacks, they cannot be stunned and their attacks deals lots of damage so be prepared to face them or run away. Malice Enemies will randomly spawn during days of full moon and new moon. Ancient Arrows won't vanish enemies, just regular stals.
+This mod adds a **random enemy spawning** mechanic, allowing for more random encounters with Guardians, Hinox, Talus, and Lynels. Along with that, Stal enemies have been completely reworked. There's now a **resurrection mechanic**, in which there's a random chance that they will come back as a Stal instead of staying dead. This can happen to Bokoblins, Moblins, Lizalfos, and Hinox. Along with that, **Stal Lynels** spawn at night, and drop **Magical Weapons**. A new rank has been introduced, **Malice Enemies**. Those enemies are the strongest, meaning that they have high hp, resistance to elemental attacks, they cannot be stunned and their attacks deals lots of damage so be prepared to face them or run away. Malice Enemies will randomly spawn during days of full moon and new moon. Ancient Arrows won't vanish enemies, just regular stals.
 
 There's now a tier system of Stal enemies, indicated by their horn color and eyes.
 * Yellow horn and eyes, Junior enemies (weakest).
@@ -25,13 +28,13 @@ There's now a tier system of Stal enemies, indicated by their horn color and eye
 * Green horn and eyes, Gold enemies.
 * Purple horn and eyes, High rank Stals (strongest).
 
-As you complete divine beasts, like in the base game, the enemies level up and get stronger. The same things happen to the Stals. Along with that, their likelihood of Resurrecting increases with their level.
+As you **complete Divine Beasts**, like in the base game, the **Enemies Level Up** and get stronger. The same things happen to the Stals. Along with that, their likelihood of Resurrecting increases with their level.
 
-The Bosses and Divine Beasts are also much stronger. Bosses HP has been doubled, they have more resistance, and take less damage from their weak points. Along with that, there's now more enemies inside Divine Beasts.
+The **Bosses and Divine Beasts are also much stronger**. Bosses HP has been doubled, they have more resistance, and take less damage from their weak points. Along with that, there's now more enemies inside Divine Beasts.
 
 ## **Calamity Curse Level** (Scaling System)
 
-As you progress through the game, Calamity powers will gradually increase spawning stronger enemies and requiring more Red Stars to prevent Punitive Death and Punitive Moon from stealing your Souls and Skills.
+As you progress through the game, Calamity powers will gradually increase spawning stronger enemies and requiring more **Red Stars** to prevent **Punitive Death** and **Punitive Moon** from stealing your Souls and Skills.
 
 There are 6 levels:
 
@@ -54,14 +57,68 @@ Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies
 Malice Enemies unlocked. - Three Red Star needed to save Souls and Skills
 
 ## **Weapons**
-This mod also changes some of the mechanics around weapons in the game. 3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. Along with that, Weapons no longer break on being thrown. Wooden Weapons don't burn, but stay on fire to keep the elemental damage. Stals and regular enemies will also be equipped with territorial weapons, for example if you are in the Gerudo Desert you gonna find Stals and regular enemies equipped with Gerudo weapons.
+This mod also changes some of the mechanics around weapons in the game. **3X weapons durability**. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. Along with that, **Weapons no longer break on being thrown**. Wooden Weapons don't burn, but stay on fire to keep the elemental damage. Stals and regular enemies will also be equipped with territorial weapons, for example if you are in the Gerudo Desert you gonna find Stals and regular enemies equipped with Gerudo weapons.
 
-Along with that, the mod adds 18 new standalone weapons with special powers.
+Along with that, the mod adds **23 New Standalone Weapons** with special powers.
 
-There are now 3 elemental bows, one each for Fire, Ice, and Electric. They shoot 9 elemental arrows, instead of 3, and can be found on Stal Lynels at night.
-The Whip Sword has been added to the game. This weapon is the "Sword of the Creator" from the Fire Emblem Series. The [Original Mod](https://gamebanana.com/mods/49697) was created by [Moonling](https://gamebanana.com/members/1698465). This weapon is extremely effective against Stal Enemies. This weapon has a chance of dropping from Stal enemies.
-The Lynel Axe is an effective weapon against Lynels, dealing 4x damage.
-There is now also [Magical Weapons](https://gamebanana.com/mods/289740) with elemental effects. You can find these weapons killing Stalnox. These weapons can be found in chests hidden around Hyrule, except for guarded respawning chests.
+There are now **3 Elemental Bows**, one each for Fire, Ice, and Electric. They shoot 9 elemental arrows, instead of 3, and can be found on Stal Lynels at night.
+
+The **Whip Sword** has been added to the game. This weapon is the "Sword of the Creator" from the Fire Emblem Series. The [Original Mod](https://gamebanana.com/mods/49697) was created by [Moonling](https://gamebanana.com/members/1698465). This weapon is extremely effective against Stal Enemies. This weapon has a chance of dropping from Stal enemies.
+
+The **Lynel Axe** is an effective weapon against Lynels, dealing 4x damage.
+
+New **Magical Weapons** with unique powers and are usually equipped by Stal Lynels.
+Here is a list of all Magical Weapons:
+
+*Gerudo Scimitar Shocking Thunder, cast a Thunder that will shocks all close enemies.
+*Moonlight Scimitar Shocking Thunder Field, cast a Thunder Ball that remains still and will shock and damage all enemies in the close area.
+
+
+
+*Golden Claymore Big Shocking Thunder Field
+Cast a Thunder Ball that remains still and will shock and damage all enemies in the close area (bigger range).
+
+*Gerudo Spear Shocking Thunder Ball
+Throw a Thunder Ball that  will shock and damage all enemies close to it.
+
+
+
+*Cobble Crusher Burning Fire Field
+Cast a Fire field that will burn all enemies and objects in the close area.
+
+
+
+*Stone Smasher Big Burning Fire Field
+Cast a Fire field that will burn all enemies and objects in the close area (bigger range).
+
+*Drillshaft Burning Fire Ball
+Throw a Fireball that will burn and damage hitted enemies
+
+
+
+*Zora Sword Freezing Ice Field
+Cast an Ice field that will freeze all enemies in the close area.
+
+
+
+*Silver Long Sword Big Freezing Ice Field
+Cast an Ice field that will freeze all enemies in the close area (bigger range).
+
+*Zora Spear Freezing Ice Ball
+Throw an Iceball that will freeze all enemies close to it.
+
+
+
+*Silverscale Spear Big Freezing Ice Ball
+Throw an Iceball that will freeze all enemies close to it (bigger range).
+
+*Feathered Edge Wind Power
+Everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
+
+
+
+*Feathered Spear Wind Power
+Everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf). These weapons can be found in chests hidden around Hyrule, except for guarded respawning chests.
 
 ## **Saving and Death System**
 This mod also adds in the option to disable manual saving and autosaves. What this means is you can ONLY save at Campfires, Inns, and Sleeping in beds. Autosave will be made in Dungeons and Divine Beasts. This also creates Checkpoints, which leads into the Death System.
