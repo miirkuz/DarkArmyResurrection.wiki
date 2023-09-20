@@ -1,4 +1,4 @@
-Here is a list of all the options you'll find sitting at any campfire.
+Here is a list of all the options you'll find sitting at any campfire. These Options are available only in the BASIC and DELUXE versions.
 
 # Set Checkpoint and Save
 Creates a quicksave and sets your spawn as the campfire if you play with Punitive Death.
@@ -30,9 +30,9 @@ Disable (DEFAULT)
 Selected Prohibitions will be disabled while Fighting, Diving, or Falling.
 > * Eating
 Disable Eating means you cannot Eat while you are Fighting, Swimming, Diving, or Falling. Disable (DEFAULT)
-> * Warping (DELUXE ONLY)
+> * Warping
 Disable Warping means you cannot Fast Travel while you are Fighting, Swimming, Diving, or Falling. Batteries will still spawn though. Disable (DEFAULT)
-> * Enter Shrines (DELUXE ONLY)
+> * Enter Shrines
 Disable Enter Shrines means you cannot enter shrines or activate panels while you are Fighting, Swimming, Diving, or Falling. Realistically, it's just to prevent you from running away from a battle outside of a shrine. Disable (DEFAULT)
 > * Change Equip
 Disable Change Equip means you cannot change armor while you are Fighting, Swimming, Diving, or Falling. This prevents you from changing bows and weapons while in the inventory screen, but you can still switch weapons using the D-Pad. Disable (DEFAULT)
@@ -43,7 +43,7 @@ This prohibition is different from the rest. Disable Hero's Souls means you cann
 
 * **Punitive Death**
 
-Punitive Death means that all monsters respawn on death. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees (optional). You respawn at the nearest checkpoint. This is the ultimate Souls mechanic. In the **DELUXE** version you can select what kind of indicator is shown, Death Counter or Health. You also have an option to don't lose rupees on death.
+Punitive Death means that all monsters respawn on death. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees (optional). You respawn at the nearest checkpoint. This is the ultimate Souls mechanic. You can select what kind of indicator is shown, Death Counter or Health. You also have an option to don't lose rupees on death.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6311ee6871fd6.jpg)
 
@@ -55,16 +55,16 @@ Enable (DEFAULT)
 * **Others**
 Contains the 3 following options
 
-* **Heart Recovery** (DELUXE ONLY)
+* **Heart Recovery**
 
 Disabling means you won't recover health after completing shrines or sleeping in beds.
 Disable (DEFAULT)
 
-* **Wallets** (DELUXE ONLY)
+* **Wallets**
 
 Activate Scaling Wallets System (Disabled by default to prevent losing Rupees, so you need to manually enable it).
 
-* **Quivers** (DELUXE ONLY)
+* **Quivers**
 
 Activate Scaling Quivers System (Disabled by default to prevent losing Arrows, so you need to manually enable it).
 
@@ -77,7 +77,7 @@ Chests contents can now be randomly generated. As you complete more Divine Beast
 There's a new Locked Chest mechanic. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. Chest Keys can be found inside barrels, boxes, and by killing some enemies. You can carry a maximum of 10 keys. Chests that contain required content, like keys, have not been changed. Along with that, the Second Wind Compatibility option adds in support for those chests added in the mod. Champion Weapon chests have also been protected, along with the chests in the Shrine of Resurrection. When playing with Relics, 'Random Locked Chests' and 'Random Chests' won't be selectable.
 > * Random Locked Chests (DEFAULT)
 > * Locked Chests
-> * Random Chests (DELUXE ONLY)
+> * Random Chests
 > * Default Chests
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6311ee686bcad.jpg)
@@ -93,7 +93,7 @@ Enable (DEFAULT)
 
 You can choose how many Spirit Orbs will be required to upgrade your Hearts and Stamina.
 > * 2 Spirit Orbs (DEFAULT)
-> * 3 Spirit Orbs (DELUXE ONLY)
+> * 3 Spirit Orbs 
 > * 4 Spirit Orbs
 
 * **Cheap Slots**
@@ -128,7 +128,7 @@ Here you can select the Rate of the spawning enemies.
 ### Choose Enemies
 Here you can choose which enemies will randomly spawn and a couple of presets.
 
-* **Preset** (DELUXE ONLY)
+* **Preset** 
 
 > * **DAR Default**
 > 
@@ -159,12 +159,12 @@ Here you can choose which enemies will randomly spawn
 > * **Mini Bosses**
 > > * **Lynels** Enable (DEFAULT)
 > >   
-> >   In the **DELUXE** Version when enabling Lynels you can choose between 2 spawning options: **Multi Lynels**, which will spawn multiple Lynels of different unlocked Levels (ON by default in the **FREE and BASIC** Versions), or **Single Lynel**, which will spawn just one Lynel per time of your current level. 
+> >   When enabling Lynels you can choose between 2 spawning options: **Multi Lynels**, which will spawn multiple Lynels of different unlocked Levels (ON by default in the **FREE and BASIC** Versions), or **Single Lynel**, which will spawn just one Lynel per time of your current level. 
 > > * **Stone Talus** Enable (DEFAULT)
 > > * **Hinox** Enable (DEFAULT)
 > * **Others**
 > > * **Wizzrobes** Enable (DEFAULT)
-> > * **Molduga** Disable (DEFAULT) (DELUXE ONLY)
+> > * **Molduga** Disable (DEFAULT)
 
 ### Show Active Enemies
 Here you can see a list of all your active options.
