@@ -14,8 +14,7 @@ Most of the changes are explained at length in the [Install Options](https://git
 Join [Dark Army Resurrection Discord Server](https://discord.gg/Xcrf7cSwP9) to get full support, updates, beta versions, troubleshooting and more.
 
 This mod require a specific procedure to be installed correctly, so make sure to take a look on [How To Install](https://github.com/miirkuz/DarkArmyResurrection/wiki/2---How-To-Install)
-
-![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CORE.png?raw=true)
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/PATREON-WALL.png))
 
 ## **Enemies**
 This mod adds a **random enemy spawning** mechanic, allowing for more random encounters with Guardians, Hinox, Talus, and Lynels. Along with that, Stal enemies have been completely reworked. There's now a **resurrection mechanic**, in which there's a random chance that they will come back as a Stal instead of staying dead. This can happen to Bokoblins, Moblins, Lizalfos, and Hinox. Along with that, **Stal Lynels** spawn at night, and drop **Magical Weapons**. A new rank has been introduced, **Malice Enemies**. Those enemies are the strongest, meaning that they have high hp, resistance to elemental attacks, they cannot be stunned and their attacks deals lots of damage so be prepared to face them or run away. Malice Enemies will randomly spawn during days of full moon and new moon. Ancient Arrows won't vanish enemies, just regular stals.
