@@ -66,19 +66,19 @@ Here is a list of all Magical Weapons:
 This mod also adds in the option to **Disable Manual Saving and Autosaves**. What this means is you can ONLY save at Campfires, Inns, and Sleeping in beds. Autosave will be made in Dungeons and Divine Beasts. This also creates Checkpoints, which leads into the Death System.
 
 ## **Punitive Death**
-When you die, you lose all Souls, one level of your Skills, Chest Keys, Shiekah Batteries, and all rupees (optional), also all Enemies will be revived and you respawn at the nearest checkpoint. 
-To prevent this you need to collect Red Stars dropped by Enemies. Depending on the Calamity Level, you may need 1 to 3 Red Stars to protect your Skills and Souls.
+When you die, you **lose all Souls, one level of your Skills, Chest Keys, Shiekah Batteries, and all rupees (optional), also all Enemies will be revived** and you respawn at the nearest checkpoint. 
+To prevent this you need to collect **Red Stars** dropped by Enemies. Depending on the **Calamity Level**, you may need 1 to 3 Red Stars to protect your Skills and Souls.
 This is the ultimate Souls mechanic. 
-In the DELUXE version you can select what kind of indicator is shown, Death Counter or Health. You also have an option to don't lose rupees on death.
+You can select what kind of indicator is shown, **Death Counter** or Health. You also have an option to don't lose rupees on death.
 
 ## **Punitive Moon**
-This works similarly to how Punitive Death works, but it's not as harsh. Every time a Blood Moon occurs, you'll lose all Souls, one level of your Skills, Chest Keys, Sheikah Batteries and Fairies. However, you do not lose your rupees. Enemies still respawn as normal. 
-To prevent this you need to collect Red Stars dropped by Enemies. Depending on the Calamity Level, you may need 1 to 3 Red Stars to protect your Skills and Souls.
+This works similarly to how Punitive Death works, but it's not as harsh. Every time a Blood Moon occurs, you'll **lose all Souls, one level of your Skills, Chest Keys, Sheikah Batteries and Fairies**. However, you do not lose your rupees. Enemies still respawn as normal. 
+To prevent this you need to collect **Red Stars** dropped by Enemies. Depending on the **Calamity Level**, you may need 1 to 3 Red Stars to protect your Skills and Souls.
 Of course those penalities won't apply during Panic Moons.
 
 ## **Prohibitions System**
-Prohibitions System is a new and unique System based on disable some actions under certain situation. For example you cannot eat while you are fighting, this means that you need to use more strategies before starting a fight. 
-There are several Prohibitions and they are all selectable from the Campfire Menu. You'll find all Prohibitions details  
+**Prohibitions System** is a new and unique System based on disable some actions under certain situation. For example **you cannot eat while you are fighting**, this means that you need to use more strategies before starting a fight. Everytime a prohibition is on, an indicator with DAR logo showing a Death COunter is shown, so until you see this indicator, you cannot do certain actions.
+There are several Prohibitions and they are all selectable from the Campfire Menu. You'll find all Prohibitions details [here](https://github.com/miirkuz/DarkArmyResurrection/wiki/5---Campfire-Options#souls-like-gameplay). 
 
 ## **Calamity Curse Level** (Scaling System)
 
@@ -105,11 +105,11 @@ Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies
 Malice Enemies unlocked. - Three Red Star needed to save Souls and Skills
 
 ## **Chests System**
-This mod adds 3 new systems to Chests, to make chest rewards more challenging and dynamic.
+This mod adds **3 new systems to Chests**, to make chest rewards more challenging and dynamic.
 
-Chests contents can now be randomly generated. As you complete more Divine Beasts, your rewards get better.
-There's a new Locked Chest mechanic. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. Chest Keys can be found inside barrels, boxes, and by killing some enemies. You can also buy Chest Keys from Beedle. You can carry a maximum of 10 keys. Chests that contain required content, like keys, have not been changed. Along with that, the Second Wind Compatibility option adds in support for those chests added in the mod. Champion Weapon chests have also been protected, along with the chests in the Shrine of Resurrection.
-By default as you progress through the game, the contents of the Randomized Chests get better, however you can choose to have the chance to get all items from the beginning (including Master Cycle, Bow of Light, Ancient Champions Weapons, Champions Weapons and so on) by choosing "Full Random Chests" in the Install Options.
+Chests contents can now be **randomly generated**. As you **complete** more **Divine Beasts**, your **rewards get better**.
+There's a new **Locked Chest mechanic**. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. **Chest Keys** can be found inside barrels, boxes, and by killing some enemies. You can also buy Chest Keys from Beedle. You can carry a maximum of **10 keys**. **Chests that contain required content, like keys, have not been changed**. Along with that, the **Second Wind Compatibility option adds in support for those chests added in the mod**. **Champion Weapon chests** have also been protected, along with the chests in the Shrine of Resurrection.
+By default **as you progress through the game, the contents of the Randomized Chests get better**, however you can choose to have the chance to get all items from the beginning (including Master Cycle, Bow of Light, Ancient Champions Weapons, Champions Weapons and so on) by choosing "Full Random Chests" in the Install Options.
 
 ### **Start of the Game**
 Weapons - Bone's Weapons, Spike bone's weapons, Traveler's weapons, Soldier's weapons, Regular Ancient Weapons, Territorial Weapons, Whip Sword, Lynel Axe.
