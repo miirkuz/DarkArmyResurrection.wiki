@@ -1,3 +1,5 @@
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-OPTIONS.png?raw=true)
+
 # CORE MODULE - Options
 ## Vanilla Drops
 Original Game drops.
@@ -7,8 +9,6 @@ Enemies drops are reduced to balance the game and to improve stability due to hi
 
 ## Hardcore Drops
 Chest Keys, Sheikah Batteries, Whip Swords and Lynel Axes drops will be increased.
-
-![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-OPTIONS.png?raw=true)
 
 # OPTIONS MODULE - Multiple Choice Options
 ## Harder Enemies
