@@ -7,7 +7,7 @@ I'm Miirkuz, a mod creator for Legend of Zelda: Breath of the Wild with 3 years 
 
 With **more than 2 years** of developing and **more than 40.000 downloads**, DAR has become pretty popular even because some of the most important streamers have been playing with DAR for months.
 
-This mod add tons of unique features to the original game like a **Skill System** based on collecting **Souls**, **Random Locked Chests System**, **Random Spawning Enemies*, lots of **Unique Weapons**, **Punitive Death**, **Punitive Blood Moon**, **Replayable Divine Beasts** and many many more.
+This mod add tons of unique features to the original game like a **Skill System** based on collecting **Souls**, **Random Locked Chests System**, **Random Spawning Enemies**, lots of **Unique Weapons**, **Punitive Death**, **Punitive Blood Moon**, **Replayable Divine Beasts** and many many more.
 
 The thing that makes this mod unique is the fact that you can **customize** it using **more than 100 options** and some of them are selectable in game through a **Campfire Menu**!
 
