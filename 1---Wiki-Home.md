@@ -76,6 +76,10 @@ This works similarly to how Punitive Death works, but it's not as harsh. Every t
 To prevent this you need to collect Red Stars dropped by Enemies. Depending on the Calamity Level, you may need 1 to 3 Red Stars to protect your Skills and Souls.
 Of course those penalities won't apply during Panic Moons.
 
+## **Prohibitions System**
+Prohibitions System is a new and unique System based on disable some actions under certain situation. For example you cannot eat while you are fighting, this means that you need to use more strategies before starting a fight. 
+There are several Prohibitions and they are all selectable from the Campfire Menu. You'll find all Prohibitions details  
+
 ## **Calamity Curse Level** (Scaling System)
 
 As you progress through the game, Calamity powers will gradually increase spawning stronger enemies and requiring more **Red Stars** to prevent **Punitive Death** and **Punitive Moon** from stealing your Souls and Skills.
