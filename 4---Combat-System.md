@@ -1,6 +1,10 @@
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CS.png)
 
-The DAR Combat System adds new attack animations and a couple of new combat mechanics. It's based on a levelling system included in Dark Army Resurrection, so the higher is your Skill level, the better will be your moveset. Sheikah Slate will now be upgraded through the Skill System, by collecting Sheikah Souls and Sheika Giant Souls, only the Sensor + can be upgraded in Hateno Ancient Lab. 
+The DAR Combat System adds new attack animations and a couple of new combat mechanics. It's based on a levelling system included in Dark Army Resurrection, so the higher is your Skill level, the better will be your moveset. 
+
+When you are out of Stamina, you're not gonna be able to attack properly, but you'll do a slow spin attack. 
+
+Sheikah Slate will now be upgraded through the Skill System, by collecting Sheikah Souls and Sheika Giant Souls, only the Sensor + can be upgraded in Hateno Ancient Lab. 
 
 ***
 
