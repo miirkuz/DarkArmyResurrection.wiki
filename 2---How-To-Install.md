@@ -1,4 +1,4 @@
-To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, [Python 3.8.10](https://www.python.org/downloads/release/python-3810/) and [BCML](https://gamebanana.com/tools/6624) version 3.10.4 (open a terminal and type: `pip install bcml==3.10.4`
+To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, [Python 3.8.10](https://www.python.org/downloads/release/python-3810/) and [BCML](https://gamebanana.com/tools/6624) version 3.10.4,to install the right version of BCML open a terminal and type: `pip install bcml==3.10.4`
 
 To improve general compatibility with other mods I've decided to split the mods in 5 parts: 
 
