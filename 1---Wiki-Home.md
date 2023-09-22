@@ -67,19 +67,27 @@ This mod also adds in the option to **Disable Manual Saving and Autosaves**. Wha
 
 ## **Punitive Death**
 When you die, you **lose all Souls, one level of your Skills, Chest Keys, Shiekah Batteries, and all rupees (optional), also all Enemies will be revived** and you respawn at the nearest checkpoint. 
+
 To prevent this you need to collect **Red Stars** dropped by Enemies. Depending on the **Calamity Level**, you may need 1 to 3 Red Stars to protect your Skills and Souls.
-This is the ultimate Souls mechanic. 
+ 
 You can select what kind of indicator is shown, **Death Counter** or Health. You also have an option to don't lose rupees on death.
+
+This is the ultimate Souls mechanic.
 
 ## **Punitive Moon**
 This works similarly to how Punitive Death works, but it's not as harsh. Every time a Blood Moon occurs, you'll **lose all Souls, one level of your Skills, Chest Keys, Sheikah Batteries and Fairies**. However, you do not lose your rupees. Enemies still respawn as normal. 
+
 To prevent this you need to collect **Red Stars** dropped by Enemies. Depending on the **Calamity Level**, you may need 1 to 3 Red Stars to protect your Skills and Souls.
+
 Of course those penalities won't apply during Panic Moons.
 
 ## **Prohibitions System**
 **Prohibitions System** is a new and unique System based on disable some actions under certain situation. 
 
-For example **you cannot enter in dungeons or activate panels when enemies are around**, or **you cannot eat or warp while you are fighting**, this means that you need to use more strategies before starting a fight. Everytime a prohibition is on, an indicator with DAR logo showing a **Death Counter** is shown, so until you see this indicator, you cannot do certain actions.
+For example **you cannot enter in dungeons or activate panels when enemies are around**, or **you cannot eat or warp while you are fighting**, this means that you need to use more strategies before starting a fight. 
+
+Everytime a prohibition is on, an indicator with DAR logo showing a **Death Counter** is shown, so until you see this indicator, you cannot do certain actions.
+
 There are several Prohibitions and they are all selectable from the Campfire Menu. You'll find all Prohibitions details [here](https://github.com/miirkuz/DarkArmyResurrection/wiki/5---Campfire-Options#souls-like-gameplay). 
 
 ## **Calamity Curse Level** (Scaling System)
@@ -110,7 +118,17 @@ Malice Enemies unlocked. - Three Red Star needed to save Souls and Skills
 This mod adds **3 new systems to Chests**, to make chest rewards more challenging and dynamic.
 
 Chests contents can now be **randomly generated**. As you **complete** more **Divine Beasts**, your **rewards get better**.
-There's a new **Locked Chest mechanic**. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. **Chest Keys** can be found inside barrels, boxes, and by killing some enemies. You can also buy Chest Keys from Beedle. You can carry a maximum of **10 keys**. **Chests that contain required content, like keys, have not been changed**. Along with that, the **Second Wind Compatibility option adds in support for those chests added in the mod**. **Champion Weapon chests** have also been protected, along with the chests in the Shrine of Resurrection.
+
+There's a new **Locked Chest mechanic**. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. 
+
+**Chest Keys** can be found inside barrels, boxes, and by killing some enemies. You can also buy Chest Keys from Beedle. 
+
+You can carry a maximum of **10 keys**. 
+
+**Chests that contain required content, like keys, have not been changed**. 
+
+Along with that, the **Second Wind Compatibility option adds in support for those chests added in the mod**. **Champion Weapon chests** have also been protected, along with the chests in the Shrine of Resurrection.
+
 By default **as you progress through the game, the contents of the Randomized Chests get better**, however you can choose to have the chance to get all items from the beginning (including Master Cycle, Bow of Light, Ancient Champions Weapons, Champions Weapons and so on) by choosing "Full Random Chests" in the Install Options.
 
 ### **Start of the Game**
@@ -164,7 +182,7 @@ Weapons - Wind Based Magical Weapons, Great Eagle Bow.
 Items - Bomb Arrows Bundle (x10), Diamond.
 
 ## **Skill Souls System**
-This system is to make the player grow stronger as they progress through the game. This system comes in 4 parts: Ancient Souls, Ancient Giant Souls, Temporary Skills and Permanent Skills. You need to collect 3 Souls of the same kind in order to get a Skill Level upgrade. 
+This system is to make the player grow stronger as they progress through the game. This system comes in 4 parts: **Ancient Souls**, **Ancient Giant Souls**, **Temporary Skills** and **Permanent Skills**. You need to **collect 3 Souls** of the same kind in order to **get a Skill Level upgrade**. 
 
 [Souls and Skills - Video Tutorial](https://www.youtube.com/watch?v=63WjQa7chd0)
 
@@ -174,25 +192,25 @@ To reach Level 2 (or Level 3 if you have completed the Divine Beast obtaining a 
 
 However, after completing Divine Beasts you gain Permanent Skill Upgrades, depending on the Divine Beast. Completing Divine Beasts will unlock a permanent Level 1 Skill for the respective weapon:
 
-* Defeating Master Kohga will unlock a permanent Level 1 Sheikah skill.
+* Defeating **Master Kohga** will unlock a permanent **Level 1 Sheikah Skill**.
 Getting 3 Ancient Souls will increase it to a Level 2 Sheikah Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Sheikah Skill.
 
-* Divine Beast Vah Ruta will unlock a permanent Level 1 Skill with Spears.
+* Divine Beast **Vah Ruta** will unlock a permanent **Level 1 Skill with Spears**.
 Getting 3 Ancient Souls will increase it to a Level 2 Spear Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Spear Skill.
 
-* Divine Beast Vah Naboris will unlock a permanent Level 1 skill with Small Swords.
+* Divine Beast **Vah Naboris** will unlock a permanent **Level 1 skill with Small Swords**.
 Getting 3 Ancient Souls will increase it to a Level 2 Small Swords Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Small Swords Skill.
 
-* Divine Beast Vah Rudania will unlock a permanent Level 1 skill with Large Swords.
+* Divine Beast **Vah Rudania** will unlock a permanent **Level 1 skill with Large Swords**.
 Getting 3 Ancient Souls will increase it to a Level 2 Large Swords Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Large Swords Skill.
 
-* Divine Beast Vah Medoh will unlock a permanent Level 1 skill with Shields and Bows.
+* Divine Beast **Vah Medoh** will unlock a permanent **Level 1 skill with Shields and Bows**.
 Getting 3 Ancient Souls will increase it to a Level 2 Bow Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Bow Skill.
 Getting 3 Ancient Souls will increase it to a Level 2 Shield Skill, while 3 Ancient Giant Souls will increase it to a Level 3 Shield Skill.
 
-You can also buy Souls from Kilton.
+You can also buy Souls from **Kilton**.
 
-Punitive Death and Punitive Blood Moon will destroy all your temporary souls collected and you'll lose 1 level for each skill, unless you have a Red Star, in this case your souls and your skills will be saved. Red Stars are magical artifact that will be destroyed in place of your Souls and Skills, protecting them. You can hold a maximum of 3 Red Stars, and they are dropped by Bokoblin, Lizalfos, Moblins, Yigas, Wizzrobes Lynels, Hinox, Talus and Moldugas.
+Punitive Death and Punitive Blood Moon will destroy all your temporary souls collected and you'll lose 1 level for each skill, unless you have a Red Star, in this case your souls and your skills will be saved. Red Stars are magical artifact that will be destroyed in place of your Souls and Skills, protecting them. You can hold a maximum of **3 Red Stars**, and they are dropped by Bokoblin, Lizalfos, Moblins, Yigas, Wizzrobes Lynels, Hinox, Talus and Moldugas.
 This will enhance the experience with the Soul System which will be based on farming souls, promoting fights.
 
 Check also [Combat System](https://github.com/miirkuz/DarkArmyResurrection/wiki/4---Combat-System) for a detailed list on available skills.
