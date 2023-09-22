@@ -1,12 +1,14 @@
-To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, [Python 3.8.10](https://www.python.org/downloads/release/python-3810/) and [BCML](https://gamebanana.com/tools/6624) version 3.10.4 (highly reccomended) or higher. To improve general compatibility with other mods I've decided to split the mods in 5 parts: 
+To use this mod, you need [Cemu](https://cemu.info/) version 1.26.2f or 1.27.1, [Python 3.8.10](https://www.python.org/downloads/release/python-3810/) and [BCML](https://gamebanana.com/tools/6624) version 3.10.4 (open a terminal and type: `pip install bcml==3.10.4`
 
-**OVERHAUL** - this contains the overhaul optional gameplay (optional)
+To improve general compatibility with other mods I've decided to split the mods in 5 parts: 
 
-**CORE** - this contain the core files for DAR. (essential)
+**00 - OVERHAUL** - this contains the overhaul optional gameplay (optional)
 
-**OPTIONS** - this contains all the install options for DAR. (essential)
+**01 - CORE** - this contain the core files for DAR. (essential)
 
-**COMBAT SYSTEM** - this contains all the customization options for DAR COMBAT SYSTEM. (essential)
+**02 - OPTIONS** - this contains all the install options for DAR. (essential)
+
+**03 - COMBAT SYSTEM** - this contains all the customization options for DAR COMBAT SYSTEM. (essential)
 
 **SW PATCH** - this is the SW compatibility patch for DAR. (optional)
 [Link](https://github.com/miirkuz/DarkArmyResurrection/wiki/6-Compatibility-Patches#second-wind-compatibility-patch-for-dar)
