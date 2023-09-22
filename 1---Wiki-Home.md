@@ -77,7 +77,9 @@ To prevent this you need to collect **Red Stars** dropped by Enemies. Depending 
 Of course those penalities won't apply during Panic Moons.
 
 ## **Prohibitions System**
-**Prohibitions System** is a new and unique System based on disable some actions under certain situation. For example **you cannot eat while you are fighting**, this means that you need to use more strategies before starting a fight. Everytime a prohibition is on, an indicator with DAR logo showing a Death COunter is shown, so until you see this indicator, you cannot do certain actions.
+**Prohibitions System** is a new and unique System based on disable some actions under certain situation. 
+
+For example **you cannot enter in dungeons or activate panels when enemies are around**, or **you cannot eat or warp while you are fighting**, this means that you need to use more strategies before starting a fight. Everytime a prohibition is on, an indicator with DAR logo showing a **Death Counter** is shown, so until you see this indicator, you cannot do certain actions.
 There are several Prohibitions and they are all selectable from the Campfire Menu. You'll find all Prohibitions details [here](https://github.com/miirkuz/DarkArmyResurrection/wiki/5---Campfire-Options#souls-like-gameplay). 
 
 ## **Calamity Curse Level** (Scaling System)
