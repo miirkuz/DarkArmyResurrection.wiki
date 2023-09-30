@@ -128,6 +128,52 @@ One charge for each abilities with fast recharge.
 ## Master Sword with 10 Hearts
 This let you get the Master Sword with 10 heart instead of 13. This is a personal choice, it's up to you if you want to use this or not.
 
+## Start with Max Weapons, Shields, Bows Slots
+Start the game with max weapons (20), shields (20), bows (14) slots.
+
+## Max Slots and Hestu upgrade Items (PATREON BETA)
+Start the game with max weapons (20), shields (20), bows (14) slots. Hestu will upgrade you Wallets, Quivers and Red Star Limit in change of Korok Seeds.
+
+Here are the details on how Hestu will upgrade your items:
+
+**Wallets**
+
+10 seeds -> Medium Wallet
+
+15 seeds -> Large Wallet
+
+20 seeds -> AncientWallet
+
+25 seeds -> Giant Wallet
+
+30 seeds -> Malice Wallet
+
+**Quivers**
+
+10 seeds -> Medium Quiver
+
+15 seeds -> Large Quiver
+
+20 seeds -> Ancient Quiver
+
+25 seeds -> Giant Quiver
+
+30 seeds -> Malice Quiver
+
+**Red Star Limit**
+
+10 seeds -> you can carry max 4 Red Stars
+
+15 seeds -> you can carry max 5 Red Stars
+
+20 seeds -> you can carry max 6 Red Stars
+
+25 seeds -> you can carry max 7 Red Stars
+
+30 seeds -> you can carry max 8 Red Stars
+
+35 seeds -> you can carry max 9 Red Stars
+
 ## Custom Player Stats
 Custom Attack, Defense, Skills, Speed and Stamina. You run and climb faster. However, jumping costs stamina, and stamina drains faster. This is based off the [Class Maker Mod](https://gamebanana.com/mods/49768), so you can customize it even further. Here is detailed list:
 
