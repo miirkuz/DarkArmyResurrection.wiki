@@ -38,7 +38,8 @@ Disable Enter Shrines means you cannot enter shrines or activate panels while yo
 Disable Change Equip means you cannot change armor while you are Fighting, Swimming, Diving, or Falling. This prevents you from changing bows and weapons while in the inventory screen, but you can still switch weapons using the D-Pad. Disable (DEFAULT)
 > * Hero's Souls (Champion Abilities)
 This prohibition is different from the rest. Disable Hero's Souls means you cannot use Champions Abilities while in Divine Beasts or Hyrule Castle. You can still use your abilities during the rest of the game. Disable (DEFAULT)
-
+> * Open Chests Prohibition (PATREON BETA)
+You're not gonna be able to open Chests when you are in battle or enemies are around.
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6311ee686423c.jpg)
 
 * **Punitive Death**
