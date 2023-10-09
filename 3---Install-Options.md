@@ -128,10 +128,7 @@ One charge for each abilities with fast recharge.
 ## Master Sword with 10 Hearts
 This let you get the Master Sword with 10 heart instead of 13. This is a personal choice, it's up to you if you want to use this or not.
 
-## Start with Max Weapons, Shields, Bows Slots
-Start the game with max weapons (20), shields (20), bows (14) slots.
-
-## Max Slots and Hestu upgrade Items (PATREON BETA)
+## Max Slots and Hestu upgrade Items
 Start the game with max weapons (20), shields (20), bows (14) slots. Hestu will upgrade you Wallets, Quivers and Red Star Limit in change of Korok Seeds.
 
 Here are the details on how Hestu will upgrade your items:
