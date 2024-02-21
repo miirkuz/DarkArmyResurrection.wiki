@@ -217,6 +217,18 @@ This will enhance the experience with the Soul System which will be based on far
 
 Check also [Combat System](https://github.com/miirkuz/DarkArmyResurrection/wiki/4---Combat-System) for a detailed list on available skills.
 
+## **Red Star Limit**
+
+There's gonna be 5 Red Star Limit levels, upgradeables giving Korok Seeds to Hestu (DAR default) or completing Divine Beasts quests (disabling "Max Slots and Hestu upgrade Items" option during installation). You'll start with the First Level which can hold up to 3 Red Stars.
+
+* Begin - Level 1 (max 3 Red Stars) / 0 Divine Beast Defeated - Level 2 (max 4 Red Stars)
+* 10 Korok Seeds - Level 2 (max 4 Red Stars) / 1 Divine Beast Defeated - Level 3 (max 5 Red Stars)
+* 15 Korok Seeds - Level 3 (max 5 Red Stars) / 2 Divine Beast Defeated - Level 4 (max 6 Red Stars)
+* 20 Korok Seeds - Level 4 (max 6 Red Stars) / 3 Divine Beast Defeated - Level 5 (max 7 Red Stars)
+* 25 Korok Seeds - Level 5 (max 7 Red Stars) / 4 Divine Beast Defeated - Level 6 (max 8 Red Stars)
+* 30 Korok Seeds - Level 6 (max 8 Red Stars) / 4 Divine Beast Defeated - Level 7 (max 9 Red Stars)
+* 35 Korok Seeds - Level 7 (max 9 Red Stars)
+
 ## **Scaling Wallet System**
 
 There's gonna be 5 Wallets upgradeable giving Korok Seeds to Hestu (DAR default) or completing Divine Beasts quests (disabling "Max Slots and Hestu upgrade Items" option during installation). You'll start with the Small Wallet that can hold up to 1000 Rupees.
