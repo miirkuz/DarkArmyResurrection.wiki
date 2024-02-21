@@ -20,7 +20,7 @@ This mod require a specific procedure to be installed correctly, so make sure to
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-CORE.png)
 
 ## **Enemies**
-This mod adds a **random enemy spawning** mechanic, allowing for more random encounters with Guardians, Hinox, Talus, and Lynels. Along with that, Stal enemies have been completely reworked. There's now a **resurrection mechanic**, in which there's a random chance that they will come back as a Stal instead of staying dead. This can happen to Bokoblins, Moblins, Lizalfos, and Hinox. Along with that, **Stal Lynels** spawn at night, and drop **Magical Weapons**. A new rank has been introduced, **Malice Enemies**. Those enemies are the strongest, meaning that they have high hp, resistance to elemental attacks, they cannot be stunned and their attacks deals lots of damage so be prepared to face them or run away. Malice Enemies will randomly spawn during days of full moon and new moon. Ancient Arrows won't vanish enemies, just regular stals.
+This mod adds a **random enemy spawning** mechanic, allowing for more random encounters with Guardians, Hinox, Talus, and Lynels. Stal enemies have been completely reworked. There's now a **resurrection mechanic**, in which there's a random chance that they will come back as a Stal instead of staying dead. This can happen to Bokoblins, Moblins, Lizalfos, and Hinox. **Stal Lynels** have been added and they will spawn at night, and drop **Magical Weapons**. A new rank has been introduced, **Malice Enemies**. Those enemies are the strongest, meaning that they have high hp, resistance to elemental attacks, they cannot be stunned and their attacks deals lots of damage so be prepared to face them or run away. Malice Enemies will randomly spawn during days of full moon and new moon. Ancient Arrows won't vanish enemies, just regular stals.
 
 There's now a tier system of Stal enemies, indicated by their horn color and eyes.
 * Yellow horn and eyes, Junior enemies (weakest).
@@ -115,9 +115,11 @@ Random Gold and High Rank Stals; Junior, Middle, Senior, Cursed and Gold Enemies
 Malice Enemies unlocked. - Three Red Star needed to save Souls and Skills
 
 ## **Chests System**
-This mod adds **3 new systems to Chests**, to make chest rewards more challenging and dynamic.
+This mod adds **4 new systems to Chests**, to make chest rewards more challenging and dynamic.
 
 Chests contents can now be **randomly generated**. As you **complete** more **Divine Beasts**, your **rewards get better**.
+
+**Gamble Chests** is a new optional chests system where basically chests have the chance to give you from 1 to 3 random items but there is a 12,5% probability that the chest gonna be empty! There are not gonna be any empty chests inside Shrines and Divine Beasts.
 
 There's a new **Locked Chest mechanic**. Chests now require a key to unlock them. Without a key, a chest cannot be unlocked. 
 
@@ -127,7 +129,7 @@ You can carry a maximum of **10 keys**.
 
 **Chests that contain required content, like keys, have not been changed**. 
 
-Along with that, the **Second Wind Compatibility option adds in support for those chests added in the mod**. **Champion Weapon chests** have also been protected, along with the chests in the Shrine of Resurrection.
+**Second Wind Compatibility Patch adds in support for those chests added in the mod**. **Champion Weapon chests** have also been protected, along with the chests in the Shrine of Resurrection.
 
 By default **as you progress through the game, the contents of the Randomized Chests get better**, however you can choose to have the chance to get all items from the beginning (including Master Cycle, Bow of Light, Ancient Champions Weapons, Champions Weapons and so on) by choosing "Full Random Chests" in the Install Options.
 
@@ -216,32 +218,26 @@ This will enhance the experience with the Soul System which will be based on far
 Check also [Combat System](https://github.com/miirkuz/DarkArmyResurrection/wiki/4---Combat-System) for a detailed list on available skills.
 
 ## **Scaling Wallet System**
-You need to enable this option through campfire options under 'Soulslike Gameplay' - 'Others'
 
-There's gonna be 5 Wallets unlockable by completing Divine Beasts quests. You'll start with the Small Wallet that can hold up to 1000 Rupees.
+There's gonna be 5 Wallets upgradeable giving Korok Seeds to Hestu (DAR default) or completing Divine Beasts quests (disabling "Max Slots and Hestu upgrade Items" option during installation). You'll start with the Small Wallet that can hold up to 1000 Rupees.
 
-* 0 Divine Beast Defeated - Small Wallet (max 1000)
-* 1 Divine Beast Defeated - Medium Wallet (max 5000)
-* 2 Divine Beasts Defeated - Large Wallet (max 10000)
-* 3 Divine Beasts Defeated- Ancient Wallet (max 50000)
-* 4 Divine Beasts Defeated - Giant Wallet (max 100000)
-* 4 Divine Beasts Defeated + Ganon Defeated - Malice Wallet (max 500000)
-
-**NOTE**: activating this option will give you a Wallet with a level based on how many divine beasts you've defeated so be aware that your extra rupees will be lost.
+* Begin / 0 Divine Beast Defeated - Small Wallet (max 1000)
+* 10 Korok Seeds / 1 Divine Beast Defeated - Medium Wallet (max 5000)
+* 15 Korok Seeds / 2 Divine Beasts Defeated - Large Wallet (max 10000)
+* 20 Korok Seeds / 3 Divine Beasts Defeated- Ancient Wallet (max 50000)
+* 25 Korok Seeds / 4 Divine Beasts Defeated - Giant Wallet (max 100000)
+* 30 Korok Seeds / 4 Divine Beasts Defeated + Ganon Defeated - Malice Wallet (max 500000)
 
 ## **Scaling Quiever System**
-You need to enable this option through campfire options under 'Soulslike Gameplay' - 'Others'
 
-There's gonna be 5 Quievers unlockable by completing Divine Beasts quests. You'll start with the Small Quiever that can hold up to 100 Normal Arrows and 50 Special Arrows (Ancient, Bomb, Electric, Fire, Ice).
+There's gonna be 5 Quievers upgradeable giving Korok Seeds to Hestu (DAR default) or completing Divine Beasts quests (disabling "Max Slots and Hestu upgrade Items" option during installation). You'll start with the Small Quiever that can hold up to 100 Normal Arrows and 50 Special Arrows (Ancient, Bomb, Electric, Fire, Ice).
 
-* 0 Divine Beast Defeated - Small Quiever (max 100 norm - 50 sp)
-* 1 Divine Beast Defeated - Medium Quiever (max 200 norm - 100 sp)
-* 2 Divine Beasts Defeated - Large Quiever (max 300 norm - 150 sp)
-* 3 Divine Beasts Defeated - Ancient Quiever (max 400 norm - 200 sp)
-* 4 Divine Beasts Defeated - Giant Quiever (max 500 norm - 250 sp)
-* 4 Divine Beasts Defeated + Ganon Defeated - Malice Quiever (max 700 norm - 500 sp)
-
-**NOTE**: activating this option will give you a Quiever with a level based on how many divine beasts you've defeated so be aware that your extra arrows will be lost.
+* Begin / 0 Divine Beast Defeated - Small Quiever (max 100 norm - 50 sp)
+* 10 Korok Seeds / 1 Divine Beast Defeated - Medium Quiever (max 200 norm - 100 sp)
+* 15 Korok Seeds / 2 Divine Beasts Defeated - Large Quiever (max 300 norm - 150 sp)
+* 20 Korok Seeds / 3 Divine Beasts Defeated - Ancient Quiever (max 400 norm - 200 sp)
+* 25 Korok Seeds / 4 Divine Beasts Defeated - Giant Quiever (max 500 norm - 250 sp)
+* 30 Korok Seeds / 4 Divine Beasts Defeated + Ganon Defeated - Malice Quiever (max 700 norm - 500 sp)
 
 ## Dark Army Overhaul
 You can choose to play with the regular gameplay or try the Dark Army Overhaul. DAR Overhaul is basically a light version of [Hyrule Rebalanced](https://gamebanana.com/mods/49532) with the same values for the economy, weapons damage, enemies life and power.
