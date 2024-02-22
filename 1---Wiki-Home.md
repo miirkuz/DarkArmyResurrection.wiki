@@ -348,6 +348,10 @@ Special Weapons:
 * own any Magical Thunder weapons -> Magical Thunder weapon with unlimited charge
 * own an Thunder Bow -> Thunder Bow with unlimited Electric Arrows
 
+## **Hestu and Korok Seeds**
+
+You gonna start the game with Max Weapons (20), Shields (20) and Bows (14) Slots so now Hestu will upgrade your Red Star Limit, your Wallet and your Quiver in change of Korok seeds.
+
 ## **Red Star Limit**
 
 There's gonna be 5 Red Star Limit levels, upgradeables giving Korok Seeds to Hestu (DAR default) or completing Divine Beasts quests (disabling "Max Slots and Hestu upgrade Items" option during installation). You'll start with the First Level which can hold up to 3 Red Stars.
