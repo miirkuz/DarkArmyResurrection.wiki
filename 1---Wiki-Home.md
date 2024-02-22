@@ -248,9 +248,11 @@ You can interrupt Hero's fury whenever you want, but when the time is over, you'
      
     Thunder Fury -> right after seeing Gerodo's Town memory
 
-Each Fury will have a basic set of weapons plus some special weapons that can be unlocked by collecting certain kind of weapon when you are in your regular Link form and by completing Divine Beasts.
+Each Fury will have a set bonus and basic set of weapons plus some special weapons that can be unlocked by collecting certain kind of weapon when you are in your regular Link form and by completing Divine Beasts.
 
 **Champion Fury Weapons**
+
+Set Bonus: Attack Up Lvl 3
 
 Basic Weapons: 
 
@@ -268,6 +270,8 @@ Special Weapons:
 
 **Ancient Fury Weapons**
 
+Set Bonus: Attack Up Lvl 3, Guardian Resist Up lvl 3, Ancient Proficiency
+
 Basic Weapons:
 
 * Guardian Spear ++   
@@ -281,6 +285,8 @@ Special Weapons
 
 **Ice Fury Weapons**
 
+Set Bonus: Attack Up Lvl 3, Cold Resistance lvl 2, Unfreezable
+
 Basic Weapons:
 
 * Lightscale Trident
@@ -292,6 +298,8 @@ Special Weapons:
 * own an Ice Bow -> Ice Bow with unlimited Ice Arrows
 
 **Wind Fury Weapons**
+
+Set Bonus: Attack Up Lvl 3
 
 Basic Weapons:
 
@@ -313,6 +321,8 @@ Special Weapons:
 
 **Fire Fury Weapons**
 
+Set Bonus: Attack Up Lvl 3, Heat Resistance lvl 2, Fireproof
+
 Basic Weapons:
 
 * Boulder Breaker
@@ -324,6 +334,8 @@ Special Weapons:
 * own a Fire Bow -> Fire Bow with unlimited Fire Arrows
 
 **Thunder Fury Weapons**
+
+Set Bonus: Attack Up Lvl 3, Shock Resistance Lvl 3, Unshockable
 
 Basic Weapons:
 
