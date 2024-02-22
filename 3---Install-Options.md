@@ -35,6 +35,9 @@ Barrels will contain random food, Iron Boxes contain random Roasted Food, Wood B
 ## Harder Divine Beasts
 More enemies inside Divine Beasts. **DO NOT SELECT when using ROTP.**
 
+## Max Slots and Hestu upgrade Items **DAR Default - DO NOT SELECT when using ROTP.** 
+Start the game with max weapons (20), shields (20), bows (14) slots. Hestu will upgrade you Wallets, Quivers and Red Star Limit in change of Korok Seeds.
+
 ## Custom Items Effects (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
 Rebalance special food Effects (Attack Up, Defence Up, etc...), speed up effect will be removed.
 
@@ -127,9 +130,6 @@ One charge for each abilities with fast recharge.
 
 ## Master Sword with 10 Hearts
 This let you get the Master Sword with 10 heart instead of 13. This is a personal choice, it's up to you if you want to use this or not.
-
-## Max Slots and Hestu upgrade Items
-Start the game with max weapons (20), shields (20), bows (14) slots. Hestu will upgrade you Wallets, Quivers and Red Star Limit in change of Korok Seeds.
 
 Here are the details on how Hestu will upgrade your items:
 
