@@ -212,10 +212,42 @@ Getting 3 Ancient Souls will increase it to a Level 2 Shield Skill, while 3 Anci
 
 You can also buy Souls from **Kilton**.
 
-Punitive Death and Punitive Blood Moon will destroy all your temporary souls collected and you'll lose 1 level for each skill, unless you have a Red Star, in this case your souls and your skills will be saved. Red Stars are magical artifact that will be destroyed in place of your Souls and Skills, protecting them. You can hold a maximum of **3 Red Stars**, and they are dropped by Bokoblin, Lizalfos, Moblins, Yigas, Wizzrobes Lynels, Hinox, Talus and Moldugas.
+Punitive Death and Punitive Blood Moon will destroy all your temporary souls collected and you'll lose 1 level for each skill, unless you have a Red Star, in this case your souls and your skills will be saved. Red Stars are magical artifact that will be destroyed in place of your Souls and Skills, protecting them. At the begining you can hold a maximum of **3 Red Stars**, then you can upgrade this limit from Hestu. Red Stars are dropped by Bokoblin, Lizalfos, Moblins, Yigas, Wizzrobes Lynels, Hinox, Talus and Moldugas. You can also buy Red Stars from Beedle.
 This will enhance the experience with the Soul System which will be based on farming souls, promoting fights.
 
 Check also [Combat System](https://github.com/miirkuz/DarkArmyResurrection/wiki/4---Combat-System) for a detailed list on available skills.
+
+## **Hero's Fury**
+
+After you'll unlock the First Tower, you gonna be able to use Hero's Fury. Everytime you get a Red Star, you'll get a temporary Skill which let you use Hero's Fury for a limited time. Hero's Fury let you have all your Skills at Level 3 and use special powerful equipment and weapons for a limited but upgradeable time, from 30 to 120 seconds. You can use Hero's Fury for 30 seconds from the beginnig as soon as you collect one Red Star, then this timer will auto upgrade as soon as you progress the game, according to the Calamity Level.
+
+     
+    Calamity Level 1 -> 30 sec
+     
+    Calamity Level 2 -> 45 sec
+     
+    Calamity Level 3 -> 60 sec
+     
+    Calamity Level 4 -> 75 sec
+     
+    Calamity Level 5 -> 90 sec
+     
+    Calamity Level 6 -> 120 sec
+
+You can interrupt Hero's fury whenever you want, but when the time is over, you'll lose 1 to 3 Red Stars, depending on your current Calamity Level. When you run out of time, you gonna lose 1 to 3 Red Stars and became regular Link.If you run out of hearts while using Hero's Fury, you gonna lose 1 to 3 Red Stars, your health gonna be restored by 5 hearts and you gonna change your form to regular Link, without technically die. Hero's Fury cannot be used inside Shrines and during Trails of the Sword. Hero's Fury timer will be 3 times faster when you are inside Divine Beasts, inside Hyrule Castle and during Boss Fights, so use it carefully. There are a total of 6 different Furies to unlock and each Fury have some special powerful equipment, here is how to unlock each Fury:
+     
+    Champion Fury -> unlock the first tower on the Great Plateau
+     
+    Ancient Fury -> complete Hateno's Ancient Lab blue fire quest
+     
+    Ice Fury -> right after seeing Zora's Domain memory
+     
+    Wind Fury -> right after seeing Rito's Village memory
+     
+    Fire Fury -> right after seeing Goron's Village memory
+     
+    Thunder Fury -> right after seeing Gerodo's Town memory
+
 
 ## **Red Star Limit**
 
