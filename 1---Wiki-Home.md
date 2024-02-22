@@ -219,6 +219,8 @@ Check also [Combat System](https://github.com/miirkuz/DarkArmyResurrection/wiki/
 
 ## **Hero's Fury**
 
+[Showcase Video](https://www.youtube.com/watch?v=1OgxTnB85Ng&t=1s)
+
 After you'll unlock the First Tower, you gonna be able to use Hero's Fury. Everytime you get a Red Star, you'll get a temporary Skill which let you use Hero's Fury for a limited time. Hero's Fury let you have all your Skills at Level 3 and use special powerful equipment and weapons for a limited but upgradeable time, from 30 to 120 seconds. You can use Hero's Fury for 30 seconds from the beginnig as soon as you collect one Red Star, then this timer will auto upgrade as soon as you progress the game, according to the Calamity Level.
 
      
@@ -234,7 +236,7 @@ After you'll unlock the First Tower, you gonna be able to use Hero's Fury. Every
      
     Calamity Level 6 -> 120 sec
 
-You can interrupt Hero's fury whenever you want, but when the time is over, you'll lose 1 to 3 Red Stars, depending on your current Calamity Level. When you run out of time, you gonna lose 1 to 3 Red Stars and became regular Link.If you run out of hearts while using Hero's Fury, you gonna lose 1 to 3 Red Stars, your health gonna be restored by 5 hearts and you gonna change your form to regular Link, without technically die. Hero's Fury cannot be used inside Shrines and during Trails of the Sword. Hero's Fury timer will be 3 times faster when you are inside Divine Beasts, inside Hyrule Castle and during Boss Fights, so use it carefully. There are a total of 6 different Furies to unlock and each Fury have some special powerful equipment, here is how to unlock each Fury:
+You can interrupt Hero's fury whenever you want, but when the time is over, you'll lose 1 to 3 Red Stars, depending on your current Calamity Level. When you run out of time, you gonna lose 1 to 3 Red Stars and became regular Link.If you run out of hearts while using Hero's Fury, you gonna lose 1 to 3 Red Stars, your health gonna be restored by 5 hearts and you gonna change your form to regular Link, without technically die. Hero's Fury cannot be used inside Shrines and during Trails of the Sword. Hero's Fury timer will be 3 times faster when you are inside Divine Beasts, inside Hyrule Castle and during Boss Fights, so use it carefully. **ALL ITEMS THAT YOU PICK UP USING A FURY, WILL BE LOST!** There are a total of 6 different Furies to unlock and each Fury have some special powerful equipment, here is how to unlock each Fury:
      
     Champion Fury -> unlock the first tower on the Great Plateau
      
