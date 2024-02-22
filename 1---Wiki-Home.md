@@ -248,6 +248,93 @@ You can interrupt Hero's fury whenever you want, but when the time is over, you'
      
     Thunder Fury -> right after seeing Gerodo's Town memory
 
+Each Fury will have a basic set of weapons plus some special weapons that can be unlocked by collecting certain kind of weapon when you are in your regular Link form and by completing Divine Beasts.
+
+**Champion Fury Weapons**
+
+Basic Weapons: 
+
+* Champion Sword
+* Champion Shield      
+* Champion Bow     
+* Normal Arrows
+
+Special Weapons:
+
+* own a Double Lynel Axe -> Champion Lynel Axe
+* get the Master Sword -> Champion Master Sword
+* own a Hylian Shield -> Champion Hylian Shield   
+* own a Bow of Light -> Champion Bow of Light
+
+**Ancient Fury Weapons**
+
+Basic Weapons:
+
+* Guardian Spear ++   
+* Guardian Axe ++   
+* Guardian Shield ++
+
+Special Weapons
+
+* own an Ancient Bow -> Ancient Bow with unlimited Ancient Arrows   
+* complete 2 Divine Beasts -> Ancient Short Sword, Ancient Bladesaw, Ancient Spear, Ancient Shield
+
+**Ice Fury Weapons**
+
+Basic Weapons:
+
+* Lightscale Trident
+
+Special Weapons:
+
+* complete Water Divine Beast -> Ancient Lightscale Trident
+* own any Magical Ice weapons -> Magical Ice weapon with unlimited charge
+* own an Ice Bow -> Ice Bow with unlimited Ice Arrows
+
+**Wind Fury Weapons**
+
+Basic Weapons:
+
+* Wind Sword
+* Wind Spear
+* Wind Shield
+* Wind Bow
+* Normal Arrows
+* Bomb Arrows
+
+Special Weapons:
+
+* complete Wind Divine Beast -> Ancient Great Eagle Bow
+* own Bow of Light -> Wind Bow of Light
+* unlock Ancient Fury -> 5 Ancient Arrows
+* unlock Ice Fury -> 20 Ice Arrows
+* unlock Fire Fury -> 20 Fire Arrows
+* unlock Thunder Fury -> 20 Electric Arrows
+
+**Fire Fury Weapons**
+
+Basic Weapons:
+
+* Boulder Breaker
+
+Special Weapons:
+
+* complete Fire Divine Beast -> Ancient Boulder Breaker
+* own any Magical Fire weapons -> Magical Fire weapon with unlimited charge
+* own a Fire Bow -> Fire Bow with unlimited Fire Arrows
+
+**Thunder Fury Weapons**
+
+Basic Weapons:
+
+* Scimitar of the Seven
+* Daybreaker
+
+Special Weapons:
+
+* complete Thunder Divine Beast -> Ancient Scimitar of the Seven, Ancient Daybreaker
+* own any Magical Thunder weapons -> Magical Thunder weapon with unlimited charge
+* own an Thunder Bow -> Thunder Bow with unlimited Electric Arrows
 
 ## **Red Star Limit**
 
