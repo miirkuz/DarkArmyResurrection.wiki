@@ -221,7 +221,7 @@ Check also [Combat System](https://github.com/miirkuz/DarkArmyResurrection/wiki/
 
 [Showcase Video](https://www.youtube.com/watch?v=1OgxTnB85Ng&t=1s)
 
-After you'll unlock the First Tower, you gonna be able to use Hero's Fury. Everytime you get a Red Star, you'll get a temporary Skill which let you use Hero's Fury for a limited time. Hero's Fury let you have all your Skills at Level 3 and use special powerful equipment and weapons for a limited but upgradeable time, from 30 to 120 seconds. You can use Hero's Fury for 30 seconds from the beginnig as soon as you collect one Red Star, then this timer will auto upgrade as soon as you progress the game, according to the Calamity Level.
+After you'll unlock the First Tower, you gonna be able to use Hero's Fury. Everytime you get a Red Star, you'll get a temporary Skill which let you use Hero's Fury for a limited time. Hero's Fury let you have some of your Skills at Level 3 and use special powerful equipment and weapons for a limited but upgradeable time, from 30 to 120 seconds. You can use Hero's Fury for 30 seconds from the beginnig as soon as you collect one Red Star, then this timer will auto upgrade as soon as you progress the game, according to the Calamity Level.
 
      
     Calamity Level 1 -> 30 sec
@@ -249,6 +249,20 @@ You can interrupt Hero's fury whenever you want, but when the time is over, you'
     Fire Fury -> right after seeing Goron's Village memory
      
     Thunder Fury -> right after seeing Gerodo's Town memory
+
+Each Fury will have specific skill levels, here is the detailed list:
+    
+    Champion Fury -> All Skills Level 2, Shield Skill Level 3, Archery Stamina
+     
+    Ancient Fury -> All Skills Level 2,Shield Skill Level 3, Archery Stamina, Sheikah Skills Level 3 (Stasis +)
+     
+    Ice Fury -> All Skills Level 2, Shield Skill Level 3, Archery Stamina, Spear Skill Level 3
+     
+    Fire Fury -> All Skills Level 2, Shield Skill Level 3, Archery Stamina, Large Sword Skill Level 3, Fire Bombs
+     
+    Electric Fury -> All Skills Level 2, Shield Skill Level 3, Archery Stamina, Sword Skill Level 3
+     
+    Wind Fury -> All Skills Level 2, Shield Skill Level 3, Archery Stamina, Bow Skill Level 3
 
 Each Fury will have a set bonus and basic set of weapons plus some special weapons that can be unlocked by collecting certain kind of weapon when you are in your regular Link form and by completing Divine Beasts.
 
