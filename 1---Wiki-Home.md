@@ -32,6 +32,12 @@ There's now a tier system of Stal enemies, indicated by their horn color and eye
 
 As you **complete Divine Beasts**, like in the base game, the **Enemies Level Up** and get stronger. The same things happen to the Stals. Along with that, their likelihood of Resurrecting increases with their level.
 
+**Custom Enemies** have been added to improve gameplay variety and challenge level. Here is a list of all custom enemies:
+* Stal Lynels - they will randomly spawn during nights and they gonna be equipped with Magical Weapons
+* Elemental Keese Swarms - they will randomly spawn during nights, depending on your location
+* Elemental Yigas - they will randomly spawn from the begin of the game, first one at a time, then as the Calamity Level increases, you can find group of 2 or 3 Yigas and Elemental Yigas which will be equipped with unique Elemental Weapons
+* Wizzrobes reworked - Wizzrobes will cast Elemental Stal Heads and Elemental Keese Swarms 
+
 The **Bosses and Divine Beasts are also much stronger**. Bosses HP has been doubled, they have more resistance, and take less damage from their weak points. Along with that, there's now more enemies inside Divine Beasts.
 
 ## **Weapons**
