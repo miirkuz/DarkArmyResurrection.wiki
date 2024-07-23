@@ -16,7 +16,10 @@ Main options like Souls Like Gameplay, Manual Save, Prohibitions, and so on.
 This is one of the pillars of the modpack. The idea is to introduce mechanics to make the game feel more like a souls-bourne, and be more challenging than regular Breath of the Wild.
 * **Skill System**
 
-Once you reach Sheikah Skill Level 1, you can select which kind of Bombs you want to equiq depending on your needs, you can choose Regular Bombs or Upgraded Fire Bombs. (Note with that with Fire Bombs you can't use bombs in Volcano Area and you cannot perform WindBombs).
+Once you reach Sheikah Skill Level 1, you can select which kind of Bombs you want to equiq depending on your needs, you can choose Regular Bombs or Upgraded Fire Bombs. (When you are in the Volcano area, Fire Bombs will be auto disabled).
+
+Hero's Fury Options - by default Hero's Fury will use a Timer that will gradually upgrade following Calamity Level, but you can also choose to make Hero's Fury use 1 Rupee each second.
+
 The Skill System makes Enemies have a chance to drop Souls. These Souls increase your your abilities and strength of your weapons. For more information about the Skill Souls System, [click here](https://github.com/miirkuz/DarkArmyResurrection/wiki#skill-souls-system). There is a warning about disabling it.
 Enable (DEFAULT)
 
@@ -44,13 +47,13 @@ You're not gonna be able to open Chests when you are in battle or enemies are ar
 
 * **Punitive Death**
 
-Punitive Death means that all monsters respawn on death. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees (optional). You respawn at the nearest checkpoint. This is the ultimate Souls mechanic. You can select what kind of indicator is shown, Death Counter or Health. You also have an option to don't lose rupees on death.
+Punitive Death means that all monsters respawn on death. You lose all Souls, Chest Keys, Shiekah Batteries, and all rupees (optional). Having Red Stars will prevent you from losing Souls, Punitive Death wil take 1 to 3 Red Stars (depending on the Calamity Level) instead of your Souls. You respawn at the nearest checkpoint. This is the ultimate Souls mechanic. You can select what kind of indicator is shown, Death Counter or Health. You also have an option to don't lose rupees on death.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6311ee6871fd6.jpg)
 
 * **Punitive Blood Moon**
 
-This works similarly to how Punitive Death works, but it's not as harsh. Every time a Blood Moon occurs, you'll lose all Souls, Chest Keys, and Sheikah Batteries. However, you do not lose your rupees. Enemies still respawn as normal. Of course those penalities won't apply during Panic Moons.
+This works similarly to how Punitive Death works, but it's not as harsh. Every time a Blood Moon occurs, you'll lose all Souls, Chest Keys, and Sheikah Batteries. However, you do not lose your rupees. Having Red Stars will prevent you from losing Souls, Punitive Moon wil take 1 to 3 Red Stars (depending on the Calamity Level) instead of your Souls. Enemies still respawn as normal. Of course those penalities won't apply during Panic Moons.
 Enable (DEFAULT)
 
 * **Others**
@@ -93,13 +96,15 @@ Enable (DEFAULT)
 * **Spirit Orbs**
 
 You can choose how many Spirit Orbs will be required to upgrade your Hearts and Stamina.
-> * 2 Spirit Orbs (DEFAULT)
-> * 3 Spirit Orbs 
+> * 2 Spirit Orbs 
+> * 3 Spirit Orbs (DEFAULT)
 > * 4 Spirit Orbs
 
-* **Cheap Slots**
+* **Hestu Upgrades**
 
-You won't need to collect all the 900 Korok seeds to max your weapons slots, just 148! Now your first slot will cost 1 seed, the second 2 seeds, the third 3 seeds, then all other slots will costs just 5 seeds. (planned to be added to the Bonfire options). Enable (DEFAULT)
+You won't need to collect all the 900 Korok seeds to upgrade your Special Items (Wallets, Quivers and Red Stars Limit) you actually have 2 option to choose how many Korok seed will be needed to fully upgrade your Special Items.
+> * Easy Hestu Upgrades (DEFAULT) - the first upgrade will cost 5 korok seeds, then 6, 7, 8, 9 and 10.
+> * Normal Hestu Upgrades - the first upgrade wil cost 10 korok seeds, then 15, 20, 25, 30 and 35.
 
 * **Fast Cooking**
 
@@ -109,6 +114,11 @@ Skips the animation of cooking, allowing you to cook way faster. Enable (DEFAULT
 
 Removes the notifications on when you pick up new items in the game. Disable Notifications (DEFAULT)
 
+* **Campfire Rest**
+
+You can choose to activate one or both effect that will happen after passing time at Campfires.
+> * Heal - after passing time at campfires you will be healed. (OFF BY DEFAULT)
+> * Resurrect Enemies - after passing time at campfires all enemies will be resurrected. (OFF BY DEFAULT)
 ### Show Active Options
 Here you can see a list of all your active options.
 
@@ -163,7 +173,10 @@ Here you can choose which enemies will randomly spawn
 > >   When enabling Lynels you can choose between 2 spawning options: **Multi Lynels**, which will spawn multiple Lynels of different unlocked Levels (ON by default in the **FREE and BASIC** Versions), or **Single Lynel**, which will spawn just one Lynel per time of your current level. 
 > > * **Stone Talus** Enable (DEFAULT)
 > > * **Hinox** Enable (DEFAULT)
-> * **Others**
+> * **Others** 
+> > * **Small Enemies** Enable (DEFAULT)
+> >
+> >   Small Enemies include Keese, Keese Swarm, Stone Pebblit and Octarocks
 > > * **Wizzrobes** Enable (DEFAULT)
 > > * **Molduga** Disable (DEFAULT)
 
