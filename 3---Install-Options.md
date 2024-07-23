@@ -11,14 +11,20 @@ Enemies drops are reduced to balance the game and to improve stability due to hi
 Chest Keys, Sheikah Batteries, Whip Swords and Lynel Axes drops will be increased.
 
 # OPTIONS MODULE - Multiple Choice Options
+## Replay Divine Beasts
+You can now replay Divine Beasts after you've completed them! Also for each Divine Beast there's gonna be a challenge where you have to complete the Divine Beast with limited equipment and withou dying, then the reward is gonna be one unique overpowered weapon.
+
 ## Harder Enemies
 Enemies will be faster and more agressive.
 
-## No Enemies Vanish with Ancient Arrows
-Ancient Arrow will Vanish just regular Stals.
+## Every Enemy Scales
+Every enemy of each variant will scale up when the XP threshold is hit.
 
 ## Hardcore Gameplay
 Enemies rank will be higher from the beginning of the game and better weapons have been added in the Great Plateau.
+
+## No Enemies Vanish with Ancient Arrows
+Ancient Arrow will Vanish just regular Stals.
 
 ## Black Stals
 Changes the color of Stals to be black.
@@ -41,18 +47,18 @@ Start the game with max weapons (20), shields (20), bows (14) slots. Hestu will 
 ## Custom Items Effects (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
 Rebalance special food Effects (Attack Up, Defence Up, etc...), speed up effect will be removed.
 
-## Fixed Level Scaling
-Changes the values of when enemies and weapons should scale. This is not related to Divine Beasts. Best to keep this on, only disable if you know what you're doing. **DO NOT SELECT when using ROTP.**
+## Fixed Enemies Level Scaling (LEAVE THIS CHECKED)
+Changes the values of when enemies and weapons should scale. This is not related to Divine Beasts. Best to keep this on, only disable if you know what you're doing. Technical: The scaling score in the base game wasn't designed for the random enemy spawning in the mod. This increases the triggering score, otherwise you'd start seeing gold enemies before the first Divine Beast.
 
 Technical: The scaling score in the base game wasn't designed for the random enemy spawning in the mod. This increases the triggering score, otherwise you'd start seeing gold enemies before the first Divine Beast.
 
 ## Hyrule Rebalanced Enemies Poise
 Enemies react to attacks like in Hyrule Rebalanced.
 
-## Custom Weapon Durability (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
+## Custom Weapon Durability
 3X weapons durability. Swords, Large Sword and Spears now have triple durability, based on Hyrule Rebalanced values; Bows and Shields have standard durability; Rods now have even less durability. (Suggested with Overhaul)
 
-## Custom Champions Weapons (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
+## Custom Champions Weapons
 Champion Weapons have been buffed.
 * The Great Eagle Bow is now Fireproof
 * Daybreaker Shield is Lightning-proof and auto-reflects Guardian Beams
@@ -62,7 +68,7 @@ Champion Weapons have been buffed.
 
 (Suggested with Overhaul)
 
-## Enable Magical Weapons (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
+## Enable Magical Weapons
 Magical Weapons are a series of territorial weapons that have been lightly recolored and have some magical powers that can be used with the 'R' button and deals double damage than their regular counterparts. (Suggested with Overhaul)
 
 Here is a list of the Magical Weapons with their related Powers:
@@ -97,7 +103,7 @@ Here is a list of the Magical Weapons with their related Powers:
 Shields no longer take damage from Shieldsurfing. They also have no friction, so surfing is easier. (Suggested with Overhaul).
 
 ## Armors Overhaul
-All armors will be upgradeble and dyeble, upgrading armors will also increase the effect level. (Suggested with Overhaul)
+All armors will be upgradeble and dyeble, upgrading armors will also increase the effect level. (Suggested with Overhaul) (OFF with LINKLE)
 
 ## Ancient Shield Auto-Reflect Guardian Beams (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
 Ancient Shields will auto-reflect Guardian Beams. This is up to you, if you are good enough with timing, don't select this; otherwise if you want an extra help against Guardians you should definitely select this. (Suggested with Overhaul)
@@ -130,46 +136,6 @@ One charge for each abilities with fast recharge.
 
 ## Master Sword with 10 Hearts
 This let you get the Master Sword with 10 heart instead of 13. This is a personal choice, it's up to you if you want to use this or not.
-
-Here are the details on how Hestu will upgrade your items:
-
-**Wallets**
-
-10 seeds -> Medium Wallet
-
-15 seeds -> Large Wallet
-
-20 seeds -> AncientWallet
-
-25 seeds -> Giant Wallet
-
-30 seeds -> Malice Wallet
-
-**Quivers**
-
-10 seeds -> Medium Quiver
-
-15 seeds -> Large Quiver
-
-20 seeds -> Ancient Quiver
-
-25 seeds -> Giant Quiver
-
-30 seeds -> Malice Quiver
-
-**Red Star Limit**
-
-10 seeds -> you can carry max 4 Red Stars
-
-15 seeds -> you can carry max 5 Red Stars
-
-20 seeds -> you can carry max 6 Red Stars
-
-25 seeds -> you can carry max 7 Red Stars
-
-30 seeds -> you can carry max 8 Red Stars
-
-35 seeds -> you can carry max 9 Red Stars
 
 ## Custom Player Stats
 Custom Attack, Defense, Skills, Speed and Stamina. You run and climb faster. However, jumping costs stamina, and stamina drains faster. This is based off the [Class Maker Mod](https://gamebanana.com/mods/49768), so you can customize it even further. Here is detailed list:
@@ -230,7 +196,7 @@ Climb Jump High Drain
 
 Slow Motion Bow High Drain
 
-## No Ragdoll (No Wind Bombs Glitch) (DELUXE TOGGLABLE, "OFF" IN BASIC AND FREE)
+## No Ragdoll (No Wind Bombs Glitch)
 Link won't ragdoll when taking damage, this won't let you use Wind Bombs glitch
 
 ## Powerful Magnesis Rune
@@ -261,17 +227,11 @@ This adds in the Skill Souls system. [Click here](https://github.com/miirkuz/Dar
 
 * High Souls Drops (HARDCORE) - There's a 30% chance of a skill soul dropping.
 
-* ROTP - Low Souls Drops - There's a 10% chance of a skill soul dropping. (DELUXE ONLY)
-
-* ROTP - Normal Souls Drops - There's a 20% chance of a skill soul dropping. (DELUXE ONLY)
-
-* ROTP - High Souls Drops (SUGGESTED WITH ROTP) - There's a 30% chance of a skill soul dropping. (DELUXE ONLY)
-
 ## Stals Souls Drop Rate
 
-* Low Souls Drops - There's a 10% chance of a skill soul dropping.
+* Low Souls Drops (SUGGESTED) - There's a 10% chance of a skill soul dropping.
 
-* Normal Souls Drops (SUGGESTED) - There's a 20% chance of a skill soul dropping.
+* Normal Souls Drops (Hardcore) - There's a 20% chance of a skill soul dropping.
 
 * High Souls Drops - There's a 30% chance of a skill soul dropping.
 
@@ -284,9 +244,14 @@ Here you have 3 options to choose, depending on your Modlist you need to select 
 
 * Malice Enemies for Overhaul
 
-* Malice Enemies for ROTP (DELUXE ONLY)
+## Divine Beasts
+Here you have 3 options to choose, depending on your preference you can select the option that fits better your gamestyle:
 
-NOTE: DAR Malice Enemies won't overwrite ROTP Malice Enemies.
+* Vanilla Divine Beasts
+
+* DAR Custom Divine Beasts (DAR DEFAULT)
+
+* DAR Custom Very Hard Divine Beasts
 
 ## Harder Bosses
 Bosses will have increased life, more resistance and will take less damage on weakpoints, they gonna be stronger, faster and more aggressive. Also all of the Blights will get the damage multiplier, no matter which order you choose to fight them, so they gonna be way tougher.
@@ -298,15 +263,9 @@ You have 3 options:
 
 * Overhaul Harder Bosses
 
-* ROTP Harder Bosses (Castle Blights won't be harder using Relics) (DELUXE ONLY)
+* Vanilla Very Hard Bosses
 
-## Starting Health (DELUXE ONLY)
-Select with how many hearts you'll begin a new game.
-* 1 Heart
-* 2 Hearts
-* 3 Hearts (Original)
-* 4 Hearts
-* 5 Hearts
+* Overhaul Very Hard Bosses
 
 ## Camera Selection
 Changes how the camera looks and operates. This mod is different than the FOV Mod.
@@ -336,7 +295,7 @@ This allows for you to change the time for the Master Sword to recharge. Do not 
 Once upgraded your Bomb Runes will be explosive like TNT barrels burning enemies around, and have an increased damage of 75. Since they are explosive, you cannot use bombs in volcano area or perform Wind Bombs glitch, however you can select toggle Bombs Type in any Campfire Menu selecting Customize -> Soulslike Gameplay -> Skills System -> Bombs. If you don't want to toggle Bombs in Campfire Menu there is an option to make just Square Bombs explosive. 
 * Use Default Bombs Rune
 * Explosive Fire Upgraded Square Bomb Rune
-* Explosive Fire Upgraded Bombs Rune (Round and Square)
+* Explosive Fire Upgraded Round and Square Bombs Rune (SUGGESTED)
 
 ## Select probability of Enemies Resurrection
 This Option allows for enemies, like Bokoblins, Lizalfos, Moblins, and Hinox to resurrect and come back as a Stal. The stronger they are, the more likely they're resurrect. Whatever color they were when alive is what they become as a Stal.
@@ -345,20 +304,14 @@ This Option allows for enemies, like Bokoblins, Lizalfos, Moblins, and Hinox to 
 * Low Probability - 20% Junior, 30% Middle, 40% Senior, 50% Cursed, 60% Gold
 * Default Probability (SUGGESTED) - 30% Junior, 40% Middle, 50% Senior, 60% Cursed, 70% Gold
 * High Probability - 40% Junior, 50% Middle, 60% Senior, 70% Cursed, 80% Gold
-* Very High Probability - 50% Junior, 60% Middle, 70% Senior, 80% Cursed, 90% Gold
-* 100% Resurrection - Enemies will ALWAYS resurrect. (DELUXE ONLY)
-* ROTP - Very Low Probability - 10% Junior, 20% Middle, 30% Senior, 40% Cursed, 50% Gold (DELUXE ONLY)
-* ROTP - Low Probability - 20% Junior, 30% Middle, 40% Senior, 50% Cursed, 60% Gold (DELUXE ONLY)
-* ROTP - Default Probability (SUGGESTED) - 30% Junior, 40% Middle, 50% Senior, 60% Cursed, 70% Gold (DELUXE ONLY)
-* ROTP - High Probability - 40% Junior, 50% Middle, 60% Senior, 70% Cursed, 80% Gold (DELUXE ONLY)
-* ROTP - Very High Probability - 50% Junior, 60% Middle, 70% Senior, 80% Cursed, 90% Gold (DELUXE ONLY)
-* ROTP - 100% Resurrection - Enemies will ALWAYS resurrect. (DELUXE ONLY)
+* Very High Probability (HARDCORE) - 50% Junior, 60% Middle, 70% Senior, 80% Cursed, 90% Gold
+* 100% Resurrection - Enemies will ALWAYS resurrect.
 
 ## Select probability of generating Cursed Heads after killing Stal Enemies
 Cursed Heads are often found in Divine Beasts in the base game. In Second Wind, they can spawn in when killing Stal Enemies. However, this lets you change the probability of them spawning in. This also adds in Elemental Cursed Heads.
 * No Cursed Heads
 * Default Probability (SUGGESTED) - 10% Yellow, 20% Orange, 30% Red, 40% Blue, 50% Green, 60% Purple and Elemental
-* High Probability - 20% Yellow, 30% Orange, 40% Red, 50% Blue, 60% Green, 70% Purple and Elemental
+* High Probability (HARDCORE) - 20% Yellow, 30% Orange, 40% Red, 50% Blue, 60% Green, 70% Purple and Elemental
 * Very High Probability - 30% Yellow, 40% Orange, 50% Red, 60% Blue, 70% Green, 80% Purple and Elemental
 * Extremely High Probability - 40% Yellow, 50% Orange, 60% Red, 70% Blue, 80% Green, 90% Purple and Elemental
 
@@ -367,15 +320,15 @@ Cursed Heads are often found in Divine Beasts in the base game. In Second Wind, 
 ## Enemies Drops Keese and Chuchus Probability
 This adds a new mechanic: when you kill enemies like Yigas, Talus, Wizzrobes, and Guardians, they have a probability to drop Keese and Chuchus on death. For example, Guardians have probability to drop Electric Chuchus.
 * Disable Keese and Chuchus drops
-* 15% (DELUXE ONLY)
+* 15% 
 * 25%
-* 35% (DELUXE ONLY)
+* 35% 
 * 50% (SUGGESTED)
-* 65% (DELUXE ONLY)
-* 75%
-* 85% (DELUXE ONLY)
+* 65% 
+* 75% (HARDCORE)
+* 85% 
 
-# DAR SW PATCH MODULE - Options (DELUXE ONLY)
+# DAR SW PATCH MODULE - Options
 ## Rebalanced Drops
 Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
 
@@ -383,6 +336,7 @@ Enemies drops are reduced to balance the game and to improve stability due to hi
 Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
 
 # DAR ROTP PATCH MODULE - Options (DELUXE ONLY)
+## FROM VERSION 3.4 DAR WON'T SUPPORT ROTP ANYMORE, IF YOU WANT TO PLAY WITH ROTP GET DAR VERSION 3.3
 ## Rebalanced Drops
 Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
 
