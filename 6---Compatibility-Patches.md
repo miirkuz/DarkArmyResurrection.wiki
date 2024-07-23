@@ -1,4 +1,4 @@
-To improve compatibility with bigger mods like Second Wind and Relics of the Past, you'll need to install a specific compatibility patch.
+To improve compatibility with Second Wind the compatibility patch.
 
 # Relics of the Past compatibility patch for DAR and Second Wind
 
@@ -50,6 +50,42 @@ Enemies drops are reduced to balance the game and to improve stability due to hi
 
 ## Alternative Weapons and Items Revival
 Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
+
+Inside the zip file, you gonna find a folder called 'SW PATCH MANUAL CHANGES', copy all its content inside the folder:
+
+...bcml\mods\0100_SecondWindv1.9.14-alpha-4
+
+NOTE - You need to install Second Wind 1.19.14 alpha-4 first.
+
+
+# Relics of the Past compatibility patch for DAR and Second Wind - THIS PATCH WON'T WORK ANYMORE STARTING FROM VERSION 3.4
+
+![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-ROTP.png?raw=true)
+
+* ROTP custom weapons, items and drops support
+* ROTP custom Events support
+* ROTP custom scaling support
+* Boss Rush support
+* Fast cooking support (optional, DO NOT SELECT WITH DAR)
+* Shield Surf Boost (optional)
+
+[Download Link](https://gamebanana.com/mods/418508)
+
+Here is a list of the install options:
+
+## Rebalanced Drops
+Enemies drops are reduced to balance the game and to improve stability due to high number of enemies.
+
+## Alternative Weapons and Items Revival
+Weapons and Items will respawn everytime the Lord of the Mountain appears, instead of respawning after Blood Moon. This is reccomended if you are planning to use 'Punitive Death' option, since when you die you won't find Weapons and Items respawned.
+
+## Fast Cooking
+Skip cooking animation. You need to select this just if you'are not using DAR and you want to use this patch to play with Relics + Second Wind
+
+## Shield Surf Boost
+Shield Surf Boost from Relics. You need to select this just if you'are not using DAR and you want to use this patch to play with Relics + Second Wind
+
+The above patch works also to improve compatibility with Relics of the Past and Second Wind (without DAR), so if you are not using DAR but you still want to play with ROTP and SW, this patch will work for you. 
 
 # INSTALLATION
 [Compatibility Patches - Video Tutorial](https://www.youtube.com/watch?v=Gw8AGHEs_js&t=302s)
