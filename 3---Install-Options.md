@@ -9,7 +9,7 @@ All food has been rebalanced following Hyrule Rebalance values (low cure)
 * Vanilla Food
 All food will have Vanilla values (high cure)
 
-# CORE MODULE - Options
+# 01 - CORE MODULE - Options
 ## Vanilla Drops
 Original Game drops.
 
@@ -19,7 +19,7 @@ Enemies drops are reduced to balance the game and to improve stability due to hi
 ## Hardcore Drops
 Chest Keys, Sheikah Batteries, Whip Swords and Lynel Axes drops will be increased.
 
-# OPTIONS MODULE - Multiple Choice Options
+# 02 - OPTIONS MODULE - Multiple Choice Options
 ## Replay Divine Beasts
 You can now replay Divine Beasts after you've completed them! Also for each Divine Beast there's gonna be a challenge where you have to complete the Divine Beast with limited equipment and withou dying, then the reward is gonna be one unique overpowered weapon.
 
