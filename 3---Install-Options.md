@@ -1,5 +1,14 @@
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/DAR-OPTIONS.png?raw=true)
 
+# 00 - OVERHAUL MODULE - Options
+## Food Cure options
+
+* Overhaul Food (No Extra Yellow Hearts Food) (DAR Default)
+All food has been rebalanced following Hyrule Rebalance values (low cure)
+
+* Vanilla Food
+All food will have Vanilla values (high cure)
+
 # CORE MODULE - Options
 ## Vanilla Drops
 Original Game drops.
