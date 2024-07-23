@@ -221,7 +221,7 @@ Check also [Combat System](https://github.com/miirkuz/DarkArmyResurrection/wiki/
 
 [Showcase Video](https://www.youtube.com/watch?v=1OgxTnB85Ng&t=1s)
 
-After you'll unlock the First Tower, you gonna be able to use Hero's Fury. Everytime you get a Red Star, you'll get a temporary Skill which let you use Hero's Fury for a limited time. Hero's Fury let you have some of your Skills at Level 3 and use special powerful equipment and weapons for a limited but upgradeable time, from 30 to 120 seconds. You can use Hero's Fury for 30 seconds from the beginnig as soon as you collect one Red Star, then this timer will auto upgrade as soon as you progress the game, according to the Calamity Level.
+After you complete the Greap Plateau, you gonna be able to use Hero's Fury. Everytime you get a Red Star, you'll get a temporary Skill which let you use Hero's Fury for a limited time. Hero's Fury let you have some of your Skills at Level 3 and use special powerful equipment and weapons for a limited but upgradeable time, from 30 to 120 seconds. You can use Hero's Fury for 30 seconds from the beginnig as soon as you collect one Red Star, then this timer will auto upgrade as soon as you progress the game, according to the Calamity Level. You also have an option to make use Hero's Fury Rupees instead of the Timer. 
 
      
     Calamity Level 1 -> 30 sec
@@ -236,7 +236,7 @@ After you'll unlock the First Tower, you gonna be able to use Hero's Fury. Every
      
     Calamity Level 6 -> 120 sec
 
-You can interrupt Hero's fury whenever you want, but when the time is over, you'll lose 1 to 3 Red Stars, depending on your current Calamity Level. When you run out of time, you gonna lose 1 to 3 Red Stars and became regular Link.If you run out of hearts while using Hero's Fury, you gonna lose 1 to 3 Red Stars, your health gonna be restored by 5 hearts and you gonna change your form to regular Link, without technically die. Hero's Fury cannot be used inside Shrines and during Trails of the Sword. Hero's Fury timer will be 3 times faster when you are inside Divine Beasts, inside Hyrule Castle and during Boss Fights, so use it carefully. **ALL ITEMS THAT YOU PICK UP USING A FURY, WILL BE LOST!** There are a total of 6 different Furies to unlock and each Fury have some special powerful equipment, here is how to unlock each Fury:
+You can interrupt Hero's fury whenever you want, but when the time is over, you'll lose 1 to 3 Red Stars, depending on your current Calamity Level. When you run out of time, you gonna lose 1 to 3 Red Stars and became regular Link.If you run out of hearts while using Hero's Fury, you gonna lose 1 to 3 Red Stars, your health gonna be restored by 5 hearts and you gonna change your form to regular Link, without technically die. Hero's Fury cannot be used inside Shrines and during Trails of the Sword. Hero's Fury timer (or ruppes) will be 3 times faster when you are inside Divine Beasts, inside Hyrule Castle and during Boss Fights, so use it carefully. **ALL ITEMS THAT YOU PICK UP USING A FURY, WILL BE LOST!** There are a total of 6 different Furies to unlock and each Fury have some special powerful equipment, here is how to unlock each Fury:
      
     Champion Fury -> unlock the first tower on the Great Plateau
      
@@ -366,41 +366,41 @@ Special Weapons:
 
 ## **Hestu and Korok Seeds**
 
-You gonna start the game with Max Weapons (20), Shields (20) and Bows (14) Slots so now Hestu will upgrade your Red Star Limit, your Wallet and your Quiver in change of Korok seeds.
+You gonna start the game with Max Weapons (20), Shields (20) and Bows (14) Slots so now Hestu will upgrade your Red Star Limit, your Wallet and your Quiver in change of Korok seeds. There are 2 options to decide how many Korok seeds are needed to upgrade your items, the default option is 'Easy Hestu Upgrades' which will require less seeds.
 
 ## **Red Star Limit**
 
-There's gonna be 7 Red Star Limit levels, upgradeables giving Korok Seeds to Hestu (DAR default) or completing Divine Beasts quests (disabling "Max Slots and Hestu upgrade Items" option during installation). You'll start with the First Level which can hold up to 3 Red Stars.
+There's gonna be 7 Red Star Limit levels, upgradeables giving Korok Seeds to Hestu. You'll start with the First Level which can hold up to 3 Red Stars.
 
 * Begin - Level 1 (max 3 Red Stars) / 0 Divine Beast Defeated - Level 2 (max 4 Red Stars)
-* 10 Korok Seeds - Level 2 (max 4 Red Stars) / 1 Divine Beast Defeated - Level 3 (max 5 Red Stars)
-* 15 Korok Seeds - Level 3 (max 5 Red Stars) / 2 Divine Beast Defeated - Level 4 (max 6 Red Stars)
-* 20 Korok Seeds - Level 4 (max 6 Red Stars) / 3 Divine Beast Defeated - Level 5 (max 7 Red Stars)
-* 25 Korok Seeds - Level 5 (max 7 Red Stars) / 4 Divine Beast Defeated - Level 6 (max 8 Red Stars)
-* 30 Korok Seeds - Level 6 (max 8 Red Stars) / 4 Divine Beast Defeated - Level 7 (max 9 Red Stars)
-* 35 Korok Seeds - Level 7 (max 9 Red Stars)
+* 5 or 10 Korok Seeds - Level 2 (max 4 Red Stars) / 1 Divine Beast Defeated - Level 3 (max 5 Red Stars)
+* 6 or 15 Korok Seeds - Level 3 (max 5 Red Stars) / 2 Divine Beast Defeated - Level 4 (max 6 Red Stars)
+* 7 or 20 Korok Seeds - Level 4 (max 6 Red Stars) / 3 Divine Beast Defeated - Level 5 (max 7 Red Stars)
+* 8 or 25 Korok Seeds - Level 5 (max 7 Red Stars) / 4 Divine Beast Defeated - Level 6 (max 8 Red Stars)
+* 9 or 30 Korok Seeds - Level 6 (max 8 Red Stars) / 4 Divine Beast Defeated - Level 7 (max 9 Red Stars)
+* 10 or 35 Korok Seeds - Level 7 (max 9 Red Stars)
 
 ## **Scaling Wallet System**
 
-There's gonna be 5 Wallets upgradeable giving Korok Seeds to Hestu (DAR default) or completing Divine Beasts quests (disabling "Max Slots and Hestu upgrade Items" option during installation). You'll start with the Small Wallet that can hold up to 1000 Rupees.
+There's gonna be 5 Wallets upgradeable giving Korok Seeds to Hestu. You'll start with the Small Wallet that can hold up to 1000 Rupees.
 
 * Begin / 0 Divine Beast Defeated - Small Wallet (max 1000)
-* 10 Korok Seeds / 1 Divine Beast Defeated - Medium Wallet (max 5000)
-* 15 Korok Seeds / 2 Divine Beasts Defeated - Large Wallet (max 10000)
-* 20 Korok Seeds / 3 Divine Beasts Defeated- Ancient Wallet (max 50000)
-* 25 Korok Seeds / 4 Divine Beasts Defeated - Giant Wallet (max 100000)
-* 30 Korok Seeds / 4 Divine Beasts Defeated + Ganon Defeated - Malice Wallet (max 500000)
+* 5 or 10 Korok Seeds / 1 Divine Beast Defeated - Medium Wallet (max 5000)
+* 6 or 15 Korok Seeds / 2 Divine Beasts Defeated - Large Wallet (max 10000)
+* 7 or 20 Korok Seeds / 3 Divine Beasts Defeated- Ancient Wallet (max 50000)
+* 8 or 25 Korok Seeds / 4 Divine Beasts Defeated - Giant Wallet (max 100000)
+* 9 or 30 Korok Seeds / 4 Divine Beasts Defeated + Ganon Defeated - Malice Wallet (max 500000)
 
 ## **Scaling Quiever System**
 
-There's gonna be 5 Quievers upgradeable giving Korok Seeds to Hestu (DAR default) or completing Divine Beasts quests (disabling "Max Slots and Hestu upgrade Items" option during installation). You'll start with the Small Quiever that can hold up to 100 Normal Arrows and 50 Special Arrows (Ancient, Bomb, Electric, Fire, Ice).
+There's gonna be 5 Quievers upgradeable giving Korok Seeds to Hestu. You'll start with the Small Quiever that can hold up to 100 Normal Arrows and 50 Special Arrows (Ancient, Bomb, Electric, Fire, Ice).
 
 * Begin / 0 Divine Beast Defeated - Small Quiever (max 100 norm - 50 sp)
-* 10 Korok Seeds / 1 Divine Beast Defeated - Medium Quiever (max 200 norm - 100 sp)
-* 15 Korok Seeds / 2 Divine Beasts Defeated - Large Quiever (max 300 norm - 150 sp)
-* 20 Korok Seeds / 3 Divine Beasts Defeated - Ancient Quiever (max 400 norm - 200 sp)
-* 25 Korok Seeds / 4 Divine Beasts Defeated - Giant Quiever (max 500 norm - 250 sp)
-* 30 Korok Seeds / 4 Divine Beasts Defeated + Ganon Defeated - Malice Quiever (max 700 norm - 500 sp)
+* 5 or 10 Korok Seeds / 1 Divine Beast Defeated - Medium Quiever (max 200 norm - 100 sp)
+* 6 or 15 Korok Seeds / 2 Divine Beasts Defeated - Large Quiever (max 300 norm - 150 sp)
+* 7 or 20 Korok Seeds / 3 Divine Beasts Defeated - Ancient Quiever (max 400 norm - 200 sp)
+* 8 or 25 Korok Seeds / 4 Divine Beasts Defeated - Giant Quiever (max 500 norm - 250 sp)
+* 9 or 30 Korok Seeds / 4 Divine Beasts Defeated + Ganon Defeated - Malice Quiever (max 700 norm - 500 sp)
 
 ## Dark Army Overhaul
 You can choose to play with the regular gameplay or try the Dark Army Overhaul. DAR Overhaul is basically a light version of [Hyrule Rebalanced](https://gamebanana.com/mods/49532) with the same values for the economy, weapons damage, enemies life and power.
