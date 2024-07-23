@@ -1,4 +1,45 @@
-Here is a list of all the options you'll find sitting at any campfire. These Options are available only in the BASIC and DELUXE versions.
+# STARTING OPTIONS
+Here is a list of all the options you'll find when starting a new game.
+
+# Starting Hearts
+## 1 Heart
+## 3 Hearts (DEFAULT)
+## 5 Hearts
+## 10 Hearts
+
+# Starting Stamina
+## 1 Ring (DEFAULT)
+## 2 Rings
+## 3 Rings
+
+# Skills Levels
+You can choose which level to start for each skill. If you're going to skip Great Plateau, my suggestion is to start with all Skills at Level 1 for a balanced gameplay.
+
+# Select Weapons
+You can choose to start the game with a weapons set. Here is the list of the options:
+## Traveller's Weapons
+## Soldier's Weapons
+## Knight's Weapons
+## Royal Weapons
+## Royal Guard's Weapons
+## Guardian's Weapons
+## Ancient Weapons
+
+If you're going to skip Great Plateau, my suggestion is to select Soldier's Weapons for a balanced gameplay.
+
+# Select Master Cycle Zero
+Choose if you want to use Master Cycle Zero from the begin
+
+# Choose Enemy Level
+Choose between 'Max Scale Enemies' and 'Normal Enemies' (DEFAULT)
+
+# Skip Intro
+
+# Skip Great Plateau
+If you choose to skip Great Plateau, you gonna get all 4 GP Shrines completed so you gonna find in your inventory 4 Sprit Orbs and all 4 Runes unlocked, plus Hero's Fury Skill, one Red Star, 3 Chests Keys, 1 Sheikah Battery, 50 Arrows, 15 Elemental Arrows, 5 Bomb Arrows , 1 Ancient Arrows and some basic food. So basically you are ready to start exploring Hyrule from the very begin.
+
+# CAMPFIRE OPTIONS
+Here is a list of all the options you'll find sitting at any campfire.
 
 # Set Checkpoint and Save
 Creates a quicksave and sets your spawn as the campfire if you play with Punitive Death.
