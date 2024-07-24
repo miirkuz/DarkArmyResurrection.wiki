@@ -244,17 +244,17 @@ After you complete the Greap Plateau, you gonna be able to use Hero's Fury. Ever
 
 You can interrupt Hero's fury whenever you want, but when the time is over, you'll lose 1 to 3 Red Stars, depending on your current Calamity Level. When you run out of time, you gonna lose 1 to 3 Red Stars and became regular Link.If you run out of hearts while using Hero's Fury, you gonna lose 1 to 3 Red Stars, your health gonna be restored by 5 hearts and you gonna change your form to regular Link, without technically die. Hero's Fury cannot be used inside Shrines and during Trails of the Sword. Hero's Fury timer (or ruppes) will be 3 times faster when you are inside Divine Beasts, inside Hyrule Castle and during Boss Fights, so use it carefully. **ALL ITEMS THAT YOU PICK UP USING A FURY, WILL BE LOST!** There are a total of 6 different Furies to unlock and each Fury have some special powerful equipment, here is how to unlock each Fury:
      
-    Champion Fury -> unlock the first tower on the Great Plateau
+    Champion Fury -> complete the Great Plateau
      
-    Ancient Fury -> complete Hateno's Ancient Lab blue fire quest
+    Ancient Fury -> complete both Ancients Labs blue fire quests
      
-    Ice Fury -> right after seeing Zora's Domain memory
+    Ice Fury -> complete Zora Divine Beast
      
-    Wind Fury -> right after seeing Rito's Village memory
+    Wind Fury -> complete Rito Divine Beast
      
-    Fire Fury -> right after seeing Goron's Village memory
+    Fire Fury -> complete Goron Divine Beast
      
-    Thunder Fury -> right after seeing Gerodo's Town memory
+    Thunder Fury -> complete Gerudo Divine Beast
 
 Each Fury will have specific skill levels, here is the detailed list:
     
