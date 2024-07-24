@@ -53,7 +53,7 @@ More enemies inside Divine Beasts. **DO NOT SELECT when using ROTP.**
 ## Max Slots and Hestu upgrade Items **DAR Default - DO NOT SELECT when using ROTP.** 
 Start the game with max weapons (20), shields (20), bows (14) slots. Hestu will upgrade you Wallets, Quivers and Red Star Limit in change of Korok Seeds.
 
-## Custom Items Effects (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
+## Custom Items Effects
 Rebalance special food Effects (Attack Up, Defence Up, etc...), speed up effect will be removed.
 
 ## Fixed Enemies Level Scaling (LEAVE THIS CHECKED)
@@ -77,7 +77,7 @@ Champion Weapons have been buffed.
 
 (Suggested with Overhaul)
 
-## Enable Magical Weapons
+## Enable Magical Weapons (this is included in the CORE module, so it's not toggable)
 Magical Weapons are a series of territorial weapons that have been lightly recolored and have some magical powers that can be used with the 'R' button and deals double damage than their regular counterparts. (Suggested with Overhaul)
 
 Here is a list of the Magical Weapons with their related Powers:
@@ -108,7 +108,7 @@ Here is a list of the Magical Weapons with their related Powers:
 
 * Feathered Spear Wind Power - Everytime you attack with this sword you'll generate wind that stun small enemies (like Korok Leaf).
 
-## Free Shieldsurfing (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
+## Free Shieldsurfing
 Shields no longer take damage from Shieldsurfing. They also have no friction, so surfing is easier. (Suggested with Overhaul).
 
 ## Armors Overhaul
@@ -125,7 +125,7 @@ Enemies will bleed, cause bug with some enemies effects animations.
 
 ![](https://github.com/miirkuz/DarkArmyResurrection/blob/main/6379ee491ce6d.jpg)
 
-## Disable Safe Areas (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
+## Disable Safe Areas
 Enemies will spawn everywhere, even inside villages and stables.
 
 ## Normal Arrows Bundle X2
@@ -211,7 +211,7 @@ Link won't ragdoll when taking damage, this won't let you use Wind Bombs glitch
 ## Powerful Magnesis Rune
 The reach of the Magnesis Rune is doubled, allowing for grabbing metal objects from farther away.
 
-## Scaling Max Fairy Number (DELUXE TOGGLABLE, "ON" IN BASIC AND FREE)
+## Scaling Max Fairy Number
 You gonna start the game with just one fairy to carry. Every Great Fairy Fountain unlocked give you one more fairy to carry for a maximum of five.
 
 ## No Fog in Lost Woods
