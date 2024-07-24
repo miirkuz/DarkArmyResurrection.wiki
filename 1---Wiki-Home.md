@@ -225,7 +225,7 @@ Check also [Combat System](https://github.com/miirkuz/DarkArmyResurrection/wiki/
 
 ## **Hero's Fury**
 
-[Showcase Video](https://www.youtube.com/watch?v=1OgxTnB85Ng&t=1s)
+[Showcase Video](https://www.youtube.com/watch?v=GPdmHyVV0dE)
 
 After you complete the Greap Plateau, you gonna be able to use Hero's Fury. Everytime you get a Red Star, you'll get a temporary Skill which let you use Hero's Fury for a limited time. Hero's Fury let you have some of your Skills at Level 3 and use special powerful equipment and weapons for a limited but upgradeable time, from 30 to 120 seconds. You can use Hero's Fury for 30 seconds from the beginnig as soon as you collect one Red Star, then this timer will auto upgrade as soon as you progress the game, according to the Calamity Level. You also have an option to make use Hero's Fury Rupees instead of the Timer. 
 
