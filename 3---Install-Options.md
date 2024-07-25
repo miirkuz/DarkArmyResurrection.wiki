@@ -21,7 +21,7 @@ Chest Keys, Sheikah Batteries, Whip Swords and Lynel Axes drops will be increase
 
 # 02 - OPTIONS MODULE - Multiple Choice Options
 ## Replay Divine Beasts
-You can now replay Divine Beasts after you've completed them! Also for each Divine Beast there's gonna be a challenge where you have to complete the Divine Beast with limited equipment and withou dying, then the reward is gonna be one unique overpowered weapon.
+You can now replay Divine Beasts after you've completed them! Also for each Divine Beast there's gonna be a challenge where you have to complete the Divine Beast with limited equipment and without dying, then the reward is gonna be one unique overpowered weapon.
 
 ## Harder Enemies
 Enemies will be faster and more agressive.
@@ -42,16 +42,10 @@ Changes the color of Stals to be black.
 Makes Nights much darker. [Mod](https://gamebanana.com/mods/49535) developed by [Silentverge](https://gamebanana.com/members/1680793).
 
 ## Weapons Variety
-Enemies will be equipped with different weapons. **DO NOT SELECT when using ROTP.**
+Enemies will be equipped with different weapons.
 
 ## Custom Barrels, Boxes and Pots Drops
-Barrels will contain random food, Iron Boxes contain random Roasted Food, Wood Boxes contain random Items, Pots contain Rupees. **DO NOT SELECT when using ROTP.**
-
-## Harder Divine Beasts
-More enemies inside Divine Beasts. **DO NOT SELECT when using ROTP.**
-
-## Max Slots and Hestu upgrade Items **DAR Default - DO NOT SELECT when using ROTP.** 
-Start the game with max weapons (20), shields (20), bows (14) slots. Hestu will upgrade you Wallets, Quivers and Red Star Limit in change of Korok Seeds.
+Barrels will contain random food, Iron Boxes contain random Roasted Food, Wood Boxes contain random Items, Pots contain Rupees.
 
 ## Custom Items Effects
 Rebalance special food Effects (Attack Up, Defence Up, etc...), speed up effect will be removed.
