@@ -227,7 +227,7 @@ Check also [Combat System](https://github.com/miirkuz/DarkArmyResurrection/wiki/
 
 [Showcase Video](https://www.youtube.com/watch?v=GPdmHyVV0dE)
 
-After you complete the Greap Plateau, you gonna be able to use Hero's Fury. Everytime you get a Red Star, you'll get a temporary Skill which let you use Hero's Fury for a limited time. Hero's Fury let you have some of your Skills at Level 3 and use special powerful equipment and weapons for a limited but upgradeable time, from 30 to 120 seconds. You can use Hero's Fury for 30 seconds from the beginnig as soon as you collect one Red Star, then this timer will auto upgrade as soon as you progress the game, according to the Calamity Level. You also have an option to make use Hero's Fury Rupees instead of the Timer. 
+After you complete the Great Plateau, you gonna be able to use Hero's Fury. Everytime you get a Red Star, you'll get a temporary Skill which let you use Hero's Fury for a limited time. Hero's Fury let you have some of your Skills at Level 3 and use special powerful equipment and weapons for a limited but upgradeable time, from 30 to 120 seconds. You can use Hero's Fury for 30 seconds from the beginnig as soon as you collect one Red Star, then this timer will auto upgrade as soon as you progress the game, according to the Calamity Level. You also have an option to make use Hero's Fury Rupees instead of the Timer. 
 
      
     Calamity Level 1 -> 30 sec
@@ -242,7 +242,7 @@ After you complete the Greap Plateau, you gonna be able to use Hero's Fury. Ever
      
     Calamity Level 6 -> 120 sec
 
-You can interrupt Hero's fury whenever you want, but when the time is over, you'll lose 1 to 3 Red Stars, depending on your current Calamity Level. When you run out of time, you gonna lose 1 to 3 Red Stars and became regular Link.If you run out of hearts while using Hero's Fury, you gonna lose 1 to 3 Red Stars, your health gonna be restored by 5 hearts and you gonna change your form to regular Link, without technically die. Hero's Fury cannot be used inside Shrines and during Trails of the Sword. Hero's Fury timer (or ruppes) will be 3 times faster when you are inside Divine Beasts, inside Hyrule Castle and during Boss Fights, so use it carefully. **ALL ITEMS THAT YOU PICK UP USING A FURY, WILL BE LOST!** There are a total of 6 different Furies to unlock and each Fury have some special powerful equipment, here is how to unlock each Fury:
+You can interrupt Hero's fury whenever you want, but when the time is over, you'll lose 1 to 3 Red Stars, depending on your current Calamity Level. When you run out of time, you gonna lose 1 Red Star and became regular Link.If you run out of hearts while using Hero's Fury, you gonna lose 1 Red Star, your health gonna be restored by 5 hearts and you gonna change your form to regular Link, without technically die. Hero's Fury cannot be used inside Shrines and during Trails of the Sword. Hero's Fury timer (or ruppes) will be 3 times faster when you are inside Divine Beasts, inside Hyrule Castle and during Boss Fights, so use it carefully. **ALL ITEMS THAT YOU PICK UP USING A FURY, WILL BE LOST!** There are a total of 6 different Furies to unlock and each Fury have some special powerful equipment, here is how to unlock each Fury:
      
     Champion Fury -> complete the Great Plateau
      
