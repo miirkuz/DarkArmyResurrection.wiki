@@ -1,41 +1,41 @@
 # STARTING OPTIONS
 Here is a list of all the options you'll find when starting a new game.
 
-# Starting Hearts
-## 1 Heart
-## 3 Hearts (DEFAULT)
-## 5 Hearts
-## 10 Hearts
+## Starting Hearts
+1 Heart
+3 Hearts (DEFAULT)
+5 Hearts
+10 Hearts
 
-# Starting Stamina
-## 1 Ring (DEFAULT)
-## 2 Rings
-## 3 Rings
+## Starting Stamina
+1 Ring (DEFAULT)
+2 Rings
+3 Rings
 
-# Skills Levels
+## Skills Levels
 You can choose which level to start for each skill. If you're going to skip Great Plateau, my suggestion is to start with all Skills at Level 1 for a balanced gameplay.
 
-# Select Weapons
+## Select Weapons
 You can choose to start the game with a weapons set. Here is the list of the options:
-## Traveller's Weapons
-## Soldier's Weapons
-## Knight's Weapons
-## Royal Weapons
-## Royal Guard's Weapons
-## Guardian's Weapons
-## Ancient Weapons
+Traveller's Weapons
+Soldier's Weapons
+Knight's Weapons
+Royal Weapons
+Royal Guard's Weapons
+Guardian's Weapons
+Ancient Weapons
 
 If you're going to skip Great Plateau, my suggestion is to select Soldier's Weapons for a balanced gameplay.
 
-# Select Master Cycle Zero
+## Select Master Cycle Zero
 Choose if you want to use Master Cycle Zero from the begin
 
-# Choose Enemy Level
+## Choose Enemy Level
 Choose between 'Max Scale Enemies' and 'Normal Enemies' (DEFAULT)
 
-# Skip Intro
+## Skip Intro
 
-# Skip Great Plateau
+## Skip Great Plateau
 If you choose to skip Great Plateau, you gonna get all 4 GP Shrines completed so you gonna find in your inventory 4 Sprit Orbs and all 4 Runes unlocked, plus Hero's Fury Skill, one Red Star, 3 Chests Keys, 1 Sheikah Battery, 50 Arrows, 15 Elemental Arrows, 5 Bomb Arrows , 1 Ancient Arrows and some basic food. So basically you are ready to start exploring Hyrule from the very begin.
 
 # CAMPFIRE OPTIONS
@@ -57,9 +57,9 @@ Main options like Souls Like Gameplay, Manual Save, Prohibitions, and so on.
 This is one of the pillars of the modpack. The idea is to introduce mechanics to make the game feel more like a souls-bourne, and be more challenging than regular Breath of the Wild.
 * **Skill System**
 
-Once you reach Sheikah Skill Level 1, you can select which kind of Bombs you want to equiq depending on your needs, you can choose Regular Bombs or Upgraded Fire Bombs. (When you are in the Volcano area, Fire Bombs will be auto disabled).
-
 Hero's Fury Options - by default Hero's Fury will use a Timer that will gradually upgrade following Calamity Level, but you can also choose to make Hero's Fury use 1 Rupee each second.
+
+Once you reach Sheikah Skill Level 1, you can select which kind of Bombs you want to equiq depending on your needs, you can choose Regular Bombs or Upgraded Fire Bombs. (When you are in the Volcano area, Fire Bombs will be auto disabled).
 
 The Skill System makes Enemies have a chance to drop Souls. These Souls increase your your abilities and strength of your weapons. For more information about the Skill Souls System, [click here](https://github.com/miirkuz/DarkArmyResurrection/wiki#skill-souls-system). There is a warning about disabling it.
 Enable (DEFAULT)
