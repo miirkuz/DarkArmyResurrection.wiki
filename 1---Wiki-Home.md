@@ -94,7 +94,7 @@ For example **you cannot enter in dungeons or activate panels when enemies are a
 
 Everytime a prohibition is on, an indicator with DAR logo showing a **Death Counter** is shown, so until you see this indicator, you cannot do certain actions.
 
-There are several Prohibitions and they are all selectable from the Campfire Menu. You'll find all Prohibitions details [here](https://github.com/miirkuz/DarkArmyResurrection/wiki/5---Campfire-Options#souls-like-gameplay). 
+There are several Prohibitions and they are all selectable from the Campfire Menu. You'll find all Prohibitions details [here](https://github.com/miirkuz/DarkArmyResurrection/wiki/5---In-Game-Options#souls-like-gameplay). 
 
 ## **Calamity Curse Level** (Scaling System)
 
