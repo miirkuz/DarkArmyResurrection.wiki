@@ -1,1 +1,1 @@
-This is intended for DAR 3.2
+DARK ARMY RESURRECTION
