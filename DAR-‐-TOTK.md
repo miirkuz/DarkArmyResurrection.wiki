@@ -66,15 +66,15 @@ The rank of random enemies, will scale after completing Sages Temples or after c
 
 Here are details:
 
-    **Great Sky Island** -> Junior and Middle Enemies
+**Great Sky Island** -> Junior and Middle Enemies
 
-    **After Great Sky Island** -> Junior and Middle Enemies + Regular and Elemental Yigas + Junior Minibosses + Gleeoks + Junior Lynels
+**After Great Sky Island** -> Junior and Middle Enemies + Regular and Elemental Yigas + Junior Minibosses + Gleeoks + Junior Lynels
 
-    **After 1 Sage or After 25 Shrines** -> Junior, Middle and Senior Enemies + Regular and Elemental Yigas + Junior and Middle Minibosses + Gleeoks + Junior and Middle Lynels
+**After 1 Sage or After 25 Shrines** -> Junior, Middle and Senior Enemies + Regular and Elemental Yigas + Junior and Middle Minibosses + Gleeoks + Junior and Middle Lynels
 
-    **After 2 Sages or After 50 Shrines** -> Junior, Middle, Senior and Dark Enemies + Regular and Elemental Yigas + Junior, Middle and Senior Minibosses + Gleeoks + King Gleeoks + Junior, Middle and Senior lynels
+**After 2 Sages or After 50 Shrines** -> Junior, Middle, Senior and Dark Enemies + Regular and Elemental Yigas + Junior, Middle and Senior Minibosses + Gleeoks + King Gleeoks + Junior, Middle and Senior lynels
 
-    **After 3 Sages or After 75 Shrines** -> Junior, Middle, Senior and Dark Enemies (and Gold Enemies if playing with Challenge Mode) + Regular and Elemental Yigas + Junior, Middle and Senior Minibosses + Gleeoks + King Gleeoks + Junior, Middle, Senior and Dark Lynels (and Gold Lynles if playing with Challenge Mode)
+**After 3 Sages or After 75 Shrines** -> Junior, Middle, Senior and Dark Enemies (and Gold Enemies if playing with Challenge Mode) + Regular and Elemental Yigas + Junior, Middle and Senior Minibosses + Gleeoks + King Gleeoks + Junior, Middle, Senior and Dark Lynels (and Gold Lynles if playing with Challenge Mode)
 
 # Chests System
 
