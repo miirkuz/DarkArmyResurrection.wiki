@@ -106,15 +106,15 @@ You can toggle this option using Campfire Options.
 Quivers and Wallets have been added to the game, you gonna start with low capacity Quiver and Wallet, then they gonna auto upgrade each time you complete one of the 4 main Temples. Here is details:
 
      
-    0 Temple -> Wallet 1000 rupees, Quiver 100 arrows 
+0 Temple -> Wallet 1000 rupees, Quiver 100 arrows 
      
-    1 Temple -> Wallet 5000 rupees, Quiver 200 arrows 
+1 Temple -> Wallet 5000 rupees, Quiver 200 arrows 
      
-    2 Temples -> Wallet 10000 rupees, Quiver 300 arrows 
+2 Temples -> Wallet 10000 rupees, Quiver 300 arrows 
      
-    3 Temples -> Wallet 50000 rupees, Quiver 400 arrows 
+3 Temples -> Wallet 50000 rupees, Quiver 400 arrows 
      
-    4 Temples -> Wallet 100000 rupees, Quiver 500 arrows 
+4 Temples -> Wallet 100000 rupees, Quiver 500 arrows 
 
 Note that you if u use this version on one save that have let's say 500000 rupees and 700 arrows, the wallet and quiver will delete extra rupees and arrows depending on how many temples you completed in that save.
 You can toggle this option using Campfire Options.
